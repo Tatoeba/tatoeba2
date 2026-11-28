@@ -128,6 +128,17 @@ return [
             'url' => env('CACHE_CAKECORE_URL', null),
         ],
 
+        // Temporarily added to allow running cakephp-queue v7 migrations under CakePHP 5.0
+        // Remove after upgrading to CakePHP 5.3
+        '_cake_core_' => [
+            'className' => FileEngine::class,
+            'prefix' => 'myapp_cake_core_',
+            'path' => CACHE . 'persistent' . DS,
+            'serialize' => true,
+            'duration' => '+1 years',
+            'url' => env('CACHE_CAKECORE_URL', null),
+        ],
+
         /*
          * Configure the cache for model and datasource caches. This cache
          * configuration is used to store schema descriptions, and table listings
