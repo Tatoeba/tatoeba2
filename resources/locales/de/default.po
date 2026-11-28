@@ -12,6 +12,7 @@
 # gillux, 2020
 # gillux, 2020
 # Lisa <pfirsichbaeumchen@tatoeba.org>, 2014-2025
+# Onno Dirk Feldmann, 2026
 # Ricardo Vernaut Jr <rvj1444@gmail.com>, 2020
 # Ricardo Vernaut Jr <rvj1444@gmail.com>, 2020
 # Ricardo Vernaut Jr <rvj1444@gmail.com>, 2020
@@ -30,7 +31,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-07-07 09:25+0000\n"
 "PO-Revision-Date: 2014-10-05 13:32+0000\n"
-"Last-Translator: Lisa <pfirsichbaeumchen@tatoeba.org>, 2014-2025\n"
+"Last-Translator: Onno Dirk Feldmann, 2026\n"
 "Language-Team: German (http://app.transifex.com/tatoeba/tatoeba_website/language/de/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -96,13 +97,13 @@ msgstr "Verzeichnis „{name}“ geleert."
 msgid ""
 "Thank you for your help. Your report was sent to the admins. If needed, they"
 " will reply to you by private message."
-msgstr ""
+msgstr "Vielen Dank für Ihre Hilfe. Ihre Meldung wurde an die Administratoren weitergeleitet. Bei Bedarf werden diese Ihnen per privater Nachricht antworten."
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/src/Controller/ReportContentController.php#L34
 msgid ""
 "Sorry, we were unable to send your report. Please try again later, or "
 "instead contact {email}."
-msgstr ""
+msgstr "Leider konnten wir Ihren Bericht nicht versenden. Bitte versuchen Sie es später erneut oder wenden Sie sich stattdessen an {email}."
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/src/Controller/SController.php#L60
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Sentences/show.php#L109
@@ -287,11 +288,11 @@ msgstr "Diese Sprache kann nicht gelöscht werden."
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/src/Controller/VocabularyController.php#L138
 msgid "The vocabulary item '{vocabText}' already exists for this language."
-msgstr ""
+msgstr "Der Begriff '{vocabText}' ist für diese Sprache bereits vorhanden."
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/src/Controller/WallController.php#L141
 msgid "Your message has been posted on the wall."
-msgstr ""
+msgstr "Deine Nachricht wurde auf der Pinnwand gepostet."
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/src/Controller/WallController.php#L221
 msgid "Message saved."
@@ -392,7 +393,7 @@ msgstr[1] "Die Schriftzeichen {kanji} haben über {n} Furigana-Zeichen, nämlich
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/src/Lib/Autotranscription.php#L342
 msgid "The provided sentence is longer than the original one."
-msgstr ""
+msgstr "Der eingegebene Satz ist nicht mehr der Originale."
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/src/Lib/Autotranscription.php#L396
 msgid "The following character is not transcribed: {charsEnumeration}."
@@ -421,7 +422,7 @@ msgstr "Dieses Benutzerkonto wurde mit dem Versenden unerwünschter Nachrichten 
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/src/Middleware/AutoLogoutMiddleware.php#L32
 msgid "Your account has been suspended."
-msgstr ""
+msgstr "Dein Account wurde gesperrt."
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/src/Middleware/AutoLogoutMiddleware.php#L38
 msgid ""
@@ -431,7 +432,7 @@ msgstr "Dieses Benutzerkonto wurde deaktiviert. Eine Anmeldung ist somit nicht m
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/src/Middleware/AutoLogoutMiddleware.php#L43
 msgid "Your account has been deactivated."
-msgstr ""
+msgstr "Dein Account wurde deaktiviert"
 
 #. this special string allows you to tweak how language
 #. names are displayed when they are not used inside another string.
@@ -764,7 +765,7 @@ msgstr "Satz gelöscht."
 #: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/CommentsHelper.php#L79
 #: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/WallHelper.php#L185
 msgid "Report"
-msgstr ""
+msgstr "Melden"
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/CommentsHelper.php#L91
 #: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/WallHelper.php#L197
@@ -1045,7 +1046,7 @@ msgstr "5: Muttersprachler."
 #. created by a user that was later deleted
 #: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L60
 msgid "created by a former member"
-msgstr ""
+msgstr "erstellt von einem vormaligen Mitglied"
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L71
 msgid "created by {listAuthor}"
@@ -2091,7 +2092,7 @@ msgstr "Übersetze Sätze, die {user} gehören."
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/AngularTemplates/edit_vocabulary.php#L5
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/AngularTemplates/edit_vocabulary.php#L10
 msgid "Edit vocabulary item"
-msgstr ""
+msgstr "Vokabel bearbeiten"
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/AngularTemplates/edit_vocabulary.php#L21
 msgid ""
@@ -2273,7 +2274,7 @@ msgstr "Letzte Beiträge ({user})"
 #. @translators Title of the "404 not found" page
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Error/error400.php#L36
 msgid "Page not found"
-msgstr ""
+msgstr "Seite nicht gefunden"
 
 #. @translators Placeholder contains a URL path,
 #. such as /en/sentences/show/1234
@@ -2285,23 +2286,23 @@ msgstr ""
 #. for any 4xx error that is not 404 (very rare)
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Error/error400.php#L46
 msgid "Client error"
-msgstr ""
+msgstr "Clientfehler"
 
 #. @translators Title of the page when a fatal error occurs. The
 #. entire page content is replaced by an error message.
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Error/error500.php#L42
 msgid "Server error"
-msgstr ""
+msgstr "Serverfehler"
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Error/error500.php#L43
 msgid "An internal error has occurred."
-msgstr ""
+msgstr "Ein interner Fehler ist aufgetreten"
 
 #. @translators Title of the error page
 #. when an unexpected error occurs (very rare)
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Error/error500.php#L47
 msgid "Unexpected error"
-msgstr ""
+msgstr "Unerwarteter Fehler"
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Favorites/of_user.php#L34
 msgid "{user}'s favorite sentences matching “{filter}”"
@@ -2404,7 +2405,7 @@ msgstr "Lizenzänderung nach CC0 1.0"
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/about.php#L32
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/about.php#L37
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L129
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L137
 msgid "What is Tatoeba?"
 msgstr "Was ist Tatoeba?"
 
@@ -2436,7 +2437,7 @@ msgstr "Das folgende Video aus dem Jahr 2010 zeigt die Grundideen von Tatoeba."
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/contact.php#L38
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/contact.php#L69
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L140
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L148
 msgid "Contact us"
 msgstr "Kontakt"
 
@@ -2458,7 +2459,7 @@ msgstr "Folge uns"
 
 #. link text to the Tatoeba Twitter account in the footer (noun)
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/contact.php#L60
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L183
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L191
 msgid "Twitter"
 msgstr "Twitter"
 
@@ -2468,7 +2469,7 @@ msgstr "Netztagebuch (Blog)"
 
 #. link text to the Tatoeba Facebook page in the footer (noun)
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/contact.php#L62
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L193
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L201
 msgid "Facebook"
 msgstr "Facebook"
 
@@ -2767,7 +2768,7 @@ msgstr "Bei Fragen oder Anliegen nimm gerne <a href=\"{}\">Kontakt</a> mit uns a
 #. title of the Downloads page
 #. / link text to the Downloads page in the footer (noun)
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/downloads.php#L190
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L86
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L94
 msgid "Downloads"
 msgstr "Zum Herunterladen"
 
@@ -3181,7 +3182,7 @@ msgid "We are sorry for the inconvenience."
 msgstr "Wir bitten, diese Unannehmlichkeit zu entschuldigen!"
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/terms_of_use.php#L1
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L161
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L169
 msgid "Terms of use"
 msgstr "Nutzungsbedingungen"
 
@@ -3281,7 +3282,7 @@ msgstr[1] "Du hast heute {n}&nbsp;Nachrichten verschickt. "
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/ReportContent/report.php#L7
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/ReportContent/report.php#L82
 msgid "Report content"
-msgstr ""
+msgstr "Meldungsinhalt"
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/ReportContent/report.php#L11
 msgid ""
@@ -3310,12 +3311,12 @@ msgstr ""
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/ReportContent/report.php#L63
 msgid "What is the problem?"
-msgstr ""
+msgstr "Was ist das Problem?"
 
 #. cancel button of content reporting form (verb)
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/ReportContent/report.php#L77
 msgid "Go back"
-msgstr ""
+msgstr "Gehe zurück"
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Reviews/of.php#L39
 msgid "Sentences marked as \"OK\""
@@ -3629,7 +3630,7 @@ msgstr "Fehler bei der Suche."
 #. button to open the advanced search option sidebar on mobile
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Sentences/search.php#L110
 msgid "Search filters ({numberOfCurrentlyActiveFilters})"
-msgstr ""
+msgstr "Suchfilter ({numberOfCurrentlyActiveFilters})"
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Sentences/search.php#L124
 msgid ""
@@ -3652,12 +3653,12 @@ msgstr "Suche: {keywords}"
 #. title for the sidebar on the search page
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Sentences/search.php#L204
 msgid "Search filters"
-msgstr ""
+msgstr "Suchfilter"
 
 #. button on the sidebar on the search page (verb)
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Sentences/search.php#L208
 msgid "Reset search filters"
-msgstr ""
+msgstr "Suchfilter zurücksetzen"
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Sentences/search_disabled.php#L2
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Sentences/search_disabled.php#L7
@@ -4237,14 +4238,14 @@ msgstr "Geburtstag"
 #. for example {monthInDropdown.number}
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/User/edit_profile.php#L147
 msgid "{monthInDropdown}"
-msgstr ""
+msgstr "{monthInDropdown}"
 
 #. This can be used in the profile edition page
 #. to change how birth date selectors are displayed.
 #. You can reorder them or add text inbetween.
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/User/edit_profile.php#L161
 msgid "{yearSelector}{monthSelector}{daySelector}"
-msgstr ""
+msgstr "{daySelector}{monthSelector}{yearSelector}"
 
 #. label for user's homepage in profile page
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/User/edit_profile.php#L167
@@ -4550,7 +4551,7 @@ msgstr[1] "{lang} ({total} Mitglieder)"
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Users/for_language.php#L131
 msgid "Active within the past week"
-msgstr ""
+msgstr "Aktiv in der letzten Woche"
 
 #. button to submit login form (verb)
 #. / link to open the Login box in the top bar (verb)
@@ -4934,7 +4935,7 @@ msgstr "Beliebig"
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L255
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L458
 msgid "Native speakers are self-identified."
-msgstr ""
+msgstr "Muttersprachler sind selbst bezeichnet."
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L262
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L465
@@ -5053,7 +5054,7 @@ msgstr "Achtung! Dies ist nur eine Testseite! Alles, was du eingibst, wird auf j
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/audio_stats.php#L29
 msgid "Number of audio recordings by language"
-msgstr ""
+msgstr "Anzahl der Audioaufnahmen nach Sprache"
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/audio_stats.php#L48
 msgid "Browse audio for all languages"
@@ -5070,7 +5071,7 @@ msgstr "Monat"
 #. for example {monthInCalendar.calendar}
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/calendar.php#L60
 msgid "{monthInCalendar}"
-msgstr ""
+msgstr "{monthInCalendar}"
 
 #. used in the calendar on the Activity timeline page
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/calendar.php#L76
@@ -5148,46 +5149,50 @@ msgctxt "footer"
 msgid "FAQ"
 msgstr "Häufige Fragen"
 
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L78
+msgid "Rules and Guidelines"
+msgstr "Regeln und Richtlinien"
+
 #. section name in the footer
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L80
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L88
 msgid "Developers"
 msgstr "Entwickler"
 
 #. link text to the Tatoeba GitHub page in the footer (noun)
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L98
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L106
 msgid "GitHub"
 msgstr "GitHub"
 
 #. link text to the Tatoeba API page in the footer (noun)
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L108
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L116
 msgid "API"
-msgstr ""
+msgstr "API"
 
 #. section name in the footer
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L124
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L132
 msgid "About"
 msgstr "Über uns"
 
 #. link text to the Status page in the footer (noun)
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L152
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L160
 msgid "Status"
 msgstr "Status"
 
 #. link text to the Blog page in the footer (noun)
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L173
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L181
 msgid "Blog"
 msgstr "Netztagebuch (Blog)"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L208
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L216
 msgid "Our data is released under various Creative Commons licenses."
 msgstr "Unser Material wird unter verschiedenen Creative-Commons-Lizenzen veröffentlicht."
 
 #. link text (in the footer) to the section 6 of the Terms of use page
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L212
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L220
 msgid "More information"
 msgstr "Weitere Informationen"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L226
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L234
 msgid "If you love this content, please consider a <a href={}>donation</a>."
 msgstr "Wenn dir die angebotenen Inhalte gefallen, erwäge doch eine <a href={}>Spende</a>."
 
@@ -5312,7 +5317,7 @@ msgstr "Einen Kommentar schreiben"
 msgid ""
 "I confirm the links in my comment are legitimate and not included for SEO "
 "purposes."
-msgstr ""
+msgstr "Ich bestätige, dass die Links in meinem Kommentar seriös sind und nicht zu SEO-Zwecken eingefügt wurden."
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/sentence_comments/add_form.php#L48
 msgid "Submit comment"
@@ -5810,7 +5815,7 @@ msgstr "Nachricht hinzufügen: "
 msgid ""
 "I confirm the links in my wall post are legitimate and not included for SEO "
 "purposes."
-msgstr ""
+msgstr "Ich bestätige, dass die Links in meinem Beitrag auf meiner Pinnwand seriös sind und nicht zu SEO-Zwecken eingefügt wurden."
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/wall/edit_form.php#L7
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/wall/message.php#L22

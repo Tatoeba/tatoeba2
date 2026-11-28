@@ -2386,7 +2386,7 @@ msgstr "परवाना बदलून CC0 1.0 परवाना लाग�
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/about.php#L32
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/about.php#L37
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L129
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L137
 msgid "What is Tatoeba?"
 msgstr "तातोएबा काय आहे?"
 
@@ -2418,7 +2418,7 @@ msgstr "खालील व्हिडियो २०१० साली ब�
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/contact.php#L38
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/contact.php#L69
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L140
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L148
 msgid "Contact us"
 msgstr "आमच्याशी संपर्क साधा"
 
@@ -2440,7 +2440,7 @@ msgstr "आम्हाला फॉलो करा"
 
 #. link text to the Tatoeba Twitter account in the footer (noun)
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/contact.php#L60
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L183
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L191
 msgid "Twitter"
 msgstr "ट्विटर"
 
@@ -2450,7 +2450,7 @@ msgstr "तातोएबा ब्लॉग"
 
 #. link text to the Tatoeba Facebook page in the footer (noun)
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/contact.php#L62
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L193
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L201
 msgid "Facebook"
 msgstr "फेसबूक"
 
@@ -2749,7 +2749,7 @@ msgstr "प्रश्न किंवा विनंत्या असती
 #. title of the Downloads page
 #. / link text to the Downloads page in the footer (noun)
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/downloads.php#L190
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L86
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L94
 msgid "Downloads"
 msgstr "डाउनलोड"
 
@@ -3163,7 +3163,7 @@ msgid "We are sorry for the inconvenience."
 msgstr "गैरसोयीबद्दल आम्ही दिलगीर आहोत."
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/terms_of_use.php#L1
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L161
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L169
 msgid "Terms of use"
 msgstr "वापर अटी"
 
@@ -5130,46 +5130,50 @@ msgctxt "footer"
 msgid "FAQ"
 msgstr "फॅक"
 
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L78
+msgid "Rules and Guidelines"
+msgstr ""
+
 #. section name in the footer
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L80
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L88
 msgid "Developers"
 msgstr "विकासकांकरिता"
 
 #. link text to the Tatoeba GitHub page in the footer (noun)
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L98
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L106
 msgid "GitHub"
 msgstr "गिटहब"
 
 #. link text to the Tatoeba API page in the footer (noun)
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L108
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L116
 msgid "API"
 msgstr ""
 
 #. section name in the footer
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L124
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L132
 msgid "About"
 msgstr "तातोएबाविषयी"
 
 #. link text to the Status page in the footer (noun)
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L152
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L160
 msgid "Status"
 msgstr "स्थिती"
 
 #. link text to the Blog page in the footer (noun)
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L173
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L181
 msgid "Blog"
 msgstr "ब्लॉग"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L208
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L216
 msgid "Our data is released under various Creative Commons licenses."
 msgstr "आमचा डेटा विविध क्रिएटिव्ह कॉमन्स परवान्यांद्वारे उपलब्ध केला गेला आहे."
 
 #. link text (in the footer) to the section 6 of the Terms of use page
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L212
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L220
 msgid "More information"
 msgstr "अधिक माहिती"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L226
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L234
 msgid "If you love this content, please consider a <a href={}>donation</a>."
 msgstr "आपल्याला हे संकेतस्थळ आवडलं असेल तर कृपा करून <a href={}>देणगी द्यायचा</a> विचार करा."
 

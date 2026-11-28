@@ -8,6 +8,7 @@
 # Lisa <pfirsichbaeumchen@tatoeba.org>, 2025
 # Ricardo Vernaut Jr <rvj1444@gmail.com>, 2025
 # صفا الفليج <safaalfulaij@hotmail.com>, 2025
+# Onno Dirk Feldmann, 2026
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +17,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-07-07 09:25+0000\n"
 "PO-Revision-Date: 2018-05-16 13:53+0000\n"
-"Last-Translator: صفا الفليج <safaalfulaij@hotmail.com>, 2025\n"
+"Last-Translator: Onno Dirk Feldmann, 2026\n"
 "Language-Team: German (https://app.transifex.com/tatoeba/teams/28284/de/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -174,15 +175,15 @@ msgstr "Benutzereinstellungen"
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Users/edit.php#L86
 msgid "Profile picture"
-msgstr ""
+msgstr "Profilbild"
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Users/edit.php#L89
 msgid "Remove picture"
-msgstr ""
+msgstr "Bild entfernen"
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Users/edit.php#L102
 msgid "No picture set"
-msgstr ""
+msgstr "Kein Bild gesetzt"
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Users/edit.php#L109
 msgid "Id"
@@ -202,19 +203,19 @@ msgstr "Gruppe"
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Users/edit.php#L117
 msgid "Spamdexing status"
-msgstr ""
+msgstr "Spamindex-Status"
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Users/edit.php#L119
 msgid "Unknown (links restricted)"
-msgstr ""
+msgstr "Unbekannt (Links eingeschränkt)"
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Users/edit.php#L120
 msgid "Verified (links not restricted)"
-msgstr ""
+msgstr "Verifiziert (Links nicht eingeschränkt)"
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Users/edit.php#L121
 msgid "Legacy (links not restricted)"
-msgstr ""
+msgstr "Legacy (Links nicht eingeschränkt)"
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Users/edit.php#L131
 msgid "Level"
@@ -252,11 +253,11 @@ msgstr "Benachrichtigungen schicken"
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Users/edit.php#L169
 msgid "Profile is public"
-msgstr ""
+msgstr "Profil ist öffentlich"
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Users/edit.php#L180
 msgid "About spamdexing status"
-msgstr ""
+msgstr "Über den Spamindex-Status"
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Users/edit.php#L182
 msgid ""
@@ -272,12 +273,14 @@ msgid ""
 "\"Verified\" and \"legacy\" users can include any link anywhere without "
 "restriction."
 msgstr ""
+"\"Verifizierte\" und \"legacy\" User können jeden Link überall ohne "
+"Einschränkung einschließen."
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Users/edit.php#L184
 msgid ""
 "\"Legacy\" users created their account before this restriction was "
 "implemented."
-msgstr ""
+msgstr "\"Legacy\" User haben ihren Account vor dieser Einschränkung erstellt."
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Users/edit.php#L189
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/sentences/correctness.php#L57

@@ -517,7 +517,7 @@ msgid ""
 "Your comment was not saved because it contains outbound links. Please "
 "confirm the links are legitimate by ticking the checkbox below, and re-"
 "submit your comment."
-msgstr ""
+msgstr "Il tuo commento non è stato salvato perché contiene link verso l'esterno. Per favore, conferma che i link siano attendibili spuntando la casella qui sotto e di inviare nuovamente il commento."
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/src/Model/Table/SentencesListsTable.php#L197
 msgid "unnamed list"
@@ -621,7 +621,7 @@ msgid ""
 "Your message was not posted because it contains outbound links. Please "
 "confirm the links are legitimate by ticking the checkbox below, and re-"
 "submit your message."
-msgstr ""
+msgstr "Il tuo messaggio non è stato pubblicato perché contiene link verso siti esterni. Per favore, conferma che i link siano attendibili spuntando la casella qui sotto, quindi invia nuovamente il messaggio."
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/src/Queue/Task/SwitchSentencesLicenseTask.php#L59
 msgid "Result of license switch to CC0 1.0"
@@ -653,7 +653,7 @@ msgid ""
 "description. Because of spam concerns, new accounts need to be verified "
 "before they can use outbound links. Please remove any outbound link from "
 "your profile description in order to continue."
-msgstr ""
+msgstr "Spiacenti, non hai il permesso di inserire link nella descrizione del tuo profilo. Per prevenire lo spam, i nuovi account devono essere verificati prima di poter utilizzare link verso l'esterno. Per favore, rimuovi eventuali link esterni dalla descrizione del tuo profilo per poter proseguire."
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/src/Validation/Validation.php#L53
 msgid ""
@@ -661,7 +661,7 @@ msgid ""
 "Because of spam concerns, new accounts need to be verified before they can "
 "use outbound links. Please remove the homepage from your profile in order to"
 " continue."
-msgstr ""
+msgstr "Spiacenti, non hai il permesso di impostare una home page nel tuo profilo. Per prevenire lo spam, i nuovi account devono essere verificati prima di poter inserire link verso l'esterno. Per favore, rimuovi la home page dal tuo profilo per poter proseguire."
 
 #. this string is appended to each
 #. of the previous "Sorry" messages about links
@@ -1042,7 +1042,7 @@ msgstr "5: Madrelingua"
 #. created by a user that was later deleted
 #: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L60
 msgid "created by a former member"
-msgstr ""
+msgstr "creato da un ex membro"
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L71
 msgid "created by {listAuthor}"
@@ -2412,7 +2412,7 @@ msgstr "Cambia la licenza in CC0 1.0"
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/about.php#L32
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/about.php#L37
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L129
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L137
 msgid "What is Tatoeba?"
 msgstr "Che cos'è Tatoeba?"
 
@@ -2444,7 +2444,7 @@ msgstr "Il video qua sotto, realizzato nel 2010, presenta le idee di base di Tat
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/contact.php#L38
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/contact.php#L69
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L140
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L148
 msgid "Contact us"
 msgstr "Contattaci"
 
@@ -2466,7 +2466,7 @@ msgstr "Seguici"
 
 #. link text to the Tatoeba Twitter account in the footer (noun)
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/contact.php#L60
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L183
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L191
 msgid "Twitter"
 msgstr "Twitter"
 
@@ -2476,7 +2476,7 @@ msgstr "Blog di Tatoeba"
 
 #. link text to the Tatoeba Facebook page in the footer (noun)
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/contact.php#L62
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L193
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L201
 msgid "Facebook"
 msgstr "Facebook"
 
@@ -2775,7 +2775,7 @@ msgstr "Se hai delle domande o delle richieste, sentiti libero o libera di  <a h
 #. title of the Downloads page
 #. / link text to the Downloads page in the footer (noun)
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/downloads.php#L190
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L86
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L94
 msgid "Downloads"
 msgstr "Download"
 
@@ -3189,7 +3189,7 @@ msgid "We are sorry for the inconvenience."
 msgstr "Ci dispiace per l'inconveniente."
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/terms_of_use.php#L1
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L161
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L169
 msgid "Terms of use"
 msgstr "Condizioni d'uso"
 
@@ -3640,7 +3640,7 @@ msgstr "Errore di ricerca"
 #. button to open the advanced search option sidebar on mobile
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Sentences/search.php#L110
 msgid "Search filters ({numberOfCurrentlyActiveFilters})"
-msgstr ""
+msgstr "Criteri di ricerca ({numberOfCurrentlyActiveFilters})"
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Sentences/search.php#L124
 msgid ""
@@ -3663,12 +3663,12 @@ msgstr "Cerca: {keywords}"
 #. title for the sidebar on the search page
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Sentences/search.php#L204
 msgid "Search filters"
-msgstr ""
+msgstr "Criteri di ricerca"
 
 #. button on the sidebar on the search page (verb)
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Sentences/search.php#L208
 msgid "Reset search filters"
-msgstr ""
+msgstr "Azzera i criteri di ricerca"
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Sentences/search_disabled.php#L2
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Sentences/search_disabled.php#L7
@@ -5167,46 +5167,50 @@ msgctxt "footer"
 msgid "FAQ"
 msgstr "Domande frequenti"
 
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L78
+msgid "Rules and Guidelines"
+msgstr "Regole e linee guida"
+
 #. section name in the footer
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L80
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L88
 msgid "Developers"
 msgstr "Sviluppatori"
 
 #. link text to the Tatoeba GitHub page in the footer (noun)
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L98
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L106
 msgid "GitHub"
 msgstr "GitHub"
 
 #. link text to the Tatoeba API page in the footer (noun)
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L108
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L116
 msgid "API"
 msgstr "API"
 
 #. section name in the footer
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L124
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L132
 msgid "About"
 msgstr "Riguardo a Tatoeba"
 
 #. link text to the Status page in the footer (noun)
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L152
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L160
 msgid "Status"
 msgstr "Stato"
 
 #. link text to the Blog page in the footer (noun)
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L173
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L181
 msgid "Blog"
 msgstr "Blog"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L208
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L216
 msgid "Our data is released under various Creative Commons licenses."
 msgstr "I nostri dati sono pubblicati sotto diverse licenze Creative Commons."
 
 #. link text (in the footer) to the section 6 of the Terms of use page
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L212
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L220
 msgid "More information"
 msgstr "Ulteriori informazioni"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L226
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L234
 msgid "If you love this content, please consider a <a href={}>donation</a>."
 msgstr "Se ti piacciono i contenuti che vedi sul sito, prendi in considerazione l'idea di effettuare una <a href={}>donazione</a>, per favore."
 
