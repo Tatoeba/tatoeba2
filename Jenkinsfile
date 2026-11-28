@@ -27,4 +27,10 @@ pipeline {
       }
     }
   }
+  post {
+    always {
+      echo 'Removing .git directory to save disk space.'
+      sh 'rm -rf .git/'
+    }
+  }
 }
