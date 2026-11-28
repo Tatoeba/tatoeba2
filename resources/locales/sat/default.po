@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Tatoeba Website\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-11 06:17+0000\n"
+"POT-Creation-Date: 2026-07-07 09:25+0000\n"
 "PO-Revision-Date: 2014-10-05 13:32+0000\n"
 "Last-Translator: Prasanta Hembram <Prasantahembram720@gmail.com>, 2021-2024\n"
 "Language-Team: Santali (http://app.transifex.com/tatoeba/tatoeba_website/language/sat/)\n"
@@ -24,20 +24,12 @@ msgstr ""
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Contributions/of_user.php#L40
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Favorites/of_user.php#L39
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Reviews/of.php#L69
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Sentences/of_user.php#L45
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/of_user.php#L34
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Sentences/of_user.php#L40
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/of_user.php#L36
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Transcriptions/of.php#L45
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Wall/messages_of_user.php#L31
 msgid "There's no user called {username}"
 msgstr "{username} ᱧᱩᱛᱩᱢ ᱛᱮ ᱚᱠᱚᱭ ᱵᱮᱵᱷᱟᱨᱤᱭᱟᱹ ᱵᱟᱹᱱᱩᱜ ᱮᱭᱟ"
-
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/Controller/AppController.php#L174
-msgid "Your account has been suspended."
-msgstr "ᱟᱢᱟᱜ ᱮᱠᱟᱣᱩᱱᱴ ᱫᱚ ᱵᱚᱱᱫᱚ ᱮᱱᱟ ᱾"
-
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/Controller/AppController.php#L176
-msgid "Your account has been deactivated."
-msgstr "ᱟᱢᱟᱜ ᱮᱠᱟᱣᱩᱱᱴ ᱫᱚ ᱰᱤᱮᱠᱴᱤᱵᱷᱮᱴ ᱦᱩᱭ ᱟᱠᱟᱱᱟ ᱾"
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/src/Controller/AudioController.php#L130
 msgid "Your audio settings have been saved."
@@ -50,11 +42,11 @@ msgid ""
 "this."
 msgstr "ᱫᱚᱭᱟᱠᱟᱛᱮ ᱫᱩᱦᱲᱟᱹ ᱪᱮᱥᱴᱟᱭ ᱢᱮ ᱟᱨᱵᱟᱝ ᱱᱚᱶᱟ ᱠᱷᱚᱵᱚᱨ ᱞᱟᱹᱜᱤᱫ ᱟᱞᱮ ᱥᱚᱢᱯᱚᱨᱠ ᱞᱮᱯᱮ ᱾"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/Controller/LicensingController.php#L86
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/Controller/LicensingController.php#L91
 msgid "Please wait until the list is updated."
 msgstr "ᱫᱚᱭᱟᱠᱟᱛᱮ ᱦᱟᱹᱞᱤᱭᱟᱹᱠ ᱮᱱ ᱫᱷᱟᱹᱵᱤᱡ ᱛᱟᱹᱝᱜᱤ ᱛᱷᱟᱲ ᱯᱮ ᱾"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/Controller/LicensingController.php#L90
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/Controller/LicensingController.php#L95
 msgid "A license switch is already in progress."
 msgstr "ᱢᱤᱫᱴᱟᱹᱝ ᱞᱟᱭᱥᱮᱱᱥ ᱵᱩᱛᱟᱹᱢ ᱫᱚ ᱢᱟᱲᱟᱝ ᱠᱷᱚᱱ ᱜᱮ ᱪᱟᱹᱞᱩ ᱠᱟᱱᱟ ᱾"
 
@@ -76,7 +68,7 @@ msgid ""
 "this."
 msgstr "ᱞᱤᱝᱠ ᱚᱪᱚᱜᱽ ᱡᱷᱚᱜ ᱢᱤᱫᱴᱟᱹᱝ ᱦᱩᱰᱟᱹᱜ ᱦᱩᱭᱮᱱᱟ ᱾ ᱫᱚᱭᱟᱠᱟᱛᱮ ᱫᱩᱦᱲᱟᱹ ᱪᱮᱥᱴᱟᱭ ᱢᱮ ᱟᱨᱵᱟᱝ ᱱᱚᱶᱟ ᱠᱷᱚᱵᱚᱨ ᱞᱟᱹᱜᱤᱫ ᱟᱞᱮ ᱥᱚᱢᱯᱚᱨᱠ ᱞᱮᱯᱮ ᱾"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/Controller/PrivateMessagesController.php#L164
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/Controller/PrivateMessagesController.php#L166
 msgid "Folder \"{name}\" emptied."
 msgstr "ᱯᱚᱴᱚᱢ \"{name}\" ᱠᱷᱟᱹᱞᱤ ᱮᱱᱟ ᱾"
 
@@ -97,15 +89,15 @@ msgstr "ᱤᱠᱟᱹ ᱠᱟᱹᱧ ᱢᱮ, ᱟᱞᱮ ᱟᱢᱟᱜ ᱨᱤᱯᱚᱨ
 msgid "There is no sentence with id {number}"
 msgstr "ᱟᱭᱰᱤ {number} ᱡᱩᱲᱟᱹᱣ ᱟᱛᱮ ᱪᱮᱫ ᱟᱹᱭᱟᱹᱛ ᱜᱮ ᱵᱟᱹᱱᱩᱜᱼᱟ"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/Controller/SentenceCommentsController.php#L178
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/Controller/SentenceCommentsController.php#L157
 msgid "Your comment has been saved."
 msgstr "ᱟᱢᱟᱜ ᱞᱟᱹᱭ ᱠᱟᱛᱷᱟ ᱫᱚ ᱥᱟᱧᱪᱟᱣ ᱮᱱᱟ ᱾"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/Controller/SentenceCommentsController.php#L221
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/Controller/SentenceCommentsController.php#L200
 msgid "You do not have permission to edit this comment. "
 msgstr "ᱱᱚᱶᱟ ᱴᱤᱯᱚᱬᱤ ᱥᱟᱯᱲᱟᱣ ᱞᱟᱹᱜᱤᱫ ᱟᱢ ᱴᱷᱮᱱ ᱟᱫᱮᱨ ᱵᱟᱹᱱᱩᱜ ᱠᱟᱫᱟ ᱾"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/Controller/SentenceCommentsController.php#L225
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/Controller/SentenceCommentsController.php#L204
 #: github.com/Tatoeba/tatoeba2/tree/dev/src/Controller/WallController.php#L244
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/PrivateMessages/write.php#L55
 msgid ""
@@ -113,39 +105,39 @@ msgid ""
 " {email}."
 msgstr "ᱡᱩᱫᱤ ᱟᱢ ᱱᱚᱣᱟ ᱠᱷᱚᱵᱚᱨ ᱵᱷᱩᱞ ᱛᱮᱢ ᱧᱟᱢ ᱟᱠᱟᱫᱟ, ᱫᱟᱭᱟ ᱠᱟᱛᱮ ᱮᱰᱢᱤᱱᱤᱥᱴᱨᱮᱴᱟᱨ ᱠᱚ {email} ᱨᱮ ᱡᱚᱯᱚᱲᱟᱣ ᱢᱮ᱾"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/Controller/SentenceCommentsController.php#L250
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/Controller/SentenceCommentsController.php#L229
 msgid "Changes to your comment have been saved."
 msgstr "ᱟᱢᱟᱜ ᱠᱚᱢᱮᱱᱴ ᱨᱮ ᱵᱚᱫᱚᱞ ᱠᱚ ᱥᱟᱧᱪᱟᱣ ᱮᱱᱟ ᱾"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/Controller/SentencesController.php#L216
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/Controller/SentencesController.php#L217
 msgid "The sentence #{id} has been deleted."
 msgstr "ᱟᱹᱭᱟᱹᱛ #{id} ᱫᱚ ᱢᱮᱴᱟᱣ ᱮᱱᱟ ᱾"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/Controller/SentencesController.php#L222
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/Controller/SentencesController.php#L223
 msgid "Error: the sentence #{id} could not be deleted."
 msgstr "ᱦᱩᱰᱟᱹᱜ: ᱟᱹᱭᱟᱹᱛ #{id} ᱵᱟᱝ ᱢᱮᱴᱟᱣ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ᱾"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/Controller/SentencesController.php#L819
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/Controller/SentencesController.php#L818
 msgid "You are not allowed to change the license of this sentence."
 msgstr "ᱟᱢ ᱱᱚᱣᱟ ᱟᱹᱭᱟᱹᱛ ᱨᱮᱭᱟᱜ ᱞᱟᱭᱥᱮᱱᱥ ᱵᱚᱫᱚᱞ ᱞᱟᱹᱜᱤᱫ ᱫᱟᱣ ᱵᱟᱹᱱᱩᱜ ᱛᱟᱢᱟ᱾"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/Controller/SentencesController.php#L826
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/Controller/SentencesController.php#L825
 msgid "The license of the sentence has been changed to “{newLicense}”."
 msgstr "ᱟᱹᱭᱟᱹᱛ ᱨᱮᱭᱟᱜ ᱞᱟᱭᱥᱮᱱᱥ ᱫᱚ “{newLicense}” ᱨᱮ ᱵᱚᱫᱚᱞ ᱟᱠᱟᱱᱟ᱾"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/Controller/SentencesController.php#L831
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/Controller/SentencesController.php#L830
 msgid "Unable to change the license to “{newLicense}” because:"
 msgstr "ᱞᱟᱭᱥᱮᱱᱥ ᱵᱚᱫᱚᱞ ᱵᱟᱝ ᱫᱟᱲᱮᱭᱟᱜ ᱠᱟᱱᱟ “{newLicense}” ᱪᱮᱫᱟᱜ ᱥᱮ:"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/Controller/SentencesListsController.php#L145
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/Controller/SentencesListsController.php#L153
 msgid "You do not have permission to view this list."
 msgstr "ᱱᱚᱣᱟ ᱛᱟᱞᱠᱟ ᱧᱮᱞ ᱨᱮᱭᱟᱜ ᱟᱢ ᱴᱷᱮᱱ ᱟᱹᱭᱫᱟᱹᱨ ᱵᱟᱹᱱᱩᱜᱼᱟ ᱾"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/Controller/SentencesListsController.php#L297
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/Controller/SentencesListsController.php#L306
 msgid "The sentence could not be added to the list."
 msgstr "ᱟᱹᱭᱟᱹᱛ ᱫᱚ ᱛᱟᱞᱠᱟ ᱨᱮ ᱵᱟᱝ ᱥᱮᱞᱮᱫ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ ᱾"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/Controller/SentencesListsController.php#L503
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/Controller/SentencesListsController.php#L495
 msgid "You do not have permission to download this list."
 msgstr "ᱱᱚᱣᱟ ᱛᱟᱞᱠᱟ ᱰᱟᱩᱱᱞᱳᱰ ᱨᱮᱭᱟᱜ ᱟᱢ ᱴᱷᱮᱱ ᱟᱹᱭᱫᱟᱹᱨ ᱵᱟᱹᱱᱩᱜᱼᱟ ᱾"
 
@@ -156,7 +148,7 @@ msgid ""
 msgstr "ᱱᱚᱣᱟ ᱴᱮᱜᱽ ᱞᱟᱹᱜᱤᱫ ᱪᱮᱫ ᱟᱹᱭᱟᱹᱛ ᱵᱟᱹᱱᱩᱜᱼᱟ ᱾ ᱟᱢ ᱡᱟᱦᱟᱸ ᱴᱮᱜᱽ ᱮᱢ ᱯᱟᱱᱛᱮ ᱮᱫᱟ ᱚᱱᱟ ᱫᱚ ᱢᱮᱴᱟᱣ ᱮᱱᱟ ᱵᱟᱝᱠᱷᱟᱱ ᱵᱟᱹᱱᱩᱜᱼᱟ ᱾"
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/src/Controller/UserController.php#L95
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/Controller/VocabularyController.php#L71
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/Controller/VocabularyController.php#L75
 msgid "No user with this username: {username}"
 msgstr "ᱱᱚᱣᱟ ᱵᱮᱵᱷᱟᱨᱤᱭᱟᱹ ᱧᱩᱛᱩᱢ ᱥᱟᱶ ᱚᱠᱚᱭ ᱵᱮᱵᱷᱟᱨᱤᱭᱟᱹ ᱦᱚᱸ ᱵᱟᱹᱱᱩᱜ ᱠᱚᱣᱟ: {username}"
 
@@ -208,64 +200,52 @@ msgstr "ᱟᱢᱟᱜ ᱥᱮᱴᱤᱝ ᱫᱚ ᱥᱟᱧᱪᱟᱣ ᱮᱱᱟ ᱾"
 msgid "You have accepted the new terms of use."
 msgstr "ᱟᱢ ᱵᱮᱵᱷᱟᱨ ᱨᱮᱭᱟᱜ ᱱᱟᱶᱟ ᱥᱟᱨᱛ ᱮᱢ ᱟᱝᱜᱚᱪ ᱟᱠᱟᱫᱟ᱾"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/Controller/UsersController.php#L189
-msgid ""
-"This account has been marked inactive. You cannot log in with it anymore. "
-"Please contact an admin if this is a mistake."
-msgstr "ᱱᱚᱣᱟ ᱮᱠᱟᱣᱩᱱᱴ ᱫᱚ ᱤᱱᱮᱠᱴᱤᱵᱷ ᱞᱮᱠᱟ ᱪᱤᱱᱦᱟᱹ ᱟᱠᱟᱱᱟ ᱾ ᱟᱢ ᱱᱚᱣᱟ ᱥᱟᱶ ᱟᱨ ᱵᱟᱝ ᱞᱚᱜᱤᱱ ᱫᱟᱲᱮᱭᱟᱜᱼᱟᱢ ᱾ ᱱᱚᱣᱟ ᱵᱷᱩᱞ ᱠᱷᱟᱱ ᱫᱟᱭᱟ ᱠᱟᱛᱮ ᱢᱤᱫ ᱮᱰᱢᱤᱱ ᱥᱟᱶ ᱡᱚᱯᱚᱲᱟᱣ ᱢᱮ᱾"
-
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/Controller/UsersController.php#L199
-msgid ""
-"This account has been marked as a spammer. You cannot log in with it "
-"anymore. Please contact an admin if this is a mistake."
-msgstr "ᱱᱚᱣᱟ ᱮᱠᱟᱣᱩᱱᱴ ᱫᱚ ᱥᱯᱟᱢᱟᱨ ᱞᱮᱠᱟᱛᱮ ᱪᱤᱱᱦᱟᱹ ᱟᱠᱟᱱᱟ ᱾ ᱟᱢ ᱱᱚᱣᱟ ᱥᱟᱶ ᱟᱨ ᱵᱟᱝ ᱞᱚᱜᱤᱱ ᱫᱟᱲᱮᱭᱟᱜᱼᱟᱢ ᱾ ᱱᱚᱣᱟ ᱵᱷᱩᱞ ᱠᱷᱟᱱ ᱫᱟᱭᱟ ᱠᱟᱛᱮ ᱢᱤᱫ ᱮᱰᱢᱤᱱ ᱥᱟᱶ ᱡᱚᱯᱚᱲᱟᱣ ᱢᱮ᱾"
-
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/Controller/UsersController.php#L213
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/Controller/UsersController.php#L196
 msgid "You must fill in your username and password."
 msgstr "ᱟᱢ ᱟᱢᱟᱜ ᱵᱮᱵᱷᱟᱨᱤᱭᱟᱹ ᱧᱩᱛᱩᱢ ᱟᱨ ᱯᱟᱥᱣᱟᱨᱰ ᱯᱮᱨᱮᱡᱽ ᱞᱟᱹᱠᱛᱤᱭᱟᱢᱟ᱾"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/Controller/UsersController.php#L221
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/Controller/UsersController.php#L204
 msgid ""
 "Login failed. Make sure that your Caps Lock and Num Lock are not "
 "unintentionally turned on. Your password is case-sensitive."
 msgstr "ᱞᱚᱜᱤᱱ ᱵᱟᱝ ᱥᱟᱹᱛ ᱟᱠᱟᱱᱟ ᱾ ᱴᱷᱟᱹᱣᱠᱟᱹ ᱢᱮ ᱡᱮ ᱟᱢᱟᱜ ᱠᱮᱯᱥ ᱞᱚᱠ ᱟᱨ ᱱᱟᱢ ᱞᱚᱠ ᱵᱟᱝ ᱵᱩᱡᱷᱟᱹᱣ ᱠᱟᱛᱮ ᱵᱟᱝ ᱪᱟᱹᱞᱩ ᱟᱠᱟᱱᱟ ᱾ ᱟᱢᱟᱜ ᱫᱟᱱᱟᱝ ᱥᱟᱵᱟᱫᱽ ᱫᱚ ᱠᱮᱥ-ᱥᱮᱱᱥᱮᱴᱤᱵᱷ ᱜᱮᱭᱟ ᱾"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/Controller/UsersController.php#L333
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/Controller/UsersController.php#L309
 msgid "Welcome to Tatoeba!"
 msgstr "Tatoeba ᱛᱮ ᱥᱟᱹᱜᱩᱱ ᱫᱟᱨᱟᱢ!"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/Controller/UsersController.php#L337
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/Controller/UsersController.php#L313
 msgid ""
 "To start things off, we encourage you to read our <a href='{url}'>Quick "
 "Start Guide</a>. If you want to read it later, you will find the link at the"
 " bottom of any page on the website."
 msgstr "ᱡᱤᱱᱤᱥ ᱮᱦᱚᱵ ᱞᱟᱹᱜᱤᱫ, ᱟᱞᱮ ᱟᱢ ᱟᱞᱮᱭᱟᱜ <a href='{url}'>ᱩᱥᱟᱹᱨᱟ ᱮᱦᱚᱵ ᱜᱚᱲᱚ</a> ᱯᱟᱲᱦᱟᱣ ᱞᱟᱹᱜᱤᱫ ᱞᱮ ᱩᱫᱽᱜᱟᱹᱣ ᱢᱮᱭᱟ᱾ ᱡᱩᱫᱤ ᱟᱢ ᱛᱟᱭᱚᱢ ᱛᱮ ᱯᱟᱲᱦᱟᱣ ᱥᱟᱱᱟᱭᱮᱫ ᱢᱮᱭᱟ, ᱟᱢ ᱣᱮᱵᱽᱥᱟᱭᱤᱴ ᱨᱮ ᱡᱟᱦᱟᱱ ᱥᱟᱦᱴᱟ ᱨᱮᱭᱟᱜ ᱞᱟᱛᱟᱨ ᱨᱮ ᱞᱤᱝᱠ ᱮᱢ ᱧᱟᱢᱟ᱾"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/Controller/UsersController.php#L345
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/Controller/UsersController.php#L321
 msgid "We hope you'll enjoy your time here with us!"
 msgstr "ᱟᱞᱮ ᱟᱥᱟ ᱢᱮᱱᱟᱜ ᱛᱟᱞᱮ ᱟᱢ ᱱᱚᱸᱰᱮ ᱟᱞᱮ ᱥᱟᱶ ᱟᱢᱟᱜ ᱚᱠᱛᱚ ᱨᱟᱹᱥᱠᱟᱹᱢ ᱦᱟᱛᱟᱣᱟ!"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/Controller/UsersController.php#L356
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/Controller/UsersController.php#L332
 msgid "Please fix the form errors."
 msgstr "ᱫᱟᱭᱟ ᱠᱟᱛᱮ ᱯᱷᱚᱨᱢ ᱨᱮ ᱦᱩᱰᱟᱹᱜ ᱠᱚ ᱴᱷᱤᱠ ᱢᱮ᱾"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/Controller/UsersController.php#L389
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/Controller/UsersController.php#L365
 msgid "Your new password has been sent to {email}."
 msgstr "ᱟᱢᱟᱜ ᱱᱟᱶᱟ ᱫᱟᱱᱟᱝ ᱥᱟᱵᱟᱫᱽ {email} ᱨᱮ ᱠᱩᱞ ᱦᱩᱭ ᱟᱠᱟᱱᱟ᱾"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/Controller/UsersController.php#L394
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/Controller/UsersController.php#L370
 msgid "You may need to check your spam folder to find this message."
 msgstr "ᱱᱚᱣᱟ ᱠᱷᱚᱵᱚᱨ ᱯᱟᱱᱛᱮ ᱧᱟᱢ ᱞᱟᱹᱜᱤᱫ ᱟᱢ ᱟᱢᱟᱜ ᱥᱯᱟᱢ ᱯᱷᱚᱞᱰᱟᱨ ᱧᱮᱞ ᱞᱟᱹᱠᱛᱤ ᱦᱩᱭ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ᱾"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/Controller/UsersController.php#L402
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/Controller/UsersController.php#L378
 msgid "There is no registered user with this email address: "
 msgstr "ᱱᱚᱣᱟ ᱤᱢᱮᱞ ᱴᱷᱤᱠᱟᱹᱱᱟ ᱥᱟᱶ ᱚᱠᱚᱭ ᱦᱚᱸ ᱨᱮᱡᱤᱥᱴᱟᱨ ᱵᱮᱵᱷᱟᱨᱤᱭᱟᱹ ᱵᱟᱹᱱᱩᱜ ᱠᱚᱣᱟ:"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/Controller/UsersController.php#L425
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/Controller/UsersController.php#L401
 msgid "No user with this username: "
 msgstr "ᱱᱚᱣᱟ ᱵᱮᱵᱷᱟᱨᱤᱭᱟᱹ ᱧᱩᱛᱩᱢ ᱥᱟᱶ ᱚᱠᱚᱭ ᱵᱮᱵᱷᱟᱨᱤᱭᱟᱹ ᱦᱚᱸ ᱵᱟᱹᱱᱩᱜᱼᱟ:"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/Controller/UsersController.php#L461
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/Controller/UsersController.php#L437
 msgid "No user with this ID: {id}"
 msgstr "ᱱᱚᱶᱟ ID ᱥᱟᱶ ᱚᱠᱚᱭ ᱵᱮᱵᱷᱟᱨᱤᱭᱟᱹ ᱦᱚᱸ ᱵᱟᱹᱱᱩᱜ ᱠᱚᱣᱟ: {id}"
 
@@ -285,7 +265,7 @@ msgstr "ᱯᱟᱹᱨᱥᱤ ᱢᱮᱴᱟᱣ ᱮᱱᱟ"
 msgid "You cannot delete this language."
 msgstr "ᱟᱢ ᱱᱚᱶᱟ ᱯᱟᱹᱨᱥᱤ ᱵᱟᱝ ᱢᱮᱴᱟᱣ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ ᱾"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/Controller/VocabularyController.php#L131
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/Controller/VocabularyController.php#L138
 msgid "The vocabulary item '{vocabText}' already exists for this language."
 msgstr "ᱟᱹᱲᱟᱹ ᱥᱟᱵᱟᱫᱽ ᱡᱤᱱᱤᱥ '{vocabText}' ᱫᱚ ᱱᱚᱶᱟ ᱯᱟᱹᱨᱥᱤ ᱞᱟᱹᱜᱤᱫ ᱞᱟᱦᱟ ᱠᱷᱚᱱ ᱜᱮ ᱢᱮᱱᱟᱜᱼᱟ ᱾"
 
@@ -336,14 +316,14 @@ msgstr "“ᱛᱟᱞᱠᱟ ᱮᱞ ᱥᱟᱶ ᱥᱟᱹᱜᱟᱹᱭ ᱢᱮᱱᱟ�
 #. This string will be preceded by
 #. “Warning: the following criteria have been
 #. ignored:”
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/Form/SentencesSearchForm.php#L481
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/Form/SentencesSearchForm.php#L470
 msgid "“sentence is orphan”, because “sentence owner” is set to a username"
 msgstr "“ᱟᱹᱭᱟᱹᱛ ᱫᱚ ᱟᱭᱛᱟᱱ ᱜᱮᱭᱟ”, ᱪᱮᱫᱟᱜ ᱥᱮ “ᱟᱹᱭᱟᱹᱛ ᱢᱟᱞᱤᱠ” ᱫᱚ ᱵᱮᱵᱷᱟᱨᱤᱭᱟᱹ ᱧᱩᱛᱩᱢ ᱛᱮ ᱥᱮᱴ ᱟᱠᱟᱱᱟ"
 
 #. This string will be preceded by
 #. “Warning: the following criteria have been
 #. ignored:”
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/Form/SentencesSearchForm.php#L492
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/Form/SentencesSearchForm.php#L481
 msgid ""
 "“translation is orphan”, because “translation owner” is set to a username"
 msgstr "“ᱛᱚᱨᱡᱚᱢᱟ ᱫᱚ ᱟᱛᱢᱟ”, ᱪᱮᱫᱟᱜ ᱥᱮ “ᱛᱚᱨᱡᱚᱢᱟ ᱢᱟᱞᱤᱠ” ᱫᱚ ᱵᱮᱵᱷᱟᱨᱤᱭᱟᱹ ᱧᱩᱛᱩᱢ ᱛᱮ ᱥᱮᱴ ᱟᱠᱟᱱᱟ"
@@ -351,7 +331,7 @@ msgstr "“ᱛᱚᱨᱡᱚᱢᱟ ᱫᱚ ᱟᱛᱢᱟ”, ᱪᱮᱫᱟᱜ ᱥᱮ 
 #. This string will be preceded by
 #. “Warning: the following criteria have been
 #. ignored:”
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/Form/SentencesSearchForm.php#L513
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/Form/SentencesSearchForm.php#L502
 msgid ""
 "“owned by a self-identified native”, because the criterion “owned by: "
 "{username}” is set whereas he or she is not a self-identified native in the "
@@ -415,6 +395,26 @@ msgstr "ᱞᱟᱭᱥᱮᱱᱥᱤᱝ ᱮᱴᱠᱮᱴᱚᱬᱮ"
 #: github.com/Tatoeba/tatoeba2/tree/dev/src/Mailer/UserMailer.php#L37
 msgid "Tatoeba, new password"
 msgstr "ᱛᱟᱴᱚᱭᱵᱟ, ᱱᱟᱶᱟ ᱯᱟᱥᱣᱟᱨᱰ"
+
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/Middleware/AutoLogoutMiddleware.php#L27
+msgid ""
+"This account has been marked as a spammer. You cannot log in with it "
+"anymore. Please contact an admin if this is a mistake."
+msgstr "ᱱᱚᱣᱟ ᱮᱠᱟᱣᱩᱱᱴ ᱫᱚ ᱥᱯᱟᱢᱟᱨ ᱞᱮᱠᱟᱛᱮ ᱪᱤᱱᱦᱟᱹ ᱟᱠᱟᱱᱟ ᱾ ᱟᱢ ᱱᱚᱣᱟ ᱥᱟᱶ ᱟᱨ ᱵᱟᱝ ᱞᱚᱜᱤᱱ ᱫᱟᱲᱮᱭᱟᱜᱼᱟᱢ ᱾ ᱱᱚᱣᱟ ᱵᱷᱩᱞ ᱠᱷᱟᱱ ᱫᱟᱭᱟ ᱠᱟᱛᱮ ᱢᱤᱫ ᱮᱰᱢᱤᱱ ᱥᱟᱶ ᱡᱚᱯᱚᱲᱟᱣ ᱢᱮ᱾"
+
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/Middleware/AutoLogoutMiddleware.php#L32
+msgid "Your account has been suspended."
+msgstr "ᱟᱢᱟᱜ ᱮᱠᱟᱣᱩᱱᱴ ᱫᱚ ᱵᱚᱱᱫᱚ ᱮᱱᱟ ᱾"
+
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/Middleware/AutoLogoutMiddleware.php#L38
+msgid ""
+"This account has been marked inactive. You cannot log in with it anymore. "
+"Please contact an admin if this is a mistake."
+msgstr "ᱱᱚᱣᱟ ᱮᱠᱟᱣᱩᱱᱴ ᱫᱚ ᱤᱱᱮᱠᱴᱤᱵᱷ ᱞᱮᱠᱟ ᱪᱤᱱᱦᱟᱹ ᱟᱠᱟᱱᱟ ᱾ ᱟᱢ ᱱᱚᱣᱟ ᱥᱟᱶ ᱟᱨ ᱵᱟᱝ ᱞᱚᱜᱤᱱ ᱫᱟᱲᱮᱭᱟᱜᱼᱟᱢ ᱾ ᱱᱚᱣᱟ ᱵᱷᱩᱞ ᱠᱷᱟᱱ ᱫᱟᱭᱟ ᱠᱟᱛᱮ ᱢᱤᱫ ᱮᱰᱢᱤᱱ ᱥᱟᱶ ᱡᱚᱯᱚᱲᱟᱣ ᱢᱮ᱾"
+
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/Middleware/AutoLogoutMiddleware.php#L43
+msgid "Your account has been deactivated."
+msgstr "ᱟᱢᱟᱜ ᱮᱠᱟᱣᱩᱱᱴ ᱫᱚ ᱰᱤᱮᱠᱴᱤᱵᱷᱮᱴ ᱦᱩᱭ ᱟᱠᱟᱱᱟ ᱾"
 
 #. this special string allows you to tweak how language
 #. names are displayed when they are not used inside another string.
@@ -490,25 +490,25 @@ msgstr "ᱟᱹᱭᱟᱹᱛ ᱟᱭᱤ ᱰᱤ [ᱴᱮᱵᱽ] ᱟᱹᱭᱟᱹᱛ �
 msgid "Sentences to switch to CC0"
 msgstr "CC0 ᱨᱮ ᱵᱚᱫᱚᱞ ᱞᱟᱹᱜᱤᱫ ᱟᱹᱭᱟᱹᱛ ᱠᱚ"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/Model/Table/PrivateMessagesTable.php#L76
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/Model/Table/PrivateMessagesTable.php#L78
 msgid "You cannot send an empty message."
 msgstr "ᱟᱢ ᱠᱷᱟᱹᱞᱤ ᱠᱷᱚᱵᱚᱨ ᱵᱟᱢ ᱵᱷᱮᱡᱟ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ᱾"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/Model/Table/PrivateMessagesTable.php#L82
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/Model/Table/PrivateMessagesTable.php#L84
 msgid "You must fill the \"To\" field."
 msgstr "ᱟᱢ ᱫᱚ \"ᱛᱮ\" ᱯᱟᱦᱴᱟ ᱯᱮᱨᱮᱡᱽ ᱞᱟᱹᱠᱛᱤᱭᱟᱢᱟ᱾"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/Model/Table/PrivateMessagesTable.php#L320
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/Model/Table/PrivateMessagesTable.php#L312
 msgid ""
 "The user {username} to whom you want to send this message does not exist. "
 "Please try with another username."
 msgstr "ᱵᱮᱵᱷᱟᱨᱤᱭᱟᱹ {username} ᱡᱟᱦᱟᱸᱭ ᱴᱷᱮᱱ ᱟᱢ ᱱᱚᱣᱟ ᱠᱷᱚᱵᱚᱨ ᱵᱷᱮᱡᱟ ᱥᱟᱱᱟᱭᱮᱫ ᱢᱮᱭᱟ ᱩᱱᱤ ᱫᱚ ᱵᱟᱭ ᱛᱟᱦᱮᱸ ᱠᱟᱱᱟ᱾ ᱫᱟᱭᱟ ᱠᱟᱛᱮ ᱮᱴᱟᱜ ᱵᱮᱵᱷᱟᱨᱤᱭᱟᱹ ᱧᱩᱛᱩᱢ ᱛᱮ ᱪᱮᱥᱴᱟᱭ ᱢᱮ᱾"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/Model/Table/SentenceCommentsTable.php#L72
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/Model/Table/SentenceCommentsTable.php#L74
 msgid "Comments cannot be empty."
 msgstr "ᱛᱷᱩᱛᱤ ᱠᱚ ᱠᱷᱟᱹᱞᱤ ᱵᱟᱝ ᱦᱩᱭ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ᱾"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/Model/Table/SentenceCommentsTable.php#L78
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/Model/Table/SentenceCommentsTable.php#L80
 msgid ""
 "Your comment was not saved because it contains outbound links. Please "
 "confirm the links are legitimate by ticking the checkbox below, and re-"
@@ -521,125 +521,125 @@ msgstr "ᱵᱤᱱ ᱧᱩᱛᱩᱢ ᱛᱟᱞᱠᱟ"
 
 #. This string will be preceded by "Unable to
 #. change the license to “{newLicense}” because:"
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/Model/Table/SentencesTable.php#L134
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/Model/Table/SentencesTable.php#L150
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/Model/Table/SentencesTable.php#L137
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/Model/Table/SentencesTable.php#L153
 msgid "This is not a valid license."
 msgstr "ᱱᱚᱣᱟ ᱫᱚ ᱢᱟᱱᱭᱚ ᱞᱟᱭᱥᱮᱱᱥ ᱫᱚ ᱵᱟᱝ ᱠᱟᱱᱟ ᱾"
 
 #. This string will be preceded by "Unable to
 #. change the license to “{newLicense}” because:"
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/Model/Table/SentencesTable.php#L141
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/Model/Table/SentencesTable.php#L144
 msgid "This sentence is already under that license."
 msgstr "ᱱᱚᱣᱟ ᱟᱹᱭᱟᱹᱛ ᱫᱚ ᱞᱟᱦᱟ ᱠᱷᱚᱱ ᱜᱮ ᱚᱱᱟ ᱞᱟᱭᱥᱮᱱᱥ ᱞᱟᱛᱟᱨ ᱨᱮ ᱢᱮᱱᱟᱜᱼᱟ ᱾"
 
 #. This string will be preceded by "Unable to
 #. change the license to “{newLicense}” because:"
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/Model/Table/SentencesTable.php#L234
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/Model/Table/SentencesTable.php#L237
 msgid ""
 "The sentence needs to be original (not initially derived from translation)."
 msgstr "ᱟᱹᱭᱟᱹᱛ ᱫᱚ ᱟᱥᱚᱞ ᱦᱩᱭᱩᱜ ᱞᱟᱹᱠᱛᱤᱭᱟ (ᱮᱛᱚᱦᱚᱵ ᱨᱮ ᱛᱚᱨᱡᱚ ᱠᱷᱚᱱ ᱵᱟᱝ ᱚᱰᱚᱠ ᱟᱠᱟᱱᱟ)᱾"
 
 #. This string will be preceded by "Unable to
 #. change the license to “{newLicense}” because:"
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/Model/Table/SentencesTable.php#L242
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/Model/Table/SentencesTable.php#L245
 msgid "You're not the owner of this sentence."
 msgstr "ᱟᱢ ᱱᱚᱣᱟ ᱟᱹᱭᱟᱹᱛ ᱨᱮᱱ ᱢᱟᱞᱤᱠ ᱫᱚ ᱵᱟᱝ ᱠᱟᱱᱟᱢ ᱾"
 
 #. This string will be preceded by "Unable to
 #. change the license to “{newLicense}” because:"
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/Model/Table/SentencesTable.php#L249
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/Model/Table/SentencesTable.php#L252
 msgid "The owner of the sentence needs to be its original creator."
 msgstr "ᱟᱹᱭᱟᱹᱛ ᱨᱮᱱ ᱢᱟᱞᱤᱠ ᱫᱚ ᱱᱚᱣᱟ ᱨᱮᱱ ᱟᱥᱚᱞ ᱥᱤᱨᱡᱚᱱ ᱦᱩᱭ ᱞᱟᱹᱠᱛᱤᱭᱟᱭᱟ᱾"
 
 #. This string will be preceded by "Unable to
 #. change the license to “{newLicense}” because:"
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/Model/Table/SentencesTable.php#L262
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/Model/Table/SentencesTable.php#L265
 msgid "You can only switch to a more permissive license."
 msgstr "ᱟᱢ ᱫᱚ ᱠᱷᱟᱹᱞᱤ ᱵᱟᱹᱲᱛᱤ ᱟᱹᱭᱫᱟᱹᱨ ᱞᱟᱭᱥᱮᱱᱥ ᱛᱮᱢ ᱵᱚᱫᱚᱞ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ᱾"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/Model/Table/UsersTable.php#L86
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/Model/Table/UsersTable.php#L97
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/Model/Table/UsersTable.php#L107
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/Model/Table/UsersTable.php#L87
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/Model/Table/UsersTable.php#L98
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/Model/Table/UsersTable.php#L108
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Users/register.php#L92
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Users/register.php#L138
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Users/register.php#L186
 msgid "Field required"
 msgstr "ᱯᱷᱤᱞᱰ ᱞᱟᱹᱠᱛᱤᱭᱟᱱᱟ"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/Model/Table/UsersTable.php#L87
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/Model/Table/UsersTable.php#L88
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Users/register.php#L95
 msgid "Username must be at least two characters long"
 msgstr "ᱵᱮᱵᱷᱟᱨᱤᱭᱟᱹ ᱧᱩᱛᱩᱢ ᱠᱚᱢ ᱥᱮ ᱠᱚᱢ ᱵᱟᱨ ᱪᱤᱠᱤ ᱡᱮᱞᱮᱝ ᱦᱩᱭᱩᱜ ᱞᱟᱹᱠᱛᱤᱭᱟ"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/Model/Table/UsersTable.php#L88
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/Model/Table/UsersTable.php#L89
 msgid "Username must be at most 20 characters long"
 msgstr "ᱵᱮᱵᱷᱟᱨᱤᱭᱟᱹ ᱧᱩᱛᱩᱢ ᱫᱚ ᱵᱟᱹᱲᱛᱤ ᱒᱐ ᱪᱤᱠᱤ ᱡᱮᱞᱮᱝ ᱦᱩᱭᱩᱜ ᱞᱟᱹᱠᱛᱤᱭᱟ"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/Model/Table/UsersTable.php#L91
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/Model/Table/UsersTable.php#L92
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Users/register.php#L98
 msgid "Username can only contain letters, numbers, or underscore"
 msgstr "ᱵᱮᱵᱷᱟᱨᱤᱭᱟᱹ ᱧᱩᱛᱩᱢ ᱨᱮ ᱥᱩᱢᱩᱝ ᱪᱤᱠᱤ, ᱮᱞᱠᱷᱟ, ᱵᱟᱝᱠᱷᱟᱱ ᱟᱱᱰᱟᱨᱥᱠᱚᱨ ᱛᱟᱦᱮᱸ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/Model/Table/UsersTable.php#L98
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/Model/Table/UsersTable.php#L99
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Users/register.php#L141
 msgid "Password must be at least 6 characters long"
 msgstr "ᱫᱟᱱᱟᱝ ᱥᱟᱵᱟᱫᱽ ᱠᱚᱢ ᱥᱮ ᱠᱚᱢ ᱖ ᱪᱤᱠᱤ ᱡᱮᱞᱮᱝ ᱦᱩᱭᱩᱜ ᱞᱟᱹᱠᱛᱤᱭᱟ"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/Model/Table/UsersTable.php#L104
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/Model/Table/UsersTable.php#L105
 msgid "Failed to change email address. Please enter a proper email address."
 msgstr "ᱤᱢᱮᱞ ᱴᱷᱤᱠᱟᱹᱱᱟ ᱵᱚᱫᱚᱞ ᱵᱟᱝ ᱦᱩᱭ ᱞᱮᱱᱟ ᱾ ᱫᱟᱭᱟ ᱠᱟᱛᱮ ᱢᱤᱫ ᱴᱷᱤᱠ ᱤᱢᱮᱞ ᱴᱷᱤᱠᱟᱹᱱᱟ ᱮᱢ ᱢᱮ᱾"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/Model/Table/UsersTable.php#L147
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/Model/Table/UsersTable.php#L148
 msgid "The entered birthday is an invalid date. Please try again."
 msgstr "ᱮᱢ ᱟᱠᱟᱱ ᱡᱟᱱᱟᱢ ᱢᱟᱦᱟᱸ ᱫᱚ ᱵᱟᱝ ᱴᱷᱤᱠ ᱢᱟᱹᱦᱤᱛ ᱠᱟᱱᱟ ᱾ ᱫᱟᱭᱟ ᱠᱟᱛᱮ ᱫᱚᱦᱲᱟ ᱠᱩᱨᱩᱢᱩᱴᱩᱭ ᱢᱮ᱾"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/Model/Table/UsersTable.php#L157
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/Model/Table/UsersTable.php#L158
 msgid ""
 "The entered birthday is incomplete. Accepted birthdays: full date, month and"
 " day, year and month, only year."
 msgstr "ᱮᱢ ᱟᱠᱟᱱ ᱡᱟᱱᱟᱢ ᱢᱟᱦᱟᱸ ᱫᱚ ᱵᱟᱝ ᱯᱩᱨᱟᱹᱣ ᱟᱠᱟᱱᱟ ᱾ ᱥᱤᱠᱟᱨ ᱡᱟᱱᱟᱢ ᱢᱟᱦᱟᱸ: ᱯᱩᱨᱟᱹ ᱢᱟᱹᱦᱤᱛ, ᱪᱟᱸᱫᱚ ᱟᱨ ᱢᱟᱦᱟᱸ, ᱥᱮᱨᱢᱟ ᱟᱨ ᱪᱟᱸᱫᱚ, ᱮᱠᱮᱱ ᱥᱮᱨᱢᱟ ᱾"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/Model/Table/UsersTable.php#L249
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/Model/Table/UsersTable.php#L250
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Users/register.php#L101
 msgid "Username already taken."
 msgstr "ᱵᱮᱵᱷᱟᱨᱤᱭᱟᱹ ᱧᱩᱛᱩᱢ ᱞᱟᱦᱟ ᱨᱮ ᱦᱟᱛᱟᱣ ᱟᱠᱟᱱᱟ ᱾"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/Model/Table/UsersTable.php#L250
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/Model/Table/UsersTable.php#L251
 msgid "That email address already exists. Please try another."
 msgstr "ᱚᱱᱟ ᱤᱢᱮᱞ ᱴᱷᱤᱠᱟᱹᱱᱟ ᱞᱟᱦᱟ ᱠᱷᱚᱱ ᱜᱮ ᱢᱮᱱᱟᱜᱼᱟ ᱾ ᱫᱟᱭᱟ ᱠᱟᱛᱮ ᱮᱴᱟᱜ ᱪᱮᱥᱴᱟᱭ ᱢᱮ᱾"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/Model/Table/WallTable.php#L84
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/Model/Table/WallTable.php#L85
 msgid "You cannot save an empty message."
 msgstr "ᱟᱢ ᱠᱷᱟᱹᱞᱤ ᱠᱷᱚᱵᱚᱨ ᱵᱟᱢ ᱥᱟᱧᱪᱟᱣ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ᱾"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/Model/Table/WallTable.php#L90
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/Model/Table/WallTable.php#L91
 msgid ""
 "Your message was not posted because it contains outbound links. Please "
 "confirm the links are legitimate by ticking the checkbox below, and re-"
 "submit your message."
 msgstr "ᱟᱢᱟᱜ ᱠᱷᱚᱵᱚᱨ ᱵᱟᱝ ᱯᱚᱥᱴ ᱞᱮᱱᱟ ᱪᱮᱫᱟᱜ ᱥᱮ ᱱᱚᱣᱟ ᱨᱮ ᱟᱩᱴᱵᱟᱩᱱᱰ ᱞᱤᱝᱠ ᱢᱮᱱᱟᱜᱼᱟ ᱾ ᱫᱟᱭᱟ ᱠᱟᱛᱮ ᱞᱟᱛᱟᱨ ᱨᱮ ᱮᱢ ᱟᱠᱟᱱ ᱪᱮᱠᱵᱚᱠᱥ ᱨᱮ ᱴᱤᱠ ᱠᱟᱛᱮ ᱞᱤᱝᱠ ᱠᱚ ᱡᱟᱹᱛᱤᱭᱟᱱ ᱜᱮᱭᱟ ᱢᱮᱱᱛᱮ ᱴᱷᱟᱹᱣᱠᱟᱹᱭ ᱢᱮ, ᱟᱨ ᱟᱢᱟᱜ ᱥᱟᱱᱫᱮᱥ ᱫᱚᱦᱲᱟ ᱡᱚᱢᱟᱣ ᱢᱮ ᱾"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/Shell/Task/QueueSwitchSentencesLicenseTask.php#L63
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/Queue/Task/SwitchSentencesLicenseTask.php#L59
 msgid "Result of license switch to CC0 1.0"
 msgstr "ᱥᱤᱥᱤ᱐ ᱑.᱐ ᱨᱮ ᱞᱟᱭᱥᱮᱱᱥ ᱥᱣᱤᱪ ᱨᱮᱭᱟᱜ ᱚᱨᱡᱚ"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/Shell/Task/QueueSwitchSentencesLicenseTask.php#L87
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/Queue/Task/SwitchSentencesLicenseTask.php#L83
 msgid ""
 "Unable to change the license of sentence {id} to “{newLicense}” because:"
 msgstr "ᱟᱹᱭᱟᱹᱛ ᱨᱮᱭᱟᱜ ᱞᱟᱭᱥᱮᱱᱥ ᱵᱚᱫᱚᱞ ᱵᱟᱝ ᱫᱟᱲᱮᱭᱟᱜ ᱠᱟᱱᱟ {id} ᱫᱚ “{newLicense}” ᱪᱮᱫᱟᱜ ᱥᱮ:"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/Shell/Task/QueueSwitchSentencesLicenseTask.php#L113
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/Queue/Task/SwitchSentencesLicenseTask.php#L109
 msgid "License switch started on {date} at {time} UTC."
 msgstr "ᱞᱟᱭᱥᱮᱱᱥ ᱥᱣᱤᱪ ᱫᱚ {date} ᱨᱮ {ᱚᱠᱛᱚ} UTC ᱨᱮ ᱮᱦᱚᱵ ᱮᱱᱟ᱾"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/Shell/Task/QueueSwitchSentencesLicenseTask.php#L118
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/Queue/Task/SwitchSentencesLicenseTask.php#L114
 msgid "Successfully changed the license of {n} sentence."
 msgid_plural "Successfully changed the license of {n} sentences."
 msgstr[0] "ᱱᱟᱯᱟᱭ ᱥᱟᱞᱟᱜ {n} ᱟᱹᱭᱟᱹᱛ ᱨᱮᱭᱟᱜ ᱞᱟᱭᱥᱮᱱᱥ ᱵᱚᱫᱚᱞ ᱮᱱᱟ᱾"
 msgstr[1] "ᱱᱟᱯᱟᱭ ᱥᱟᱞᱟᱜ {n} ᱟᱹᱭᱟᱹᱛᱠᱤᱱ ᱨᱮᱭᱟᱜ ᱞᱟᱭᱥᱮᱱᱥ ᱵᱚᱫᱚᱞ ᱮᱱᱟ᱾"
 msgstr[2] "ᱱᱟᱯᱟᱭ ᱥᱟᱞᱟᱜ {n} ᱟᱹᱭᱟᱹᱛᱠᱚ ᱨᱮᱭᱟᱜ ᱞᱟᱭᱥᱮᱱᱥ ᱵᱚᱫᱚᱞ ᱮᱱᱟ᱾"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/Shell/Task/QueueSwitchSentencesLicenseTask.php#L125
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/Queue/Task/SwitchSentencesLicenseTask.php#L121
 msgid "License switch completed on {date} at {time} UTC."
 msgstr "ᱞᱟᱭᱥᱮᱱᱥ ᱥᱣᱤᱪ ᱫᱚ {date} ᱨᱮ {ᱚᱠᱛᱚ} UTC ᱨᱮ ᱯᱩᱨᱟᱹᱣ ᱮᱱᱟ ᱾"
 
@@ -783,7 +783,7 @@ msgstr "ᱩᱠᱩ"
 #: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/CommentsHelper.php#L130
 #: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/MenuHelper.php#L485
 #: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/WallHelper.php#L231
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/show.php#L132
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/show.php#L121
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/User/profile.php#L175
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/User/profile.php#L178
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/User/profile.php#L231
@@ -815,13 +815,13 @@ msgid "Delete"
 msgstr "ᱢᱮᱴᱟᱣ ᱢᱮ"
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/CommentsHelper.php#L151
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L462
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L472
 #: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/MenuHelper.php#L446
 #: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/PrivateMessagesHelper.php#L86
 #: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/WallHelper.php#L253
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/PrivateMessages/folder.php#L79
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/PrivateMessages/folder.php#L123
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/show_angular.php#L113
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/show_angular.php#L102
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/User/profile.php#L362
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/sentences/sentence_menu.php#L33
 msgid "Are you sure?"
@@ -834,7 +834,7 @@ msgstr "ᱯᱟᱹᱨᱥᱤ ᱞᱮᱠᱷᱟᱛᱮ ᱪᱷᱟᱹᱱᱤ"
 #: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/CommonModulesHelper.php#L129
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentenceComments/of_user.php#L67
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentenceComments/on_sentences_of_user.php#L65
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Sentences/of_user.php#L118
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Sentences/of_user.php#L113
 msgid "Go back to previous page"
 msgstr "ᱞᱟᱦᱟ ᱥᱟᱦᱴᱟ ᱨᱮ ᱨᱩᱣᱟᱹᱲᱚᱜ ᱢᱮ"
 
@@ -979,7 +979,7 @@ msgstr "ᱡᱟᱦᱱᱟᱜ ᱵᱟᱝ"
 #. / option used in language selection dropdown for
 #. "Show translations in" in advanced search form
 #: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/LanguagesHelper.php#L195
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L93
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L98
 msgctxt "show-translations-in"
 msgid "All languages"
 msgstr "ᱥᱟᱱᱟᱢ ᱯᱟᱹᱨᱥᱤ"
@@ -1034,140 +1034,144 @@ msgstr "᱔: ᱯᱷᱞᱩᱭᱮᱱᱴ"
 msgid "5: Native level"
 msgstr "᱕: ᱫᱤᱥᱚᱢ ᱛᱷᱟᱠ"
 
+#. refers to a sentences list
+#. created by a user that was later deleted
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L60
+msgid "created by a former member"
+msgstr ""
+
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L71
+msgid "created by {listAuthor}"
+msgstr "{ᱛᱟᱹᱞᱤᱥ ᱚᱱᱚᱞᱤᱭᱟᱹ} ᱦᱚᱛᱮᱛᱮ ᱵᱮᱱᱟᱣ ᱟᱠᱟᱱᱟ"
+
 #. sort option in list of lists
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L76
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L98
 msgid "created"
 msgstr "ᱛᱮᱭᱟᱨ ᱮᱱᱟ"
 
 #. sort option in list of lists
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L82
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L104
 msgid "last updated"
 msgstr "ᱢᱩᱪᱟᱹᱫ ᱟᱯᱰᱮᱴ ᱦᱩᱭ ᱟᱠᱟᱱᱟ"
 
 #. string used as a placeholder for
 #. the name of a list when it happens to be empty
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L153
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L175
 msgid "(unnamed list)"
 msgstr "(ᱵᱤᱱ ᱧᱩᱛᱩᱢ ᱛᱟᱞᱠᱟ)"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L179
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/show.php#L63
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/show_angular.php#L58
-msgid "created by {listAuthor}"
-msgstr "{ᱛᱟᱹᱞᱤᱥ ᱚᱱᱚᱞᱤᱭᱟᱹ} ᱦᱚᱛᱮᱛᱮ ᱵᱮᱱᱟᱣ ᱟᱠᱟᱱᱟ"
-
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L212
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L222
 msgid "Number of sentences"
 msgstr "ᱟᱹᱭᱟᱹᱛ ᱠᱚ ᱨᱮᱭᱟᱜ ᱮᱞ"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L233
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L243
 msgid "Back to all lists"
 msgstr "ᱥᱟᱱᱟᱢ ᱛᱟᱞᱠᱟ ᱨᱮ ᱨᱩᱣᱟᱹᱲ ᱢᱮ"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L256
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L266
 msgid "Back to this list"
 msgstr "ᱱᱚᱣᱟ ᱛᱟᱞᱠᱟ ᱨᱮ ᱨᱩᱣᱟᱹᱲ ᱢᱮ"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L285
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/show_angular.php#L100
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L295
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/show_angular.php#L89
 msgid "Download this list"
 msgstr "ᱱᱚᱶᱟ ᱞᱤᱥᱴᱤ ᱰᱟᱣᱱᱞᱚᱰ ᱢᱮ"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L303
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L313
 #: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ShowAllHelper.php#L164
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L87
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L92
 msgid "Show translations in:"
 msgstr "ᱛᱚᱨᱡᱚᱢᱟ ᱩᱫᱩᱜ ᱢᱮ:"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L334
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L344
 #: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ShowAllHelper.php#L138
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Activities/translate_sentences.php#L116
 msgid "Sentences in:"
 msgstr "ᱟᱹᱭᱟᱹᱛ ᱠᱚ ᱨᱮ:"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L360
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L370
 msgid "List visibility"
 msgstr "ᱧᱮᱞᱚᱜ ᱥᱩᱪᱤ"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L377
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L387
 msgid ""
 "The list is accessible to anyone and is listed on the 'Browse by list' page,"
 " as well as on the sentence page for every sentence it contains."
 msgstr "ᱱᱚᱣᱟ ᱛᱟᱞᱠᱟ ᱫᱚ ᱡᱟᱦᱟᱸᱭ ᱦᱚᱲ ᱜᱮ ᱥᱮᱴᱮᱨ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ ᱟᱨ 'ᱛᱟᱞᱠᱟ ᱛᱮ ᱵᱽᱨᱟᱣᱩᱡᱽ' ᱥᱟᱦᱴᱟ ᱨᱮ ᱥᱩᱪᱤ ᱢᱮᱱᱟᱜᱼᱟ, ᱟᱨ ᱥᱟᱶᱛᱮ ᱱᱚᱣᱟ ᱨᱮ ᱢᱮᱱᱟᱜ ᱥᱟᱱᱟᱢ ᱟᱹᱭᱟᱹᱛ ᱞᱟᱹᱜᱤᱫ ᱟᱹᱭᱟᱹᱛ ᱥᱟᱦᱴᱟ ᱨᱮ ᱦᱚᱸ ᱢᱮᱱᱟᱜᱼᱟ᱾"
 
 #. visibility option of a list
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L381
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L391
 msgid "Public"
 msgstr "ᱥᱟᱱᱟᱢ ᱦᱚᱲ"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L384
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L394
 msgid ""
 "The list is accessible to anyone and is listed on the 'Browse by list' page."
 msgstr "ᱱᱚᱣᱟ ᱛᱟᱞᱠᱟ ᱫᱚ ᱡᱟᱦᱟᱸᱭ ᱠᱚ ᱜᱮ ᱥᱮᱴᱮᱨ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ ᱠᱚ ᱟᱨ 'ᱛᱟᱞᱠᱟ ᱛᱮ ᱵᱽᱨᱟᱣᱩᱡᱽ' ᱥᱟᱦᱴᱟ ᱨᱮ ᱥᱩᱪᱤ ᱟᱠᱟᱱᱟ ᱾"
 
 #. visibility option of a list
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L387
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L397
 msgid "Listed"
 msgstr "ᱥᱩᱪᱤ ᱟᱠᱟᱱᱟ"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L390
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L400
 msgid ""
 "The list is accessible to anyone but is not listed on the 'Browse by list' "
 "page."
 msgstr "ᱱᱚᱣᱟ ᱛᱟᱞᱠᱟ ᱫᱚ ᱡᱟᱦᱟᱸᱭ ᱠᱚ ᱜᱮ ᱥᱮᱴᱮᱨ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ ᱢᱮᱱᱠᱷᱟᱱ 'ᱛᱟᱞᱠᱟ ᱛᱮ ᱵᱽᱨᱟᱣᱩᱡᱽ' ᱥᱟᱦᱴᱟ ᱨᱮ ᱵᱟᱝ ᱛᱟᱞᱠᱟ ᱟᱠᱟᱱᱟ ᱾"
 
 #. visibility option of a list
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L393
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L403
 msgid "Unlisted"
 msgstr "ᱵᱤᱱ ᱥᱩᱪᱤ ᱟᱠᱟᱱ"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L396
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L406
 msgid "The list is accessible only to you."
 msgstr "ᱱᱚᱣᱟ ᱛᱟᱞᱠᱟ ᱫᱚ ᱥᱩᱢᱩᱝ ᱟᱢ ᱞᱟᱹᱜᱤᱫ ᱥᱮᱴᱮᱨᱚᱜ ᱜᱮᱭᱟ ᱾"
 
 #. visibility option of a list
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L398
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L408
 msgid "Private"
 msgstr "ᱯᱨᱟᱭᱣᱮᱴ"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L422
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L432
 msgid "Who can add/remove sentences"
 msgstr "ᱚᱠᱚᱭ ᱟᱹᱭᱟᱹᱛ ᱠᱚ ᱥᱮᱞᱮᱫ/ᱚᱪᱚᱜ ᱫᱟᱲᱮᱭᱟᱜᱼᱟᱭ"
 
 #. option when choosing who can edit a list
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L438
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L448
 msgid "Anyone"
 msgstr "ᱡᱟᱦᱟᱸᱭ ᱜᱮ"
 
 #. option when choosing who can edit a list
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L442
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L452
 msgid "Only me"
 msgstr "ᱠᱷᱟᱹᱞᱤ ᱤᱧ ᱜᱮ"
 
 #. option when choosing who can edit a list
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L446
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L456
 msgid "No one (list inactive)"
 msgstr "ᱚᱠᱚᱭ ᱦᱚᱸ ᱵᱟᱝ (ᱛᱟᱞᱠᱟ ᱤᱱᱮᱠᱴᱤᱵᱷ)"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L467
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/show_angular.php#L115
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L477
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/show_angular.php#L104
 msgid "Delete this list"
 msgstr "ᱱᱚᱶᱟ ᱞᱤᱥᱴᱤ ᱫᱚ ᱢᱮᱴᱟᱣ ᱢᱮ"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L521
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L531
 msgid "Remove sentence {number} from list"
 msgstr "ᱛᱟᱞᱠᱟ ᱠᱷᱚᱱ ᱟᱹᱭᱟᱹᱛ {number} ᱚᱪᱚᱜᱽ ᱢᱮ"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L530
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L540
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/sentences_lists/sentence_in_list.php#L36
 msgid "Remove from list"
 msgstr "ᱛᱟᱞᱠᱟ ᱠᱷᱚᱱ ᱚᱪᱚᱜᱽ ᱢᱮ"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L545
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L555
 msgid "Remove this sentence from '{listName}'."
 msgstr "ᱱᱚᱣᱟ ᱟᱹᱭᱟᱹᱛ '{listName}' ᱠᱷᱚᱱ ᱚᱪᱚᱜᱽ ᱢᱮ᱾"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L591
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L601
 msgid "Add a sentence to this list : "
 msgstr "ᱱᱚᱣᱟ ᱛᱟᱞᱠᱟ ᱨᱮ ᱢᱤᱫ ᱟᱹᱭᱟᱹᱛ ᱥᱮᱞᱮᱫ ᱢᱮ :"
 
@@ -1178,17 +1182,17 @@ msgstr "ᱱᱚᱣᱟ ᱛᱟᱞᱠᱟ ᱨᱮ ᱢᱤᱫ ᱟᱹᱭᱟᱹᱛ ᱥᱮ�
 #. / submit button of list name edition form
 #. / closing button of error message on user language addition form
 #. / submit button of new sentence addition form
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L597
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L607
 #: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/MenuHelper.php#L392
 #: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/SentencesHelper.php#L699
 #: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/TranscriptionsHelper.php#L114
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/show.php#L148
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/show.php#L137
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/User/profile.php#L491
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/sentences/add_sentences_jquery.php#L77
 msgid "OK"
 msgstr "ᱴᱷᱤᱠ"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L610
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L620
 msgid ""
 "NOTE : You can also add existing sentences with this icon {addToListButton} "
 "(while <a href=\"{url}\">browsing</a> for instance)."
@@ -1198,32 +1202,32 @@ msgstr "ᱱᱚᱴ : ᱟᱢ ᱱᱚᱶᱟ ᱟᱭᱠᱚᱱ {addToListButton} ᱥᱟ
 #. / header text in sidebar on pages related to sentences lists
 #. / section title in the Downloads page
 #. / link to the user's lists on profile page sidebar
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L636
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L749
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L646
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L759
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/downloads.php#L375
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/users_menu.php#L70
 msgid "Lists"
 msgstr "ᱥᱩᱪᱤ"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L677
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L687
 msgid "Create a new list"
 msgstr "ᱢᱤᱫᱴᱟᱹᱝ ᱱᱟᱶᱟ ᱞᱤᱥᱴᱤ ᱛᱮᱭᱟᱨ ᱢᱮ"
 
 #. field for the name of a list to create (noun)
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L689
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L699
 msgctxt "list"
 msgid "Name"
 msgstr "ᱧᱩᱛᱩᱢ"
 
 #. button to create a new list from the lists of list page (verb)
 #. / button to create a new list directly from a sentence block
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L694
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L704
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/sentences/list_form.php#L9
 msgid "Create"
 msgstr "ᱛᱮᱭᱟᱨ ᱢᱮ"
 
 #. header text in List of lists page (noun)
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L712
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L722
 msgctxt "header"
 msgid "Search"
 msgstr "ᱥᱮᱸᱫᱽᱨᱟ"
@@ -1233,37 +1237,37 @@ msgstr "ᱥᱮᱸᱫᱽᱨᱟ"
 #. / search button in All tags page (verb)
 #. / search button in All members page (verb)
 #. / search form submit button (verb)
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L733
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L743
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Favorites/of_user.php#L91
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Tags/view_all.php#L52
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Users/all.php#L58
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L505
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L527
 msgctxt "button"
 msgid "Search"
 msgstr "ᱥᱮᱸᱫᱽᱨᱟ"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L759
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L769
 msgid "All public lists"
 msgstr "ᱥᱟᱱᱟᱢ ᱯᱟᱹᱵᱤᱞ ᱛᱟᱞᱠᱟ"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L770
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L780
 msgid "Collaborative lists"
 msgstr "ᱥᱚᱦᱚᱫ ᱛᱟᱞᱠᱟ"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L783
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L809
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L793
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L819
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/space.php#L139
 msgid "My lists"
 msgstr "ᱤᱧᱟᱜ ᱛᱟᱞᱠᱟ"
 
 #. dropdown option when no list is selected (used to filter by list in
 #. advanced search)
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L798
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L808
 msgctxt "list"
 msgid "Unspecified"
 msgstr "ᱵᱤᱱ ᱩᱱᱩᱫᱩᱜ"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L810
+#: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/ListsHelper.php#L820
 msgid "Other lists"
 msgstr "ᱮᱴᱟᱜ ᱛᱟᱞᱠᱟ"
 
@@ -1537,14 +1541,12 @@ msgid "Next page [Ctrl+→]"
 msgstr "ᱤᱱᱟᱹ ᱛᱟᱭᱚᱢᱟᱜ ᱥᱟᱦᱴᱟ [Ctrl+→]"
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/PaginationHelper.php#L153
-msgid ""
-"Only the sentence with the most-recently added audio file is displayed here."
+msgid "Only the most recently added audio recording is displayed here."
 msgid_plural ""
-"Only sentences with the {n} most-recently added audio files are displayed "
-"here."
-msgstr[0] "ᱥᱩᱢᱩᱝ ᱥᱟᱱᱟᱢ ᱠᱷᱚᱱ ᱱᱮᱛᱟᱨ ᱥᱮᱞᱮᱫ ᱟᱠᱟᱱ ᱚᱰᱤᱭᱚ ᱨᱮᱫ ᱥᱟᱶ ᱟᱹᱭᱟᱹᱛ ᱜᱮ ᱱᱚᱸᱰᱮ ᱩᱫᱩᱜ ᱟᱠᱟᱱᱟ ᱾"
-msgstr[1] "ᱥᱩᱢᱩᱝ ᱟᱹᱭᱟᱹᱛᱠᱤᱱ ᱥᱟᱶ {n} ᱡᱚᱛᱚ ᱠᱷᱚᱱ ᱱᱮᱛᱟᱨ ᱥᱮᱞᱮᱫ ᱟᱠᱟᱱ ᱚᱰᱤᱭᱚ ᱨᱮᱫ ᱠᱚ ᱱᱚᱸᱰᱮ ᱩᱫᱩᱜ ᱟᱠᱟᱱᱟ ᱾"
-msgstr[2] "ᱥᱩᱢᱩᱝ ᱟᱹᱭᱟᱹᱛ ᱠᱚ ᱥᱟᱶ {n} ᱡᱚᱛᱚ ᱠᱷᱚᱱ ᱱᱮᱛᱟᱨ ᱥᱮᱞᱮᱫ ᱟᱠᱟᱱ ᱚᱰᱤᱭᱚ ᱨᱮᱫ ᱠᱚ ᱱᱚᱸᱰᱮ ᱩᱫᱩᱜ ᱟᱠᱟᱱᱟ ᱾"
+"Only the {n} most recently added audio recordings are displayed here."
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/PaginationHelper.php#L160
 msgid "Only the last contribution is displayed here."
@@ -1689,8 +1691,8 @@ msgstr "ᱛᱚᱨᱡᱚᱢᱟ :"
 #: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/SentencesHelper.php#L364
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/User/language.php#L68
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/User/profile.php#L430
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L78
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L336
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L81
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L353
 msgid "Language:"
 msgstr "ᱯᱟᱹᱨᱥᱤ:"
 
@@ -1716,8 +1718,8 @@ msgstr "ᱛᱚᱨᱡᱚ ᱡᱚᱢᱟᱣ ᱢᱮ"
 #: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/SentencesHelper.php#L409
 #: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/SentencesHelper.php#L701
 #: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/TranscriptionsHelper.php#L116
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/show.php#L150
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/show_angular.php#L163
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/show.php#L139
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/show_angular.php#L152
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/User/language.php#L153
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/User/profile.php#L499
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Users/login_dialog_template.php#L77
@@ -2030,29 +2032,29 @@ msgstr "ᱥᱚᱨᱮᱥ ᱦᱮᱣᱟ: ᱥᱩᱢᱩᱝ ᱟᱢᱟᱜ ᱫᱟᱹᱛ�
 
 #. field name in search form (noun)
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Activities/translate_sentences.php#L169
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L467
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L489
 msgid "Order:"
 msgstr "ᱛᱷᱟᱨ:"
 
 #. sort order radio option in Translate sentences page (noun)
 #. / sort order dropdown option in advanced search form (noun)
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Activities/translate_sentences.php#L174
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L478
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L500
 msgid "Random"
 msgstr "ᱨᱮᱱᱰᱚᱢ"
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Activities/translate_sentences.php#L177
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L474
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L496
 msgid "Fewest words first"
 msgstr "ᱯᱩᱭᱞᱩ ᱨᱮ ᱠᱚᱢ ᱟᱹᱲᱟᱹ"
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Activities/translate_sentences.php#L180
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L476
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L498
 msgid "Last modified first"
 msgstr "ᱢᱩᱪᱟᱹᱫ ᱥᱚᱫᱚᱨ ᱟᱠᱟᱱ ᱯᱩᱭᱞᱩ"
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Activities/translate_sentences.php#L183
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L475
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L497
 msgid "Last created first"
 msgstr "ᱢᱩᱪᱟᱹᱫ ᱛᱮ ᱵᱮᱱᱟᱣ ᱞᱮᱱᱟ"
 
@@ -2142,7 +2144,7 @@ msgstr "ᱚᱪᱚᱜᱽ"
 #. / submit button of sentence text edition form (verb)
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/AngularTemplates/edit_vocabulary.php#L61
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Audio/of.php#L64
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/show_angular.php#L167
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/show_angular.php#L156
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/User/edit_profile.php#L182
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/User/language.php#L34
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/User/settings.php#L352
@@ -2319,7 +2321,7 @@ msgstr "ᱠᱩᱥᱤᱭᱟᱱᱟᱜ ᱱᱟᱯᱟᱭ ᱥᱟᱞᱟᱜ ᱚᱪᱚᱜ
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Favorites/of_user.php#L62
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Reviews/of.php#L122
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Sentences/of_user.php#L125
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Sentences/of_user.php#L120
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Transcriptions/of.php#L57
 msgid "(total {{count}})"
 msgstr "(ᱢᱩᱴ {{count}})"
@@ -2406,7 +2408,7 @@ msgstr "ᱞᱟᱭᱥᱮᱱᱥ ᱵᱚᱫᱚᱞ ᱢᱮ ᱥᱤᱥᱤ᱐ ᱑.᱐ ᱨ
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/about.php#L32
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/about.php#L37
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L129
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L137
 msgid "What is Tatoeba?"
 msgstr "ᱛᱟᱴᱚᱭᱵᱟ ᱫᱚ ᱪᱮᱫ ᱠᱟᱱᱟ?"
 
@@ -2438,7 +2440,7 @@ msgstr "ᱞᱟᱛᱟᱨ ᱨᱮ ᱮᱢ ᱟᱠᱟᱱ ᱵᱷᱤᱰᱤᱭᱳ, ᱒᱐
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/contact.php#L38
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/contact.php#L69
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L140
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L148
 msgid "Contact us"
 msgstr "ᱟᱞᱮ ᱥᱟᱶ ᱡᱚᱯᱚᱲᱟᱣ ᱢᱮ"
 
@@ -2460,7 +2462,7 @@ msgstr "ᱟᱞᱮ ᱯᱟᱧᱡᱟ ᱞᱮᱢ"
 
 #. link text to the Tatoeba Twitter account in the footer (noun)
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/contact.php#L60
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L183
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L191
 msgid "Twitter"
 msgstr "Twitter"
 
@@ -2470,7 +2472,7 @@ msgstr "ᱛᱟᱛᱳᱭᱵᱟ ᱵᱽᱞᱚᱜᱽ"
 
 #. link text to the Tatoeba Facebook page in the footer (noun)
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/contact.php#L62
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L193
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L201
 msgid "Facebook"
 msgstr "Facebook"
 
@@ -2647,7 +2649,7 @@ msgstr "ᱞᱤᱥᱴ ᱟᱭᱤ ᱰᱤ"
 
 #. field name in Fields and structure on Downloads page
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/downloads.php#L77
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/show_angular.php#L156
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/show_angular.php#L145
 msgid "List name"
 msgstr "ᱛᱟᱞᱠᱟ ᱧᱩᱛᱩᱢ"
 
@@ -2769,7 +2771,7 @@ msgstr "ᱡᱩᱫᱤ ᱟᱢ ᱴᱷᱮᱱ ᱠᱩᱠᱞᱤ ᱟᱨ ᱵᱟᱝ ᱱᱮ
 #. title of the Downloads page
 #. / link text to the Downloads page in the footer (noun)
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/downloads.php#L190
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L86
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L94
 msgid "Downloads"
 msgstr "ᱰᱟᱩᱱᱞᱳᱰ ᱠᱚ"
 
@@ -2951,74 +2953,74 @@ msgstr "ᱥᱚᱦᱚᱫ ᱵᱟᱝᱠᱷᱟᱱ ᱵᱤᱠᱚᱞᱯᱚ ᱥᱠᱨᱤ
 
 #. title of the Help page (noun)
 #. / link text to the Help page in the footer (noun)
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/help.php#L29
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/help.php#L31
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L67
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/search_bar.php#L81
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/search_bar.php#L86
 msgid "Help"
 msgstr "ᱜᱚᱲᱚ"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/help.php#L34
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/help.php#L36
 msgid "Need more help?"
 msgstr "ᱟᱨᱦᱚᱸ ᱜᱚᱲᱚ ᱞᱟᱹᱠᱛᱤᱜ ᱠᱟᱱᱟ?"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/help.php#L38
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/help.php#L40
 msgid "You can check out the <a href=\"{}\">FAQ</a>."
 msgstr "ᱟᱢ <a href=\"{}\">FAQ</a> ᱧᱮᱞ ᱫᱟᱲᱮᱭᱟᱜᱼᱟᱢ᱾"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/help.php#L46
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/help.php#L48
 msgid ""
 "If you cannot find the answer to your question, do not hesitate to <a "
 "href=\"{}\">contact us</a>."
 msgstr "ᱤᱧ <a href=\"{}\">ᱵᱮᱵᱷᱟᱨ ᱨᱮᱭᱟᱜ ᱥᱟᱨᱛ ᱤᱧ ᱟᱝᱜᱚᱪ ᱮᱫᱟ</a>ᱟᱢ ᱡᱩᱫᱤ ᱟᱢᱟᱜ ᱠᱩᱠᱞᱤ ᱨᱮᱭᱟᱜ ᱛᱮᱞᱟ ᱵᱟᱢ ᱧᱟᱢ ᱫᱟᱲᱮᱭᱟᱜ-ᱟ, ᱮᱱᱠᱷᱟᱱ <a href=\"{}\">ᱟᱞᱮ ᱥᱟᱶ ᱡᱚᱯᱚᱲᱟᱣ ᱞᱟᱹᱜᱤᱫ ᱟᱞᱚᱢ ᱫᱤᱜᱽᱫᱷᱟᱹᱜ-ᱟ</a>."
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/help.php#L62
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/help.php#L64
 msgid "Getting started"
 msgstr "ᱮᱦᱚᱵᱚᱜ ᱠᱟᱱᱟ"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/help.php#L69
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/help.php#L71
 msgid ""
 "If you have no idea what to do now that you are registered, you can "
 "introduce yourself on the <a href=\"{wall}\">Wall</a>, or join our <a "
 "href=\"{chatroom}\">chatroom</a>. We will give you a purpose. :)"
 msgstr "ᱡᱩᱫᱤ ᱟᱢ ᱨᱮᱡᱤᱥᱴᱟᱨ ᱦᱩᱭ ᱠᱟᱛᱮ ᱪᱮᱫ ᱪᱤᱠᱟᱹ ᱦᱩᱭᱩᱜ ᱛᱟᱢᱟ ᱚᱱᱟ ᱵᱟᱢ ᱵᱩᱡᱷᱟᱹᱣ ᱫᱟᱲᱮᱭᱟᱜ ᱠᱟᱱᱟ, ᱟᱢ <a href=\"{wall}\">ᱵᱷᱤᱛ</a> ᱨᱮ ᱟᱢᱟᱜ ᱩᱯᱨᱩᱢ ᱮᱢ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ, ᱟᱨ ᱵᱟᱝ ᱟᱞᱮᱭᱟᱜ <a href=\"{chatroom}\">ᱪᱮᱴᱨᱩᱢ</a> ᱨᱮ ᱥᱮᱞᱮᱫᱚᱜ ᱢᱮ. ᱟᱞᱮ ᱟᱢ ᱢᱤᱫ ᱡᱚᱥ ᱞᱮ ᱮᱢᱟᱢᱟ᱾ :)"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/help.php#L85
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/help.php#L87
 msgid ""
 "If you think this project is awesome and would like to help actively, here "
 "is a link you <strong>MUST</strong> read:"
 msgstr "ᱡᱩᱫᱤ ᱟᱢ ᱱᱚᱣᱟ ᱯᱨᱚᱡᱮᱠᱴ ᱫᱚ ᱟᱹᱰᱤ ᱵᱮᱥ ᱮᱢ ᱩᱭᱦᱟᱹᱨ ᱮᱫᱟ ᱟᱨ ᱮᱠᱴᱤᱵᱷ ᱞᱮᱠᱟᱛᱮ ᱜᱚᱲᱚ ᱮᱢ ᱥᱟᱱᱟᱭᱮᱫ ᱢᱮᱭᱟ, ᱱᱚᱸᱰᱮ ᱢᱤᱫ ᱞᱤᱝᱠ ᱢᱮᱱᱟᱜᱼᱟ ᱡᱟᱦᱟᱸ ᱫᱚ ᱟᱢ ᱯᱟᱲᱦᱟᱣ ᱞᱟᱹᱠᱛᱤᱭᱟᱢᱟ:"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/help.php#L97
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/help.php#L99
 msgid ""
 "That being said, welcome to Tatoeba! We hope you'll enjoy being part of this"
 " project :)"
 msgstr "ᱚᱱᱟ ᱞᱟᱹᱭ ᱦᱩᱭᱩᱜ ᱠᱟᱱᱟ, ᱛᱟᱴᱚᱭᱵᱟ ᱛᱮ ᱥᱟᱹᱜᱩᱱ ᱫᱟᱨᱟᱢ! ᱟᱞᱮ ᱟᱥᱟ ᱢᱮᱱᱟᱜ ᱛᱟᱞᱮᱭᱟ ᱟᱢ ᱱᱚᱣᱟ ᱯᱨᱚᱡᱮᱠᱴ ᱨᱮᱱᱟᱜ ᱦᱟᱹᱴᱤᱧ ᱠᱟᱛᱮ ᱨᱟᱹᱥᱠᱟᱹᱢ ᱟᱹᱭᱠᱟᱹᱣᱟ :)"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/help.php#L108
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/help.php#L110
 msgid "Important links"
 msgstr "ᱞᱟᱹᱠᱛᱤᱭᱟᱱ ᱞᱤᱝᱠ"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/help.php#L130
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/help.php#L132
 msgid "Adding new sentences"
 msgstr "ᱱᱟᱶᱟ ᱟᱹᱭᱟᱹᱛ ᱠᱚ ᱥᱮᱞᱮᱫ ᱢᱮ"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/help.php#L131
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/help.php#L133
 msgid "There are two ways to add new sentences."
 msgstr "ᱱᱟᱶᱟ ᱟᱹᱭᱟᱹᱛ ᱥᱮᱞᱮᱫ ᱨᱮᱭᱟᱜ ᱵᱟᱨ ᱞᱮᱠᱟ ᱢᱮᱱᱟᱜᱼᱟ ᱾"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/help.php#L137
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/help.php#L139
 msgid ""
 "Choose <a href=\"{}\">Add sentences</a> from the <strong>Contribute</strong>"
 " menu at the top of each page."
 msgstr "ᱵᱟᱪᱷᱟᱣ ᱢᱮ <a href=\"{}\">ᱟᱹᱭᱟᱹᱛ ᱥᱮᱞᱮᱫ ᱢᱮ</a> ᱥᱟᱱᱟᱢ ᱥᱟᱦᱴᱟ ᱨᱮᱭᱟᱜ ᱪᱮᱛᱟᱱ ᱨᱮ ᱢᱮᱱᱟᱜ <strong>ᱮᱱᱮᱢ</strong> ᱢᱮᱱᱩ ᱠᱷᱚᱱ ᱾"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/help.php#L153
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/help.php#L155
 msgid ""
 "By creating a new <a href=\"{}\">list</a>, and going to the edit page for "
 "that list."
 msgstr "ᱢᱤᱫ ᱱᱟᱶᱟ <a href=\"{}\">ᱛᱟᱞᱠᱟ</a> ᱵᱮᱱᱟᱣ ᱠᱟᱛᱮ, ᱟᱨ ᱚᱱᱟ ᱛᱟᱞᱠᱟ ᱞᱟᱹᱜᱤᱫ ᱥᱟᱯᱲᱟᱣ ᱥᱟᱦᱴᱟ ᱨᱮ ᱪᱟᱞᱟᱣ ᱠᱟᱛᱮ ᱾"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/help.php#L170
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/help.php#L172
 msgid ""
 "Even though there are many sentences in Tatoeba, there is still a lot of "
 "vocabulary that is not covered. This is why we encourage you to add new "
@@ -3026,44 +3028,44 @@ msgid ""
 "into any language."
 msgstr "ᱡᱩᱫᱤ ᱦᱚᱸ ᱛᱟᱛᱳᱭᱮᱵᱟ ᱨᱮ ᱟᱭᱢᱟ ᱟᱹᱭᱟᱹᱛ ᱢᱮᱱᱟᱜᱼᱟ, ᱱᱤᱛ ᱦᱚᱸ ᱟᱹᱰᱤ ᱟᱭᱢᱟ ᱟᱹᱲᱟᱹ ᱢᱮᱱᱟᱜᱼᱟ ᱚᱠᱟ ᱫᱚ ᱵᱟᱝ ᱥᱟᱯᱲᱟᱣ ᱟᱠᱟᱱᱟ ᱾ ᱱᱚᱶᱟ ᱠᱷᱟᱹᱛᱤᱨ ᱜᱮ ᱟᱞᱮ ᱟᱢ ᱱᱟᱶᱟ ᱟᱹᱭᱟᱹᱛ ᱥᱟᱶ ᱱᱟᱶᱟ ᱟᱹᱲᱟᱹ ᱥᱟᱶ ᱥᱮᱞᱮᱫ ᱞᱟᱹᱜᱤᱫ ᱞᱮ ᱩᱫᱽᱜᱟᱹᱣ ᱢᱮᱭᱟ, ᱟᱢ ᱡᱟᱦᱟᱱ ᱯᱟᱹᱨᱥᱤ ᱨᱮ ᱛᱚᱨᱡᱚ ᱵᱟᱢ ᱵᱟᱰᱟᱭ ᱠᱚᱜ ᱨᱮᱦᱚᱸ ᱾"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/help.php#L180
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/help.php#L182
 msgid "Translating sentences"
 msgstr "ᱟᱹᱭᱟᱹᱛ ᱠᱚ ᱨᱮᱭᱟᱜ ᱛᱚᱨᱡᱚᱢᱟ"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/help.php#L184
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/help.php#L186
 msgid ""
 "Translating is one of the most important tasks in Tatoeba, since the main "
 "goal of the project is to gather sentences translated into many languages."
 msgstr "ᱛᱚᱨᱡᱚᱢ ᱫᱚ ᱛᱟᱛᱳᱭᱮᱵᱟ ᱨᱮ ᱢᱤᱫ ᱥᱮᱬᱟ ᱠᱟᱹᱢᱤ ᱠᱟᱱᱟ, ᱪᱮᱫᱟᱜ ᱥᱮ ᱯᱨᱚᱡᱮᱠᱴ ᱨᱮᱭᱟᱜ ᱢᱩᱬ ᱡᱚᱥ ᱫᱚ ᱟᱭᱢᱟ ᱯᱟᱹᱨᱥᱤ ᱨᱮ ᱛᱚᱨᱡᱚᱢ ᱟᱠᱟᱱ ᱟᱹᱭᱟᱹᱛ ᱠᱚ ᱢᱤᱫᱴᱟᱝ ᱛᱮ ᱫᱚᱦᱚ ᱠᱟᱱᱟ᱾"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/help.php#L194
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/help.php#L196
 msgid ""
 "You can translate a sentence from pretty much everywhere. Just click on this"
 " icon {translateButton} whenever you see it."
 msgstr "ᱟᱢ ᱥᱟᱱᱟᱢ ᱡᱟᱭᱜᱟ ᱠᱷᱚᱱ ᱟᱹᱭᱟᱹᱛ ᱛᱚᱨᱡᱚᱢ ᱫᱟᱲᱮᱭᱟᱜᱼᱟᱢ᱾ ᱱᱚᱣᱟ ᱪᱤᱱᱦᱟᱹ ᱨᱮ ᱚᱛᱟᱭ ᱢᱮ {translateButton} ᱡᱟᱦᱟᱸ ᱛᱤᱱ ᱨᱮᱜᱮ ᱟᱢ ᱱᱚᱣᱟᱢ ᱧᱮᱞᱟ᱾"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/help.php#L205
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/help.php#L207
 msgid "Correcting mistakes"
 msgstr "ᱵᱷᱩᱞ ᱠᱚ ᱴᱷᱤᱠ ᱢᱮ"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/help.php#L209
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/help.php#L211
 msgid ""
 "You can only correct mistakes in sentences that belong to you. If you see a "
 "mistake in someone else's sentence, you can post a comment to notify him or "
 "her of the mistake."
 msgstr "ᱟᱢ ᱫᱚ ᱥᱩᱢᱩᱝ ᱟᱢᱟᱜ ᱟᱹᱭᱟᱹᱛ ᱨᱮ ᱵᱷᱩᱞ ᱜᱮᱢ ᱴᱷᱤᱠ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ᱾ ᱡᱩᱫᱤ ᱟᱢ ᱮᱴᱟᱜ ᱦᱚᱲᱟᱜ ᱟᱹᱭᱟᱹᱛ ᱨᱮ ᱵᱷᱩᱞ ᱮᱢ ᱧᱮᱞ ᱮᱫᱟ, ᱟᱢ ᱩᱱᱤ ᱵᱷᱩᱞ ᱵᱟᱰᱟᱭ ᱚᱪᱚ ᱞᱟᱹᱜᱤᱫ ᱢᱤᱫ ᱠᱚᱢᱮᱱᱴ ᱯᱚᱥᱴ ᱫᱟᱲᱮᱭᱟᱜᱼᱟᱢ᱾"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/help.php#L218
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/help.php#L220
 msgid ""
 "In certain cases, the sentence does not have an owner. Read the paragraph "
 "below (on adopting sentences) to learn more."
 msgstr "ᱢᱤᱫ ᱵᱟᱨ ᱠᱷᱮᱞᱚᱸᱰ ᱨᱮ, ᱟᱹᱭᱟᱹᱛ ᱨᱮ ᱢᱟᱞᱤᱠ ᱵᱟᱹᱱᱩᱜ ᱠᱚᱣᱟ᱾ ᱵᱟᱹᱲᱛᱤ ᱵᱟᱰᱟᱭ ᱞᱟᱹᱜᱤᱫ ᱞᱟᱛᱟᱨ ᱨᱮ ᱮᱢ ᱟᱠᱟᱱ ᱯᱟᱨᱟᱜᱽᱨᱟᱯᱷ ᱯᱟᱲᱦᱟᱣ ᱢᱮ (ᱟᱹᱭᱟᱹᱛ ᱟᱯᱱᱟᱨ ᱪᱮᱛᱟᱱ ᱨᱮ)᱾"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/help.php#L227
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/help.php#L229
 msgid "Adopting sentences"
 msgstr "ᱟᱹᱭᱟᱹᱛ ᱠᱚ ᱟᱯᱱᱟᱨ ᱮᱫᱟ"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/help.php#L231
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/help.php#L233
 msgid ""
 "When you add a sentence, this sentence \"belongs\" to you - only you can "
 "edit it. However, many of the sentences in Tatoeba come from a Japanese-"
@@ -3071,7 +3073,7 @@ msgid ""
 "owner because they have been collected outside of Tatoeba."
 msgstr "ᱡᱚᱠᱷᱚᱱ ᱟᱢ ᱢᱤᱫ ᱟᱹᱭᱟᱹᱛ ᱮᱢ ᱥᱮᱞᱮᱫᱟ, ᱱᱚᱣᱟ ᱟᱹᱭᱟᱹᱛ ᱫᱚ ᱟᱢ ᱞᱟᱹᱜᱤᱫ ᱜᱮ - ᱮᱠᱮᱱ ᱟᱢ ᱱᱚᱣᱟᱢ ᱥᱟᱥᱟᱯᱲᱟᱣ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ᱾ ᱢᱮᱱᱠᱷᱟᱱ, ᱛᱟᱛᱳᱭᱵᱟ ᱨᱮᱱᱟᱜ ᱟᱭᱢᱟ ᱟᱹᱭᱟᱹᱛ ᱫᱚ ᱛᱟᱱᱟᱠᱟ ᱠᱚᱨᱯᱚᱥ ᱧᱩᱛᱩᱢᱟᱱ ᱡᱟᱯᱟᱱᱤᱡᱽ-ᱤᱝᱞᱤᱥ ᱠᱚᱨᱯᱚᱥ ᱠᱷᱚᱱ ᱦᱤᱡᱩᱜ ᱠᱟᱱᱟ ᱾ ᱱᱚᱶᱟ ᱟᱹᱭᱟᱹᱛ ᱠᱚ ᱨᱮ ᱚᱠᱚᱭ ᱢᱟᱞᱤᱠ ᱦᱚᱸ ᱵᱟᱹᱱᱩᱜ ᱠᱚᱣᱟ ᱪᱮᱫᱟᱜ ᱥᱮ ᱱᱚᱶᱟ ᱠᱚ ᱫᱚ ᱛᱟᱛᱳᱭᱮᱵᱟ ᱵᱟᱦᱨᱮ ᱠᱚ ᱡᱟᱣᱨᱟ ᱟᱠᱟᱫᱟ ᱾"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/help.php#L243
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/help.php#L245
 msgid ""
 "If you see a mistake in an \"orphan\" sentence, you will not be able to "
 "correct it because you are not the owner. This is why there is an \"adopt\" "
@@ -3079,24 +3081,24 @@ msgid ""
 "therefore can edit it."
 msgstr "ᱡᱩᱫᱤ ᱟᱢ \"ᱟᱭᱛᱟᱱ\" ᱟᱹᱭᱟᱹᱛ ᱨᱮ ᱵᱷᱩᱞ ᱮᱢ ᱧᱮᱞᱟ, ᱟᱢ ᱚᱱᱟ ᱵᱟᱢ ᱴᱷᱤᱠ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ ᱪᱮᱫᱟᱜ ᱥᱮ ᱟᱢ ᱫᱚ ᱢᱟᱞᱤᱠ ᱵᱟᱝ ᱠᱟᱱᱟᱢ᱾ ᱱᱚᱶᱟ ᱠᱷᱟᱹᱛᱤᱨ ᱜᱮ ᱢᱤᱫ \"ᱟᱯᱱᱟᱨ\" ᱵᱤᱠᱚᱞᱯ ({adoptButton}) ᱢᱮᱱᱟᱜᱼᱟ᱾ ᱢᱤᱫ ᱫᱷᱟᱣ ᱟᱢ ᱢᱤᱫ ᱟᱹᱭᱟᱹᱛ ᱮᱢ ᱟᱯᱱᱟᱨ ᱠᱮᱫᱟ, ᱟᱢ ᱚᱱᱟ ᱨᱮᱱ ᱢᱟᱞᱤᱠ ᱮᱢ ᱦᱩᱭᱩᱜᱼᱟ ᱟᱨ ᱚᱱᱟ ᱛᱮ ᱚᱱᱟᱢ ᱥᱟᱥᱟᱯᱲᱟᱣ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ᱾"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/help.php#L261
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/help.php#L263
 msgid ""
 "Adopting a sentence is also part of the \"quality process\". You can find "
 "more information about it here:"
 msgstr "ᱟᱹᱭᱟᱹᱛ ᱟᱯᱱᱟᱨ ᱦᱚᱸ \"ᱜᱩᱱᱟᱱ ᱯᱨᱚᱠᱨᱤᱭᱟ\" ᱨᱮᱭᱟᱜ ᱦᱟᱹᱴᱤᱧ ᱠᱟᱱᱟ᱾ ᱟᱢ ᱱᱚᱶᱟ ᱵᱟᱨᱮᱛᱮ ᱵᱟᱹᱲᱛᱤ ᱵᱟᱰᱟᱭ ᱱᱚᱸᱰᱮ ᱧᱟᱢ ᱫᱟᱲᱮᱭᱟᱜᱼᱟᱢ:"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/help.php#L272
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/help.php#L274
 msgid "Sentence lists"
 msgstr "ᱟᱹᱭᱟᱹᱛ ᱥᱩᱪᱤ"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/help.php#L276
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/help.php#L278
 msgid ""
 "You can create lists of sentences in Tatoeba. By default the list is "
 "<strong>personal</strong>, which means it can only be edited by the person "
 "who created it (but it is still visible to everyone)."
 msgstr "ᱟᱢ ᱛᱟᱴᱚᱭᱵᱟ ᱨᱮ ᱟᱹᱭᱟᱹᱛ ᱠᱚ ᱨᱮᱭᱟᱜ ᱛᱟᱞᱠᱟ ᱵᱮᱱᱟᱣ ᱫᱟᱲᱮᱭᱟᱜᱼᱟᱢ᱾ ᱢᱩᱲᱩᱫ ᱛᱮ ᱛᱟᱞᱠᱟ ᱫᱚ <strong>ᱯᱚᱨᱥᱚᱱᱟᱞ</strong>, ᱡᱟᱦᱟᱸ ᱨᱮᱭᱟᱜ ᱢᱮᱱᱮᱛ ᱫᱚ ᱱᱚᱶᱟ ᱫᱚ ᱥᱩᱢᱩᱝ ᱩᱱᱤ ᱦᱚᱲ ᱜᱮ ᱥᱟᱥᱟᱯᱲᱟᱣ ᱫᱟᱲᱮᱭᱟᱜᱼᱟᱭ ᱡᱟᱦᱟᱸᱭ ᱱᱚᱶᱟᱭ ᱵᱮᱱᱟᱣ ᱟᱠᱟᱫᱟ (ᱢᱮᱱᱠᱷᱟᱱ ᱱᱚᱶᱟ ᱫᱚ ᱱᱤᱛ ᱦᱚᱸ ᱡᱚᱛᱚ ᱦᱚᱲ ᱠᱚ ᱧᱮᱞ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ)᱾"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/help.php#L285
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/help.php#L287
 msgid ""
 "However it is also possible to let any member in Tatoeba add and remove "
 "sentences by setting a list as <strong>collaborative</strong>."
@@ -3183,7 +3185,7 @@ msgid "We are sorry for the inconvenience."
 msgstr "ᱟᱞᱮ ᱚᱥᱩᱵᱤᱫᱷᱟ ᱞᱟᱹᱜᱤᱫ ᱤᱠᱟᱹ ᱞᱮ ᱠᱷᱚᱡᱚᱜ ᱠᱟᱱᱟ᱾"
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Pages/terms_of_use.php#L1
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L161
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L169
 msgid "Terms of use"
 msgstr "ᱵᱮᱵᱷᱟᱨ ᱨᱮᱭᱟᱜ ᱥᱟᱨᱛ"
 
@@ -3408,14 +3410,14 @@ msgstr "ᱢᱟᱲᱟᱝᱟᱜ ᱢᱟᱲᱟᱝ"
 #. sort option in the list of reviews
 #. / sort option in a list page
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Reviews/of.php#L140
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/show_angular.php#L143
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/show_angular.php#L132
 msgid "Newest sentences"
 msgstr "ᱱᱟᱶᱟ ᱟᱹᱭᱟᱹᱛ ᱠᱚ"
 
 #. sort option in the list of reviews
 #. / sort option in a list page
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Reviews/of.php#L142
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/show_angular.php#L145
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/show_angular.php#L134
 msgid "Oldest sentences"
 msgstr "ᱡᱷᱚᱛᱚ ᱠᱷᱚᱱ ᱢᱟᱨᱮ ᱟᱹᱭᱟᱹᱛ ᱠᱚ"
 
@@ -3470,7 +3472,7 @@ msgstr "{user} ᱠᱚᱣᱟᱜ ᱟᱹᱭᱟᱹᱛ ᱠᱚ ᱨᱮ ᱛᱷᱩᱛᱤ 
 
 #. menu item on the top (verb)
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Sentences/add.php#L33
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/show_angular.php#L131
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/show_angular.php#L120
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/top_menu.php#L85
 msgid "Add sentences"
 msgstr "ᱟᱹᱭᱟᱹᱛ ᱠᱚ ᱥᱮᱞᱮᱫ ᱢᱮ"
@@ -3553,46 +3555,46 @@ msgstr "ᱪᱮᱛᱟᱱ ᱜᱮᱞ"
 msgid "Show all languages {arrowIcon}"
 msgstr "ᱥᱟᱱᱟᱢ ᱯᱟᱹᱨᱥᱤ ᱩᱫᱩᱜ ᱢᱮ {arrowIcon}"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Sentences/of_user.php#L38
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Sentences/of_user.php#L33
 msgid "{user}'s sentences"
 msgstr "{user} ᱠᱚᱣᱟᱜ ᱟᱹᱭᱟᱹᱛ ᱠᱚ"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Sentences/of_user.php#L41
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Sentences/of_user.php#L36
 msgid "{user}'s sentences in {language}"
 msgstr "{user} ᱠᱚᱣᱟᱜ ᱟᱹᱭᱟᱹᱛ ᱠᱚ {language} ᱨᱮ"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Sentences/of_user.php#L70
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Sentences/of_user.php#L65
 msgid "Only show original sentences"
 msgstr "ᱥᱩᱢᱩᱝ ᱟᱥᱚᱞ ᱟᱹᱭᱟᱹᱛ ᱠᱚ ᱩᱫᱩᱜ ᱢᱮ"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Sentences/of_user.php#L107
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Sentences/of_user.php#L102
 msgid "{user} does not own any sentences in {language}"
 msgstr "{user} ᱴᱷᱮᱱ {language} ᱨᱮ ᱡᱟᱦᱟᱱ ᱟᱹᱭᱟᱹᱛ ᱵᱟᱹᱱᱩᱜᱼᱟ"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Sentences/of_user.php#L112
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Sentences/of_user.php#L107
 msgid "{user} does not own any sentences"
 msgstr "{user} ᱴᱷᱮᱱ ᱡᱟᱦᱟᱱ ᱟᱹᱭᱟᱹᱛ ᱵᱟᱹᱱᱩᱜᱼᱟ"
 
 #. sort option in the "Sentences of user" page
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Sentences/of_user.php#L137
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Sentences/of_user.php#L125
 msgctxt "sentences"
 msgid "Most recently updated"
 msgstr "ᱡᱚᱛᱚ ᱠᱷᱚᱱ ᱱᱮᱛᱟᱨ ᱜᱮ ᱟᱯᱰᱮᱴ ᱟᱠᱟᱱᱟ"
 
 #. sort option in the "Sentences of user" page
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Sentences/of_user.php#L139
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Sentences/of_user.php#L127
 msgctxt "sentences"
 msgid "Least recently updated"
 msgstr "ᱠᱚᱢ ᱠᱷᱚᱱ ᱠᱚᱢ ᱱᱮᱛᱟᱨ ᱜᱮ ᱟᱯᱰᱮᱴ ᱟᱠᱟᱱᱟ"
 
 #. sort option in the "Sentences of user" page
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Sentences/of_user.php#L141
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Sentences/of_user.php#L129
 msgctxt "sentences"
 msgid "Newest first"
 msgstr "ᱱᱟᱶᱟᱱᱟᱜ ᱢᱟᱲᱟᱝ"
 
 #. sort option in the "Sentences of user" page
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Sentences/of_user.php#L143
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Sentences/of_user.php#L131
 msgctxt "sentences"
 msgid "Oldest first"
 msgstr "ᱢᱟᱲᱟᱝᱟᱜ ᱢᱟᱲᱟᱝ"
@@ -3626,25 +3628,23 @@ msgstr "ᱟᱹᱭᱟᱹᱛ ᱠᱚ {language} ᱨᱮ ᱛᱚᱨᱡᱚ ᱟᱠᱟᱱ
 msgid "Warning: the following criteria have been ignored:{list}"
 msgstr "ᱪᱮᱦᱟᱣᱱᱟ: ᱞᱟᱛᱟᱨ ᱨᱮ ᱮᱢ ᱟᱠᱟᱱ ᱢᱚᱱᱟᱫᱟᱱ ᱫᱚ ᱵᱟᱝ ᱵᱟᱛᱟᱣ ᱟᱠᱟᱱᱟ:{ᱛᱟᱞᱠᱟ}"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Sentences/search.php#L82
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Sentences/search.php#L98
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Sentences/search.php#L85
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Sentences/search.php#L101
 msgid "Search error"
 msgstr "ᱥᱮᱸᱫᱽᱨᱟ ᱦᱩᱰᱟᱹᱜ"
 
 #. button to open the advanced search option sidebar on mobile
-#. / title for the sidebar on the search page
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Sentences/search.php#L106
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Sentences/search.php#L198
-msgid "Refine search"
-msgstr "ᱥᱮᱸᱫᱽᱨᱟ ᱥᱟᱯᱷᱟᱭ ᱢᱮ"
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Sentences/search.php#L110
+msgid "Search filters ({numberOfCurrentlyActiveFilters})"
+msgstr ""
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Sentences/search.php#L118
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Sentences/search.php#L124
 msgid ""
 "Invalid query. Please refer to the <a href=\"{}\">search documentation</a> "
 "for more details."
 msgstr "ᱵᱟᱝ ᱴᱷᱤᱠ ᱠᱩᱠᱞᱤ᱾ ᱵᱟᱹᱲᱛᱤ ᱵᱤᱵᱨᱚᱬ ᱞᱟᱹᱜᱤᱫ ᱫᱟᱭᱟ ᱠᱟᱛᱮ <a href=\"{}\">ᱥᱮᱸᱫᱽᱨᱟ ᱰᱚᱠᱭᱩᱢᱮᱱᱴᱮᱥᱚᱱ</a> ᱧᱮᱞ ᱢᱮ."
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Sentences/search.php#L132
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Sentences/search.php#L138
 msgid ""
 "An error occurred while performing the search. If the problem persists, "
 "please <a href=\"{us}\">let us know</a> and include the error code "
@@ -3652,9 +3652,19 @@ msgid ""
 msgstr "ᱥᱮᱸᱫᱽᱨᱟ ᱠᱚᱨᱟᱣ ᱚᱠᱛᱚ ᱨᱮ ᱢᱤᱫ ᱦᱩᱰᱟᱹᱜ ᱦᱩᱭ ᱞᱮᱱᱟ ᱾ ᱡᱩᱫᱤ ᱮᱴᱠᱮᱴᱚᱟᱬᱮᱜ ᱛᱟᱦᱮᱱ ᱠᱷᱟᱱ, ᱫᱟᱭᱟ ᱠᱟᱛᱮ <a href=\"{us}\">ᱟᱞᱮ ᱵᱟᱰᱟᱭ ᱚᱪᱚᱞᱮᱢᱮ</a> ᱟᱨ ᱟᱢᱟᱜ ᱥᱟᱱᱫᱮᱥ ᱨᱮ ᱦᱩᱰᱟᱹᱜ ᱠᱚᱰ \"{errorCode}\" ᱥᱮᱞᱮᱫ ᱢᱮ."
 
 #. title on the top of a search result page
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Sentences/search.php#L151
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Sentences/search.php#L157
 msgid "Search: {keywords}"
 msgstr "ᱥᱮᱸᱫᱽᱨᱟ: {ᱢᱩᱪᱟᱹᱫ ᱟᱹᱲᱟᱹ ᱠᱚ}"
+
+#. title for the sidebar on the search page
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Sentences/search.php#L204
+msgid "Search filters"
+msgstr ""
+
+#. button on the sidebar on the search page (verb)
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/Sentences/search.php#L208
+msgid "Reset search filters"
+msgstr ""
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Sentences/search_disabled.php#L2
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Sentences/search_disabled.php#L7
@@ -3743,7 +3753,7 @@ msgstr "ᱰᱟᱩᱱᱞᱳᱰ ᱛᱟᱞᱠᱟ:"
 
 #. header text in the side bar of the download list page
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/download.php#L46
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/show.php#L105
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/show.php#L94
 msgid "Actions"
 msgstr "ᱠᱟᱹᱢᱤ ᱠᱚ"
 
@@ -3802,48 +3812,48 @@ msgstr "ᱰᱟᱩᱱᱞᱳᱰ ᱥᱟᱯᱲᱟᱣ ᱠᱟᱱᱟ, ᱫᱟᱭᱟ ᱠ�
 msgid "Failed to prepare download, please try again."
 msgstr "ᱰᱟᱩᱱᱞᱳᱰ ᱥᱟᱯᱲᱟᱣ ᱵᱟᱝ ᱦᱩᱭ ᱞᱮᱱᱟ, ᱫᱟᱭᱟ ᱠᱟᱛᱮ ᱫᱚᱦᱲᱟ ᱠᱩᱨᱩᱢᱩᱴᱩᱭ ᱢᱮ᱾"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/index.php#L31
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/index.php#L33
 msgid "Collaborative lists ({total})"
 msgstr "ᱥᱚᱦᱚᱫ ᱥᱩᱪᱤ ᱠᱚ ({ᱢᱩᱴ})"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/index.php#L33
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/index.php#L35
 msgid "All public lists ({total})"
 msgstr "ᱥᱟᱱᱟᱢ ᱯᱟᱹᱵᱤᱞ ᱛᱟᱞᱠᱟ ({ᱢᱩᱴ})"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/index.php#L38
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/index.php#L40
 msgid "Collaborative lists containing \"{search}\" ({total})"
 msgstr "ᱥᱚᱦᱚᱫ ᱛᱟᱞᱠᱟ ᱨᱮ \"{ᱥᱮᱸᱫᱽᱨᱟ}\" ({ᱢᱩᱴ})"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/index.php#L40
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/index.php#L42
 msgid "All public lists containing \"{search}\" ({total})"
 msgstr "ᱥᱟᱱᱟᱢ ᱦᱚᱲ ᱛᱟᱞᱠᱟ ᱨᱮ \"{ᱥᱮᱸᱫᱽᱨᱟ}\" ({ᱢᱩᱴ}) ᱢᱮᱱᱟᱜᱼᱟ"
 
 #. sort option in the "List of lists" page
 #. / sort option in the "Lists of user" page
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/index.php#L71
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/of_user.php#L78
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/index.php#L73
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/of_user.php#L80
 msgid "List name (alphabetical)"
 msgstr "ᱛᱟᱞᱠᱟ ᱧᱩᱛᱩᱢ (ᱪᱤᱠᱤ ᱞᱮᱠᱟ)"
 
 #. sort option in the "List of lists" page
 #. / sort option in the "Lists of user" page
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/index.php#L73
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/of_user.php#L80
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/index.php#L75
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/of_user.php#L82
 msgid "List name (reverse alphabetical)"
 msgstr "ᱛᱟᱞᱠᱟ ᱧᱩᱛᱩᱢ (ᱩᱞᱴᱟᱹ ᱪᱤᱠᱤ ᱪᱤᱠᱤ)"
 
 #. sort option in the "List of lists" page
 #. / sort option in the "Lists of user" page
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/index.php#L75
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/of_user.php#L82
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/index.php#L77
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/of_user.php#L84
 msgctxt "lists"
 msgid "Newest first"
 msgstr "ᱱᱟᱶᱟᱱᱟᱜ ᱢᱟᱲᱟᱝ"
 
 #. sort option in the "List of lists" page
 #. / sort option in the "Lists of user" page
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/index.php#L77
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/of_user.php#L84
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/index.php#L79
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/of_user.php#L86
 msgctxt "lists"
 msgid "Oldest first"
 msgstr "ᱢᱟᱲᱟᱝᱟᱜ ᱢᱟᱲᱟᱝ"
@@ -3851,8 +3861,8 @@ msgstr "ᱢᱟᱲᱟᱝᱟᱜ ᱢᱟᱲᱟᱝ"
 #. sort option in the "List of lists" page
 #. / sort option in the "Lists of user" page
 #. / sort option in the All tags page
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/index.php#L79
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/of_user.php#L86
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/index.php#L81
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/of_user.php#L88
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Tags/view_all.php#L91
 msgid "Highest number of sentences"
 msgstr "ᱟᱹᱭᱟᱹᱛ ᱠᱚ ᱨᱮᱭᱟᱜ ᱡᱚᱛᱚ ᱠᱷᱚᱱ ᱵᱟᱹᱲᱛᱤ ᱮᱞ"
@@ -3860,37 +3870,37 @@ msgstr "ᱟᱹᱭᱟᱹᱛ ᱠᱚ ᱨᱮᱭᱟᱜ ᱡᱚᱛᱚ ᱠᱷᱚᱱ ᱵ�
 #. sort option in the "List of lists" page
 #. / sort option in the "Lists of user" page
 #. / sort option in the All tags page
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/index.php#L81
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/of_user.php#L88
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/index.php#L83
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/of_user.php#L90
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Tags/view_all.php#L93
 msgid "Lowest number of sentences"
 msgstr "ᱟᱹᱭᱟᱹᱛ ᱠᱚ ᱨᱮᱭᱟᱜ ᱠᱚᱢ ᱮᱞ"
 
 #. sort option in the "List of lists" page
 #. / sort option in the "Lists of user" page
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/index.php#L83
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/of_user.php#L90
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/index.php#L85
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/of_user.php#L92
 msgctxt "lists"
 msgid "Most recently updated"
 msgstr "ᱡᱚᱛᱚ ᱠᱷᱚᱱ ᱱᱮᱛᱟᱨ ᱜᱮ ᱟᱯᱰᱮᱴ ᱟᱠᱟᱱᱟ"
 
 #. sort option in the "List of lists" page
 #. / sort option in the "Lists of user" page
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/index.php#L85
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/of_user.php#L92
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/index.php#L87
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/of_user.php#L94
 msgctxt "lists"
 msgid "Least recently updated"
 msgstr "ᱠᱚᱢ ᱠᱷᱚᱱ ᱠᱚᱢ ᱱᱮᱛᱟᱨ ᱜᱮ ᱟᱯᱰᱮᱴ ᱟᱠᱟᱱᱟ"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/of_user.php#L38
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/of_user.php#L40
 msgid "{username}'s lists ({total})"
 msgstr "{username} ᱨᱮᱭᱟᱜ ᱥᱩᱪᱤ ({total})"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/of_user.php#L43
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/of_user.php#L45
 msgid "{username}'s lists containing \"{search}\" ({total})"
 msgstr "{username} ᱨᱮᱭᱟᱜ ᱥᱩᱪᱤ ᱨᱮ \"{search}\" ({total}) ᱢᱮᱱᱟᱜᱼᱟ"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/remove_sentence_from_list.php#L33
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/remove_sentence_from_list.php#L31
 msgid "Sentence successfully removed."
 msgstr "ᱟᱹᱭᱟᱹᱛ ᱨᱟᱹᱥ ᱞᱮᱠᱷᱟᱛᱮ ᱚᱪᱚᱜᱽ ᱮᱱᱟ ᱾"
 
@@ -3900,8 +3910,8 @@ msgid "About this list"
 msgstr "ᱱᱚᱶᱟ ᱞᱤᱥᱴᱤ ᱵᱟᱵᱚᱛ"
 
 #. number of sentences contained in the list
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/show.php#L72
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/show_angular.php#L67
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/show.php#L61
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/show_angular.php#L56
 msgid "Contains {n}&nbsp;sentence"
 msgid_plural "Contains {n}&nbsp;sentences"
 msgstr[0] "ᱢᱮᱱᱟᱜᱼᱟ {n}&nbsp;ᱟᱹᱭᱟᱹᱛ"
@@ -3909,64 +3919,64 @@ msgstr[1] "ᱢᱮᱱᱟᱜᱼᱟ {n}&nbsp;ᱟᱹᱭᱟᱹᱛᱠᱤᱱ"
 msgstr[2] "ᱢᱮᱱᱟᱜᱼᱟ {n}&nbsp;ᱟᱹᱭᱟᱹᱛᱠᱚ"
 
 #. header text in the side bar of a list page (noun)
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/show.php#L88
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/show.php#L77
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/show_angular.php#L30
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/User/settings.php#L45
 msgid "Options"
 msgstr "ᱵᱟᱪᱷᱟᱣ"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/show.php#L133
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/show_angular.php#L123
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/show.php#L122
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/show_angular.php#L112
 msgid "Edit name"
 msgstr "ᱧᱩᱛᱩᱢ ᱥᱟᱯᱲᱟᱣ ᱢᱮ"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/show.php#L151
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/show.php#L140
 msgid "Click to edit..."
 msgstr "ᱥᱟᱯᱲᱟᱣ ᱞᱟᱹᱜᱤᱫ ᱚᱛᱟᱭ ᱢᱮ ..."
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/show.php#L164
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/show.php#L153
 msgid "Sort by:"
 msgstr "ᱞᱮᱠᱷᱟᱛᱮ ᱥᱟᱹᱛ :"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/show.php#L166
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/show.php#L155
 msgid "date added to list"
 msgstr "ᱢᱟᱦᱟᱸ ᱨᱮ ᱞᱤᱥᱴᱤ ᱨᱮ ᱥᱮᱞᱮᱫ ᱮᱱᱟ"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/show.php#L168
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/show.php#L157
 msgid "date created"
 msgstr "ᱢᱟᱦᱟᱸ ᱨᱮ ᱛᱮᱭᱟᱨ ᱮᱱᱟ"
 
 #. sort option in a list page
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/show_angular.php#L139
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/show_angular.php#L128
 msgid "Most recently added"
 msgstr "ᱱᱟᱶᱟ ᱥᱮᱞᱮᱫ ᱠᱟᱱ"
 
 #. sort option in a list page
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/show_angular.php#L141
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/show_angular.php#L130
 msgid "Least recently added"
 msgstr "ᱢᱟᱨᱮ ᱥᱮᱞᱮᱫ ᱠᱟᱱ"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/show_angular.php#L196
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/show_angular.php#L185
 msgid "This list is empty."
 msgstr "ᱱᱚᱶᱟ ᱞᱤᱥᱴᱤ ᱫᱚ ᱠᱷᱟᱹᱞᱤ ᱜᱮᱭᱟ ᱾"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/show_angular.php#L198
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/show_angular.php#L187
 msgid "This list does not contain any sentences in {language}."
 msgstr "ᱱᱚᱣᱟ ᱛᱟᱞᱠᱟ ᱨᱮ {language} ᱨᱮ ᱚᱠᱟ ᱟᱹᱭᱟᱹᱛ ᱦᱚᱸ ᱵᱟᱹᱱᱩᱜᱼᱟ ᱾"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/show_angular.php#L212
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/show_angular.php#L201
 msgid ""
 "You can create new sentences directly in this list by clicking on the "
 "{addSentenceButton} icon in the header of this section."
 msgstr "ᱟᱢ ᱱᱚᱣᱟ ᱛᱷᱚᱠ ᱨᱮᱱᱟᱜ ᱵᱚᱦᱚᱜ ᱨᱮ ᱢᱮᱱᱟᱜ {addSentenceButton} ᱪᱤᱱᱦᱟᱹ ᱨᱮ ᱞᱤᱱ ᱠᱟᱛᱮ ᱱᱚᱣᱟ ᱛᱟᱞᱠᱟ ᱨᱮ ᱥᱚᱡᱷᱮ ᱱᱟᱶᱟ ᱟᱹᱭᱟᱹᱛ ᱵᱮᱱᱟᱣ ᱫᱟᱲᱮᱭᱟᱜᱼᱟᱢ᱾"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/show_angular.php#L222
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/show_angular.php#L211
 msgid ""
 "You can also add existing sentences to this list, from other pages, by "
 "clicking on the {addToListButton} icon in the menu of the sentence."
 msgstr "ᱟᱢ ᱦᱚᱸ ᱱᱚᱶᱟ ᱛᱟᱞᱠᱟ ᱨᱮ ᱢᱮᱱᱟᱜ ᱟᱹᱭᱟᱹᱛ ᱠᱚ ᱥᱮᱞᱮᱫ ᱫᱟᱲᱮᱭᱟᱜᱼᱟᱢ, ᱮᱴᱟᱜ ᱥᱟᱦᱴᱟ ᱠᱷᱚᱱ, ᱟᱹᱭᱟᱹᱛ ᱨᱮᱭᱟᱜ ᱢᱮᱱᱩ ᱨᱮ {addToListButton} ᱟᱭᱠᱚᱱ ᱨᱮ ᱞᱤᱱ ᱠᱟᱛᱮ ᱾"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/show_angular.php#L245
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/SentencesLists/show_angular.php#L234
 msgid ""
 "The sentence you tried to create already exists. The existing sentence was "
 "added to your list instead."
@@ -4563,7 +4573,7 @@ msgstr "ᱯᱟᱨᱚᱢᱮᱱ ᱦᱟᱯᱛᱟ ᱵᱷᱤᱛᱨᱤ ᱨᱮ ᱮᱠ�
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Users/login_dialog_template.php#L10
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Users/login_dialog_template.php#L25
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Users/login_dialog_template.php#L68
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/login.php#L49
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/login.php#L47
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/top_menu.php#L248
 msgid "Log in"
 msgstr "ᱞᱚᱜᱽ ᱤᱱ ᱢᱮ"
@@ -4593,7 +4603,7 @@ msgstr "ᱟᱢᱟᱜ ᱫᱟᱱᱟᱝ ᱥᱟᱵᱟᱫ ᱦᱤᱲᱤᱧ ᱠᱮᱜ�
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Users/register.php#L40
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Users/register.php#L59
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Users/register.php#L284
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/login.php#L42
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/login.php#L40
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/top_menu.php#L238
 msgid "Register"
 msgstr "ᱨᱮᱡᱤᱥᱴᱟᱨ"
@@ -4813,224 +4823,224 @@ msgstr "ᱱᱚᱣᱟ ᱯᱷᱚᱨᱢ ᱫᱚ ᱢᱟᱲᱟᱝ ᱠᱷᱚᱱ ᱯᱮ�
 msgid "Clear form"
 msgstr "ᱯᱷᱚᱨᱢ ᱯᱷᱟᱨᱪᱟ ᱢᱮ"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L63
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L64
 msgid "Words:"
 msgstr "ᱟᱹᱲᱟᱹᱠᱚ:"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L74
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L75
 msgid "Enter a word or a phrase"
 msgstr "ᱢᱤᱫ ᱟᱹᱲᱟᱹ ᱵᱟᱝᱠᱷᱟᱱ ᱢᱤᱫ ᱯᱷᱨᱮᱡᱽ ᱮᱢ ᱢᱮ"
 
 #. sentence length filter in the search form.
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L102
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L109
 msgid "Length:"
 msgstr "ᱡᱮᱞᱮᱝ:"
 
 #. text inside the filter "Length" in the search form.
 #. You may move the numericField placeholder around.
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L108
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L115
 msgid "At least {numericField}"
 msgstr "ᱠᱚᱢ ᱥᱮ ᱠᱚᱢ {numericField}"
 
 #. text inside the filter "Length" in the search form.
 #. You may move the numericField placeholder around.
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L111
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L118
 msgid "At most {numericField}"
 msgstr "ᱵᱟᱹᱲᱛᱤ {numericField}"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L143
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L150
 msgid ""
 "For languages with word boundaries, the number of words is used. For other "
 "languages, the number of characters is used."
 msgstr "ᱟᱹᱲᱟᱹ ᱥᱤᱢᱟᱹ ᱛᱟᱦᱮᱱ ᱯᱟᱹᱨᱥᱤ ᱠᱚ ᱞᱟᱹᱜᱤᱫ, ᱟᱹᱲᱟᱹ ᱠᱚ ᱨᱮᱭᱟᱜ ᱮᱞ ᱵᱮᱵᱷᱟᱨᱚᱜ ᱠᱟᱱᱟ ᱾ ᱮᱴᱟᱜ ᱯᱟᱹᱨᱥᱤ ᱞᱟᱹᱜᱤᱫ, ᱪᱤᱠᱤ ᱠᱚ ᱨᱮᱭᱟᱜ ᱮᱞ ᱵᱮᱵᱷᱟᱨᱚᱜ ᱠᱟᱱᱟ ᱾"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L152
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L366
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L160
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L386
 msgid "Owner:"
 msgstr "ᱢᱟᱞᱤᱠ:"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L161
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L375
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L169
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L395
 msgid "Enter a username"
 msgstr "ᱢᱤᱫ ᱵᱮᱵᱷᱟᱨᱤᱭᱟᱹ ᱧᱩᱛᱩᱢ ᱮᱢ ᱢᱮ"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L171
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L181
 msgid "Is original"
 msgstr "ᱪᱮᱫ ᱚᱨᱤᱡᱤᱱᱤᱱᱟᱞ"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L176
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L186
 msgid ""
 "Original sentences are ones that were not added as translations of other "
 "sentences."
 msgstr "ᱟᱥᱚᱞ ᱟᱹᱭᱟᱹᱛ ᱠᱚ ᱫᱚ ᱚᱱᱠᱟᱱ ᱠᱟᱱᱟ ᱡᱟᱦᱟᱸ ᱫᱚ ᱮᱴᱟᱜ ᱟᱹᱭᱟᱹᱛ ᱠᱚ ᱨᱮᱭᱟᱜ ᱛᱚᱨᱡᱚ ᱞᱮᱠᱟ ᱵᱟᱝ ᱥᱮᱞᱮᱫ ᱞᱮᱱᱟ ᱾"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L183
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L380
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L193
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L400
 msgid "Is orphan:"
 msgstr "ᱪᱮᱫ ᱟᱭᱛᱟᱱ:"
 
 #. dropdown option of "Is orphan" field in search form
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L189
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L385
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L199
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L405
 msgctxt "orphan"
 msgid "Any"
 msgstr "ᱡᱟᱦᱱᱟᱜ"
 
 #. part of Any/No/Yes dropdown options in search form
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L191
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L214
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L236
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L257
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L386
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L407
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L429
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L201
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L224
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L246
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L269
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L406
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L427
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L449
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L471
 msgid "No"
 msgstr "ᱵᱟᱝ"
 
 #. part of Any/No/Yes dropdown options in search form
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L193
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L215
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L237
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L258
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L387
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L408
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L430
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L203
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L225
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L247
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L270
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L407
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L428
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L450
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L472
 msgid "Yes"
 msgstr "ᱦᱮᱸ"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L201
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L395
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L211
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L415
 msgid "Orphan sentences are likely to be incorrect."
 msgstr "ᱟᱛᱢᱟ ᱟᱹᱭᱟᱹᱛ ᱠᱚ ᱵᱷᱩᱞ ᱦᱩᱭ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ ᱾"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L207
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L401
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L217
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L421
 msgid "Is unapproved:"
 msgstr "ᱵᱟᱝ ᱟᱝᱜᱚᱪ ᱟᱠᱟᱱᱟ:"
 
 #. dropdown option of "Is unapproved" field in search form
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L213
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L406
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L223
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L426
 msgctxt "unapproved"
 msgid "Any"
 msgstr "ᱡᱟᱦᱱᱟᱜ"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L223
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L416
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L233
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L436
 msgid "Unapproved sentences are likely to be incorrect."
 msgstr "ᱵᱤᱱ ᱥᱚᱡᱷᱮ ᱟᱹᱭᱟᱹᱛ ᱠᱚ ᱵᱷᱩᱞ ᱦᱩᱭ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ ᱾"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L229
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L422
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L239
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L442
 msgid "Is owned by a native:"
 msgstr "ᱢᱤᱫ ᱫᱤᱥᱚᱢ ᱦᱚᱲ ᱦᱚᱛᱮᱛᱮ ᱢᱟᱞᱤᱠ ᱠᱟᱱᱟᱭ:"
 
 #. dropdown option of "Is owned by a native:" field in search form
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L235
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L428
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L245
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L448
 msgctxt "native"
 msgid "Any"
 msgstr "ᱡᱟᱦᱱᱟᱜ"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L245
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L438
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L255
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L458
 msgid "Native speakers are self-identified."
 msgstr "ᱫᱤᱥᱚᱢ ᱨᱚᱲ ᱠᱚ ᱟᱠᱚ ᱛᱮᱠᱚ ᱩᱨᱩᱢ ᱟᱠᱟᱱᱟ ᱾"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L250
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L443
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L262
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L465
 msgid "Has audio:"
 msgstr "ᱚᱰᱤᱭᱳ ᱢᱮᱱᱟᱜᱼᱟ:"
 
 #. dropdown option of "Has audio" field in search form
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L256
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L448
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L268
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L470
 msgctxt "audio"
 msgid "Any"
 msgstr "ᱡᱟᱦᱱᱟᱜ"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L269
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L282
 msgid "Tags:"
 msgstr "ᱴᱮᱜᱽᱥ:"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L279
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L292
 msgid "Separate tags with commas."
 msgstr "ᱠᱚᱢᱟ ᱥᱟᱶ ᱴᱮᱜᱽ ᱵᱷᱮᱜᱟᱨ ᱢᱮ᱾"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L284
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L299
 msgid "Belongs to list:"
 msgstr "ᱛᱟᱞᱠᱟ ᱥᱟᱶ ᱥᱟᱹᱜᱟᱹᱭ ᱢᱮᱱᱟᱜᱼᱟ:"
 
 #. section title in advanced search form
 #. / text divider between a sentence and its translations
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L305
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L320
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/sentences/sentence_and_translations.php#L185
 msgid "Translations"
 msgstr "ᱛᱚᱨᱡᱚᱢᱟ ᱠᱚ"
 
 #. @translators This is inserted into another sentence
 #. that begins with {action}
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L315
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L330
 msgid "Limit to"
 msgstr "ᱥᱤᱢᱟᱹ ᱛᱮ"
 
 #. @translators This is inserted into another sentence
 #. that begins with {action}
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L318
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L333
 msgid "Exclude"
 msgstr "ᱵᱟᱦᱨᱮ ᱫᱚᱦᱚᱭ ᱢᱮ"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L327
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L342
 msgid ""
 "{action} sentences having translations that match all the following "
 "criteria."
 msgstr "{action} ᱟᱹᱭᱟᱹᱛ ᱠᱚ ᱨᱮᱭᱟᱜ ᱛᱚᱨᱡᱚᱢᱟ ᱡᱟᱦᱟᱸ ᱫᱚ ᱞᱟᱛᱟᱨ ᱨᱮ ᱮᱢ ᱟᱠᱟᱱ ᱡᱚᱛᱚ ᱢᱚᱱᱟᱫᱟᱱᱰᱚ ᱥᱟᱶ ᱢᱤᱞᱟᱹᱣ ᱛᱟᱦᱮᱱᱟ᱾"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L345
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L364
 msgid "Link:"
 msgstr "ᱞᱤᱝᱠ:"
 
 #. dropdown option of "Link" field in search form
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L351
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L370
 msgctxt "link"
 msgid "Any"
 msgstr "ᱡᱟᱦᱱᱟᱜ"
 
 #. dropdown option of "Link" field in search form (noun)
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L353
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L372
 msgid "Direct"
 msgstr "ᱥᱚᱡᱷᱮ"
 
 #. dropdown option of "Link" field in search form (noun)
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L355
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L374
 msgid "Indirect"
 msgstr "ᱵᱟᱝ ᱥᱚᱫᱚᱨ"
 
 #. section title in search form (noun)
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L462
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L484
 msgid "Sort"
 msgstr "ᱵᱟᱪᱷᱟᱣ ᱢᱮ"
 
 #. sort order dropdown option in search form
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L473
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L495
 msgid "Relevance"
 msgstr "ᱥᱟᱹᱜᱟᱹᱭ"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L493
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L515
 msgid "Reverse order"
 msgstr "ᱩᱞᱴᱟᱹ ᱚᱨᱰᱟᱨ"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L510
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L532
 msgid "More search options"
 msgstr "ᱟᱨᱦᱚᱸ ᱥᱮᱸᱫᱽᱨᱟ ᱣᱤᱠᱟᱞᱯ ᱠᱚ"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L514
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L536
 msgid "Create a search template"
 msgstr "ᱢᱤᱫ ᱥᱮᱸᱫᱽᱨᱟ ᱴᱮᱢᱯᱞᱮᱴ ᱵᱮᱱᱟᱣ ᱢᱮ"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L519
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/advanced_search_form.php#L541
 msgid ""
 "Use this button to use the currently selected criteria as a base for other "
 "searches. You can also bookmark/share the search template with someone else."
@@ -5153,46 +5163,50 @@ msgctxt "footer"
 msgid "FAQ"
 msgstr "FAQ"
 
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L78
+msgid "Rules and Guidelines"
+msgstr ""
+
 #. section name in the footer
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L80
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L88
 msgid "Developers"
 msgstr "ᱩᱛᱱᱟᱹᱣᱠᱚ"
 
 #. link text to the Tatoeba GitHub page in the footer (noun)
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L98
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L106
 msgid "GitHub"
 msgstr "GitHub"
 
 #. link text to the Tatoeba API page in the footer (noun)
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L108
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L116
 msgid "API"
 msgstr ""
 
 #. section name in the footer
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L124
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L132
 msgid "About"
 msgstr "ᱵᱟᱨᱮᱛᱮ"
 
 #. link text to the Status page in the footer (noun)
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L152
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L160
 msgid "Status"
 msgstr "ᱥᱴᱮᱴᱟᱥ"
 
 #. link text to the Blog page in the footer (noun)
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L173
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L181
 msgid "Blog"
 msgstr "ᱵᱞᱚᱜᱽ"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L208
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L216
 msgid "Our data is released under various Creative Commons licenses."
 msgstr "ᱟᱞᱮᱭᱟᱜ ᱰᱟᱴᱟ ᱫᱚ ᱟᱭᱢᱟ ᱞᱮᱠᱟᱱ ᱠᱨᱤᱭᱮᱴᱤᱵᱷ ᱠᱚᱢᱚᱱᱥ ᱞᱟᱭᱥᱮᱱᱥ ᱞᱟᱛᱟᱨ ᱨᱮ ᱚᱰᱚᱠ ᱟᱠᱟᱱᱟ ᱾"
 
 #. link text (in the footer) to the section 6 of the Terms of use page
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L212
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L220
 msgid "More information"
 msgstr "ᱵᱟᱹᱲᱛᱤ ᱵᱟᱰᱟᱭ"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L226
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L234
 msgid "If you love this content, please consider a <a href={}>donation</a>."
 msgstr "ᱡᱩᱫᱤ ᱟᱢ ᱱᱚᱣᱟ ᱡᱤᱱᱤᱥ ᱠᱚᱢ ᱠᱩᱥᱤᱭᱟᱜ ᱠᱟᱱᱟ, ᱫᱟᱭᱟ ᱠᱟᱛᱮ ᱢᱤᱫ <a href={}>ᱫᱟᱱ</a> ᱨᱮ ᱵᱤᱪᱟᱹᱨ ᱢᱮ᱾"
 
@@ -5270,36 +5284,36 @@ msgid "show another "
 msgstr "ᱮᱴᱟᱜ ᱩᱫᱩᱜ ᱢᱮ"
 
 #. placeholder for the search input in the search bar
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/search_bar.php#L54
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/search_bar.php#L59
 msgctxt "placeholder"
 msgid "Search"
 msgstr "ᱥᱮᱸᱫᱽᱨᱟ"
 
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/search_bar.php#L88
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/search_bar.php#L93
 msgid "Advanced search"
 msgstr "ᱞᱟᱦᱟᱱᱛᱤ ᱥᱮᱸᱫᱽᱨᱟ"
 
 #. keywords field label in top search bar (not displayed)
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/search_bar.php#L100
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/search_bar.php#L105
 msgctxt "label"
 msgid "Search"
 msgstr "ᱥᱮᱸᱫᱽᱨᱟ"
 
 #. search language field label in top search bar
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/search_bar.php#L119
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/search_bar.php#L124
 msgid "From"
 msgstr "ᱠᱷᱚᱱ"
 
 #. placeholder used in translation language selection dropdown in top search
 #. bar
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/search_bar.php#L129
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/search_bar.php#L154
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/search_bar.php#L134
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/search_bar.php#L159
 msgctxt "searchbar"
 msgid "Any language"
 msgstr "ᱡᱟᱦᱟᱸ ᱯᱟᱹᱨᱥᱤ ᱨᱮ"
 
 #. translation language field label in top search bar
-#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/search_bar.php#L143
+#: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/search_bar.php#L148
 msgctxt "language"
 msgid "To"
 msgstr "ᱛᱮ"
