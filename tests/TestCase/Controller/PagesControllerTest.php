@@ -83,4 +83,25 @@ class PagesControllerTest extends IntegrationTestCase
         $this->assertAccessUrlAs('/en', null, true);
         $this->assertAccessUrlAs('/en', 'contributor', true);
     }
+
+    public function testTermsOfUseIsLocalized() {
+        $localePath = Configure::read('App.paths.locales')[0];
+        $this->assertFileExists($localePath . 'zh_TW/terms-of-use.html');
+
+        $this->get('/zh-tw/terms_of_use');
+
+        $content = $this->viewVariable('content');
+        $this->assertStringContainsString('使用條款', $content);
+    }
+
+    public function testTermsOfUseFallbacksToFrench() {
+        $localePath = Configure::read('App.paths.locales')[0];
+        $this->assertFileExists($localePath . 'fr/terms-of-use.html');
+        $this->assertFileDoesNotExist($localePath . 'bal/terms-of-use.html');
+
+        $this->get('/bal/terms_of_use');
+
+        $content = $this->viewVariable('content');
+        $this->assertStringContainsString("Conditions Générales d'Utilisation", $content);
+    }
 }

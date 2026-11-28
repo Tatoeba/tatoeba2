@@ -282,16 +282,19 @@ class PagesController extends AppController
      */
     public function terms_of_use()
     {
-        $lang = I18n::getLocale();
-        $translated = true;
-        $localesPath = Configure::read('App.paths.locales')[0];
-        $dir = new Folder($localesPath . $lang);
-        $file = new File($dir->pwd() . DS . 'terms-of-use.html');
+        $loader = new \Cake\I18n\MessagesFileLoader('dummy', I18n::getLocale());
+        $searchPaths = $loader->translationsFolders();
+        foreach ($searchPaths as $dir) {
+            $file = new File($dir . 'terms-of-use.html');
+            if ($file->exists()) {
+                break;
+            }
+        }
 
-        if (!$file->exists()) {
-            $translated = false;
-            $dir = new Folder($localesPath . 'fr');
-            $file = new File($dir->pwd() . DS . 'terms-of-use.html');
+        $translated = $file->exists();
+        if (!$translated) {
+            $localesPath = \Cake\Core\App::path('locales')[0];
+            $file = new File($localesPath . 'fr' . DS . 'terms-of-use.html');
         }
 
         $content = $file->read();
