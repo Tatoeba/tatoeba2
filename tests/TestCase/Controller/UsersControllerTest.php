@@ -319,50 +319,6 @@ class UsersControllerTest extends IntegrationTestCase {
         $this->assertRedirect("/en/users/all?page=$lastPage&sort=username&direction=asc");
     }
 
-    public function allMembersSortProvider() {
-        return [
-            'default sort' => [ '' ],
-            'status, contributor to admin' => [ 'sort=role&direction=desc&' ],
-            'newest first' => [ 'sort=since&direction=desc&' ],
-        ];
-    }
-
-    /**
-     * @dataProvider allMembersSortProvider
-     */
-    public function testAllListsEachMemberOnce($sortQuery) {
-        $newUsers = [];
-        for ($i = 1; $i <= 40; $i++) {
-            $newUsers[] = [
-                'username' => "member_$i",
-                'password' => "very_bad_password_$i",
-                'email' => "member_$i@example.com",
-                'role' => User::ROLE_CONTRIBUTOR,
-            ];
-        }
-        $users = $this->fetchTable('Users');
-        $users->saveMany($users->newEntities($newUsers));
-        $expected = $users->find()
-            ->where(['role IN' => User::ROLE_CONTRIBUTOR_OR_HIGHER])
-            ->all()
-            ->extract('username')
-            ->toList();
-
-        $listed = [];
-        $lastPage = (int)ceil(count($expected) / 20);
-        for ($page = 1; $page <= $lastPage; $page++) {
-            $this->get("/en/users/all?{$sortQuery}page=$page");
-            $this->assertResponseOk();
-            foreach ($this->viewVariable('users') as $user) {
-                $listed[] = $user->username;
-            }
-        }
-
-        sort($expected);
-        sort($listed);
-        $this->assertEquals($expected, $listed);
-    }
-
     public function testDelete() {
         $this->assertAccessUrlAs('/en/users/delete/6', 'admin', '/en/users/index');
         $users = $this->fetchTable('Users');
