@@ -43,6 +43,10 @@ return [
 
     ],
 
+    'Asset' => [
+       'timestamp' => 'force', // bust browser cache on deployments
+    ],
+
     /**
      * Tatowiki basehost without the language part.
      * See also Datasources.wiki above.
