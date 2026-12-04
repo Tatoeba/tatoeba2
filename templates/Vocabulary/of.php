@@ -31,7 +31,7 @@ $this->Html->script('/js/services/vocabulary.srv.js', ['block' => 'scriptBottom'
 
 $count = $this->Paginator->param('count');
 $title = format(
-    __("{username}'s vocabulary items ({number})", $count),
+    __("{username}'s vocabulary items ({number})"),
     array('username' => $username, 'number' => $this->Number->format($count))
 );
 
