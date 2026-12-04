@@ -22,7 +22,7 @@ use App\View\Helper\AppHelper;
 
 class PagesHelper extends AppHelper
 {
-    public $helpers = ['Number'];
+    public array $helpers = ['Number'];
 
     public function formatTitle($pageTitle) {
         return $pageTitle . __(' - Tatoeba');
@@ -39,7 +39,7 @@ class PagesHelper extends AppHelper
     }
 
     public function formatResultCount($paginator, $real_total = 0, $totalOnly = false) {
-        $n = $totalOnly ? $real_total : $paginator->param('count');
+        $n = $totalOnly ? $real_total : $paginator->param('totalCount');
         if ($real_total == 0 || $real_total == $n || $totalOnly) {
             /* @translators: this formats the number of results on pages
                that show a list of sentences (search, browse by language,

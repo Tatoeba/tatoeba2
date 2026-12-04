@@ -58,7 +58,7 @@ if (isset($sentencesWithAudio)) {
 
         <md-content layout-padding>
         <?php
-        $this->Pagination->warnLimitedResults($totalLimit, $total > $this->Paginator->param('count'));
+        $this->Pagination->warnLimitedResults($totalLimit, $total > $this->Paginator->param('totalCount'));
 
         $this->Pagination->display();
 
