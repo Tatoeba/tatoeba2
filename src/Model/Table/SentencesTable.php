@@ -697,7 +697,7 @@ class SentencesTable extends Table
     {
         $audioContainment = function (SelectQuery $q) use ($what) {
             $audioFields = ['id', 'external', 'source', 'sentence_id'];
-            $usersFields = ['username'];
+            $usersFields = ['id', 'username'];
             if (isset($what['sentenceDetails'])) {
                 $audioFields[] = 'created';
                 $audioFields[] = 'modified';
@@ -710,7 +710,7 @@ class SentencesTable extends Table
         };
 
         $transcriptionsContainment = [
-            'Users' => ['fields' => ['username']],
+            'Users' => ['fields' => ['id', 'username']],
             'Sentences' => function (SelectQuery $q) {
                 return $q->select(['user_id']); // to allow calculating `Transcription.markup` property
             },
@@ -767,7 +767,7 @@ class SentencesTable extends Table
         }
 
         if (isset($what['sentenceDetails'])) {
-            $contain['Base']['fields'] = ['text'];
+            $contain['Base']['fields'] = ['id', 'text'];
         }
 
         return $contain;
@@ -785,6 +785,8 @@ class SentencesTable extends Table
             'user' => ['fields' => ['id', 'role', 'level']],
             'audios' => $hideAudio,
             'translations' => ['audios' => $hideAudio],
+            'transcriptions' => ['user' => ['fields' => ['id']]],
+            'base' => ['fields' => ['id']],
         ];
     }
 
