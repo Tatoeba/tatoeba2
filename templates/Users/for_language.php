@@ -91,7 +91,7 @@ $this->set('title_for_layout', $this->Pages->formatTitle($title));
 <div id="main_content">
     <section class="md-whiteframe-1dp">
         <?php
-        $total = $this->Paginator->param('count');
+        $total = $this->Paginator->param('totalCount');
         $title = format(
             __n('{lang} ({total} member)', '{lang} ({total} members)', $total),
             array('lang' => $this->Languages->codeToNameAlone($lang),
