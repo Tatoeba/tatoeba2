@@ -460,6 +460,7 @@ class UsersController extends AppController
             'limit' => 20,
             'order' => [
                 $this->request->getQuery('sort', 'role') => $this->request->getQuery('direction', 'asc'),
+                'Users.id' => 'asc',
             ],
         );
 
