@@ -33,8 +33,8 @@ class ContributionsControllerTest extends IntegrationTestCase
             [ '/en/contributions/latest/eng', 'contributor', true ],
             [ '/en/contributions/activity_timeline', null, '/en/contributions/activity_timeline/2017/04' ],
             [ '/en/contributions/activity_timeline', 'contributor', '/en/contributions/activity_timeline/2017/04' ],
-            [ '/en/contributions/activity_timeline/2017/04', null, true ],
-            [ '/en/contributions/activity_timeline/2017/04', 'contributor', true ],
+            [ '/en/contributions/activity_timeline/2016/11', null, true ],
+            [ '/en/contributions/activity_timeline/2016/11', 'contributor', true ],
             [ '/en/contributions/of_user/admin', null, true ],
             [ '/en/contributions/of_user/admin', 'contributor', true ],
         ];

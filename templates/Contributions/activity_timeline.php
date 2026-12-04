@@ -129,7 +129,7 @@ if (!empty($stats)) {
             __n(
                 'Daily Average: {n} sentence added',
                 'Daily Average: {n} sentences added',
-                $dailyAverageSentences,
+                (int)$dailyAverageSentences,
                 true
             ),
             array('n' => $this->Number->format($dailyAverageSentences))
@@ -139,7 +139,7 @@ if (!empty($stats)) {
             __n(
                 ', {n} link added',
                 ', {n} links added',
-                $dailyAverageLinks,
+                (int)$dailyAverageLinks,
                 true
             ),
             array('n' => $this->Number->format($dailyAverageLinks))
