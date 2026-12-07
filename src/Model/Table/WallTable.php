@@ -215,40 +215,41 @@ class WallTable extends Table
      */
     public function findThreadedMessages(SelectQuery $query)
     {
-        $rootMessages = $query
+        $query
             ->select(['lft', 'rght'])
             ->where(['Wall.parent_id IS' => null])
             ->contain(['WallThreads' => ['fields' => ['last_message_date']]]);
 
-        return $this->find('threaded')
-            ->orderBy([
-                'WallThreads.last_message_date' => 'DESC',
-                'Wall.date' => 'ASC'
-            ])
-            ->where(function($exp) use ($rootMessages) {
-                $or = $exp->or([]);
-                foreach ($rootMessages as $rootMessage) {
-                    $or->between(
-                        'Wall.lft', 
-                        $rootMessage->lft, 
-                        $rootMessage->rght
-                    );
-                }
-                if (empty($rootMessage)) {
-                    return '1=0';
-                } else {
-                    return $exp->add($or);
-                }
-            })
-            ->contain([
-                'Users' => [
-                    'fields' => ['id', 'image', 'username']
-                ],
-                'WallThreads' => [
-                    'fields' => ['last_message_date']
-                ]
-            ])
-            ->counter(fn ($q) => $rootMessages->count());
+        return $query->formatResults(function (\Cake\Collection\CollectionInterface $rootMessages) {
+            return $this->find('threaded')
+                ->orderBy([
+                    'WallThreads.last_message_date' => 'DESC',
+                    'Wall.date' => 'ASC'
+                ])
+                ->where(function($exp) use ($rootMessages) {
+                    $or = $exp->or([]);
+                    foreach ($rootMessages as $rootMessage) {
+                        $or->between(
+                            'Wall.lft',
+                            $rootMessage->lft,
+                            $rootMessage->rght
+                        );
+                    }
+                    if (empty($rootMessage)) {
+                        return '1=0';
+                    } else {
+                        return $exp->add($or);
+                    }
+                })
+                ->contain([
+                    'Users' => [
+                        'fields' => ['id', 'image', 'username']
+                    ],
+                    'WallThreads' => [
+                        'fields' => ['last_message_date']
+                    ]
+                ]);
+        });
     }
 
     /**
