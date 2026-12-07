@@ -184,9 +184,7 @@ class VocabularyController extends AppController
         $result = $this->Vocabulary->addItem($lang, $text);
 
         $this->set('result', $result);
-        $this->viewBuilder()
-            ->setClassName('Json')
-            ->setOption('serialize', 'result');
+        $this->viewBuilder()->setClassName('Json');
     }
 
 
