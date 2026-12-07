@@ -707,7 +707,9 @@ class SentencesController extends AppController
         $this->request->getSession()->write('random_lang_selected', $lang);
         $neighbors = $this->Sentences->getNeighborsSentenceIds($id, $lang);
         $this->set('result', $neighbors);
-        $this->viewBuilder()->setLayout('json');
+        $this->viewBuilder()
+            ->setClassName('Json')
+            ->setOption('serialize', 'result');
     }
 
 

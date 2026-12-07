@@ -30,6 +30,7 @@ use App\Controller\AppController;
 use Cake\Event\Event;
 use App\Model\CurrentUser;
 use Cake\Datasource\Exception\RecordNotFoundException;
+use Cake\Routing\Router;
 
 /**
  * Controller for vocabulary.
@@ -183,7 +184,9 @@ class VocabularyController extends AppController
         $result = $this->Vocabulary->addItem($lang, $text);
 
         $this->set('result', $result);
-        $this->viewBuilder()->setLayout('json');
+        $this->viewBuilder()
+            ->setClassName('Json')
+            ->setOption('serialize', 'result');
     }
 
 
@@ -205,8 +208,9 @@ class VocabularyController extends AppController
         }
 
         $this->set('vocabularyId', array('id' => $vocabularyId, 'data' => $data));
-
-        $this->viewBuilder()->setLayout('json');
+        $this->viewBuilder()
+            ->setClassName('Json')
+            ->setOption('serialize', 'vocabularyId');
     }
 
 
@@ -241,11 +245,17 @@ class VocabularyController extends AppController
         $sentence = [
             'id' => $savedSentence->id,
             'text' => $sentenceText,
-            'duplicate' => $savedSentence->isDuplicate
+            'duplicate' => $savedSentence->isDuplicate,
+            'url' => Router::url([
+                'controller' => 'sentences',
+                'action' => 'show',
+                $savedSentence->id,
+            ]),
         ];
 
         $this->set('sentence', $sentence);
-
-        $this->viewBuilder()->setLayout('json');
+        $this->viewBuilder()
+            ->setClassName('Json')
+            ->setOption('serialize', 'sentence');
     }
 }

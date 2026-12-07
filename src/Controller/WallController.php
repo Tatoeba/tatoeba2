@@ -164,7 +164,7 @@ class WallController extends AppController
         $validate = $this->request->getData('outboundLinksConfirmed', false) ?
                     'skipOutboundLinksCheck' : 'default';
 
-        $this->viewBuilder()->setLayout('json');
+        $this->response = $this->response->withType('json');
 
         // now save to database
         try {
@@ -175,6 +175,9 @@ class WallController extends AppController
 
         if ($this->Wall->save($message)) {
             $this->set('message', $this->Wall->getMessage($message->id));
+            $this->viewBuilder()
+                ->setClassName('Json')
+                ->setOption('serialize', 'message');
         } else {
             $errors = json_encode($message->getErrors());
             return $this->response
