@@ -29,8 +29,8 @@ downloads_server_name: downloads.{{main_server_name}}
 downloads_server_root: /var/www-downloads/
 static_server_name: static.{{main_server_name}}
 static_server_root: /var/media/www-static/
-xcache_server_name: xcache.{{main_server_name}}
-xcache_server_root: /var/www-xcache/
+vagrant_server_name: vagrant.{{main_server_name}}
+vagrant_server_root: /srv/vagrant/
 php_fpm_socket: /run/php/php8.2-fpm.sock
 
 

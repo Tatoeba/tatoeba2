@@ -26,4 +26,9 @@ for attr in width height; do
   fi
 done
 
+if ! error=$(php -r 'exit(!json_validate(file_get_contents("./tatovm.json")) && print(json_last_error_msg()));')
+then
+  check_failed "validating ./tatovm.json: $error"
+fi
+
 exit 0

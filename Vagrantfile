@@ -35,6 +35,7 @@ Vagrant.configure(VAGRANTFILE_API_VERSION) do |config|
     end
     config.vm.provision "strip", :type => "shell", :path => "reduce_box_size.sh"
   else
+    config.vm.box_server_url = "https://vagrant.tatoeba.org"
     config.vm.box = "tatoeba/tatovm"
     config.vm.box_version = "0.3.1"
     config.vm.provision "install",

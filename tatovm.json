@@ -1,0 +1,87 @@
+{
+  "name": "tatoeba/tatovm",
+  "description": "",
+  "short_description": "Instance of Tatoeba. Used with https://github.com/Tatoeba/tatoeba2",
+  "versions": [
+    {
+      "version": "0.3.1",
+      "status": "active",
+      "description_html": "<p>Based on commit 8ca461f4ab1c9ca9e079effee95d54a03d629cc9, with c06e14b678e99049b81ea78caa2cb8c8878def85 cherry-picked.</p>\n<ul>\n<li>Switched from PHP 7.4 to 8.2 (see <a href=\"https://github.com/Tatoeba/tatoeba2/pull/3293\" rel=\"nofollow\">https://github.com/Tatoeba/tatoeba2/pull/3293</a>)</li>\n</ul>\n",
+      "description_markdown": "Based on commit 8ca461f4ab1c9ca9e079effee95d54a03d629cc9, with c06e14b678e99049b81ea78caa2cb8c8878def85 cherry-picked.\n* Switched from PHP 7.4 to 8.2 (see https://github.com/Tatoeba/tatoeba2/pull/3293)",
+      "providers": [
+        {
+          "name": "virtualbox",
+          "architecture": "amd64",
+          "default_architecture": true,
+          "checksum": "38dfbb5cbcf729007fa13e7f3a6e8e6502874df795cd42dd906c51f2a16c299d",
+          "checksum_type": "sha256",
+          "url": "https://vagrant.tatoeba.org/tatoeba/boxes/tatovm/versions/0.3.1/providers/virtualbox/amd64/vagrant.box"
+        }
+      ]
+    },
+    {
+      "version": "0.3.0",
+      "status": "active",
+      "description_html": "<p>Built from commit 59d453a89abec2fa345c23fc660566079a29c932</p>\n<ul>\n<li>OS updated to Debian bookworm</li>\n<li>Manticore updated to version 25.0.0</li>\n</ul>\n<p>See <a href=\"https://github.com/Tatoeba/tatoeba2/pull/3281\" rel=\"nofollow\">https://github.com/Tatoeba/tatoeba2/pull/3281</a></p>\n",
+      "description_markdown": "Built from commit 59d453a89abec2fa345c23fc660566079a29c932\n\n* OS updated to Debian bookworm\n* Manticore updated to version 25.0.0\n\nSee https://github.com/Tatoeba/tatoeba2/pull/3281",
+      "providers": [
+        {
+          "name": "virtualbox",
+          "architecture": "amd64",
+          "default_architecture": true,
+          "checksum": "477df3d47cd9e63c51259cfe41ca035456908511c1350dc0a39dd2e7080ef18b",
+          "checksum_type": "sha256",
+          "url": "https://vagrant.tatoeba.org/tatoeba/boxes/tatovm/versions/0.3.0/providers/virtualbox/amd64/vagrant.box"
+        }
+      ]
+    },
+    {
+      "version": "0.2.1",
+      "status": "active",
+      "description_html": "<ul>\n<li>Fix German sentences indexation <a href=\"https://github.com/Tatoeba/tatoeba2/issues/3258\" rel=\"nofollow\">https://github.com/Tatoeba/tatoeba2/issues/3258</a></li>\n<li>Fix Japanese furigana validation <a href=\"https://github.com/Tatoeba/tatoeba2/pull/3256\" rel=\"nofollow\">https://github.com/Tatoeba/tatoeba2/pull/3256</a></li>\n</ul>\n",
+      "description_markdown": "* Fix German sentences indexation https://github.com/Tatoeba/tatoeba2/issues/3258\n* Fix Japanese furigana validation https://github.com/Tatoeba/tatoeba2/pull/3256",
+      "providers": [
+        {
+          "name": "virtualbox",
+          "architecture": "amd64",
+          "default_architecture": true,
+          "checksum": "e356185ac99e5bbf59d28322c5e2e05cda76ab8e4a318e7faa6a5cb9e4d4e195",
+          "checksum_type": "sha256",
+          "url": "https://vagrant.tatoeba.org/tatoeba/boxes/tatovm/versions/0.2.1/providers/virtualbox/amd64/vagrant.box"
+        }
+      ]
+    },
+    {
+      "version": "0.2.0",
+      "status": "active",
+      "description_html": "<p>Updated system to Debian Bullseye</p>\n",
+      "description_markdown": "Updated system to Debian Bullseye",
+      "providers": [
+        {
+          "name": "virtualbox",
+          "architecture": "amd64",
+          "default_architecture": true,
+          "checksum": "e7eb206b650400c509c9cb7ea3da1e7aa8db0597b83b283187cfb46451bb641a",
+          "checksum_type": "sha256",
+          "url": "https://vagrant.tatoeba.org/tatoeba/boxes/tatovm/versions/0.2.0/providers/virtualbox/amd64/vagrant.box"
+        }
+      ]
+    },
+    {
+      "version": "0.1.0",
+      "status": "active",
+      "description_html": "<p>Reduced box size be removing Tatoeba&#39;s code from the VM</p>\n",
+      "description_markdown": "Reduced box size be removing Tatoeba's code from the VM",
+      "providers": [
+        {
+          "name": "virtualbox",
+          "architecture": "unknown",
+          "default_architecture": true,
+          "checksum": "0080fbae45cf6d9907ce7f6c29d728cc8fc5d5330fdf2a2d013152c03ada60e5e00001234f4dc33b72aa43b772c60847180da4048fc2f0e716560590a5b766cd",
+          "checksum_type": "sha512",
+          "url": "https://vagrant.tatoeba.org/tatoeba/boxes/tatovm/versions/0.1.0/providers/virtualbox/unknown/vagrant.box"
+        }
+      ]
+    }
+  ]
+}
