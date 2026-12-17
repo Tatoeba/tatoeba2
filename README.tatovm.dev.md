@@ -105,21 +105,20 @@ vagrant up
 
 ## Publish the VM
 
-- Log into https://portal.cloud.hashicorp.com/
+- Upload the box file to vagrant.tatoeba.org
+  - SSH into tatoeba.org
+  - Create a new directory `/srv/vagrant/tatoeba/boxes/tatovm/versions/<version>/providers/virtualbox/amd64/`
+  - `scp ./tatoeba.box tatoeba.org:/srv/vagrant/tatoeba/boxes/tatovm/versions/<version>/providers/virtualbox/amd64/vagrant.box`
 
-- Click "Vagrant Registry"
+- Add the new version into the file `./tatovm.json`. You can simply copy the contents of the previous version and adjust a few things:
+  - Change the version number
+  - Run `sha256sum tatoeba.box` to get the SHA256 checksum
+  - Make sure the box file is served under the URL pointed by the `url` json key
+  - Make sure `tatovm.json` is syntaxically valid by running `./check.sh`
 
-- Open "tatoeba/tatovm"
-
-- Click "Versions"
-
-- Add a new version
-
-  - Provider should be `virtualbox`
-  - Architecture should be `amd64`
-  - Use SHA256 as hash and run `sha256sum tatoeba.box` to get it
-  - Upload the exported tatoeba.box file
-
-- Release the new version
+- Publish the updated `tatovm.json` file on vagrant.tatoeba.org
+  - Push `tatovm.json` into the repository
+  - Do a production deployment
+  - Make sure the contents of updated `tatovm.json` are served under https://vagrant.tatoeba.org/api/v2/vagrant/tatoeba/tatovm
 
 - Push ./Vagrantfile with `config.vm.box_version` updated to the new version
