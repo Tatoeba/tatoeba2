@@ -28,7 +28,7 @@
 $username = h($username);
 
 if ($userExists) {
-    $numberOfSentences = $this->Paginator->param('count');
+    $numberOfSentences = $this->Paginator->param('totalCount');
 
     if (strlen($filter) > 0) {
         $title = format(__("{user}'s favorite sentences matching “{filter}”"), array('user' => $username, 'filter' => $filter));

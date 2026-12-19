@@ -22,7 +22,7 @@ namespace App\Queue\Task;
 use Queue\Queue\Task;
 
 class AudioImportTask extends Task {
-    public $retries = 0;
+    public ?int $retries = 0;
 
     public function run(array $config, int $jobId): void {
         $errors = false;

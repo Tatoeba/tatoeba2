@@ -40,7 +40,7 @@ use App\View\Helper\AppHelper;
  */
 class PaginationHelper extends AppHelper
 {
-    public $helpers = array('Paginator', 'Html', 'Number');
+    public array $helpers = array('Paginator', 'Html', 'Number');
 
     /**
      * Wraps Paginator->sort with default order
@@ -146,7 +146,7 @@ class PaginationHelper extends AppHelper
     {
         if ((is_bool($total) && $total)
             ||
-            (is_int($total) && $total > $this->Paginator->param('count'))) {
+            (is_int($total) && $total > $this->Paginator->param('totalCount'))) {
             switch ($this->_View->getName()) {
                 case 'Audio':
                     $msg = __n(

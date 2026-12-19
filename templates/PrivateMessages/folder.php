@@ -65,7 +65,7 @@ $this->set('title_for_layout', $this->Pages->formatTitle(
             <div class="md-toolbar-tools">
                 <h2 flex>
                     <?php
-                    $n = $this->Paginator->param('count');
+                    $n = $this->Paginator->param('totalCount');
                     echo format(__n('{folderName} ({n}&nbsp;message)',
                                     '{folderName} ({n}&nbsp;messages)',
                                     $n, true),
