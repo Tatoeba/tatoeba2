@@ -704,6 +704,7 @@ class LanguagesLib
                 'njo' => __d('languages', 'Ao Naga'),
                 'ttq' => __d('languages', 'Tawallammat Tamajaq'),
                 'frs' => __d('languages', 'East Frisian Low Saxon'),
+                'thz' => __d('languages', 'Tayert Tamajaq'),
             );
         }
         return $languages;
@@ -800,6 +801,7 @@ class LanguagesLib
             "mfa",
             "bal",
             "kas",
+            "thz",
         );
 
         $lang = self::locale_To_Iso639_3($lang);
