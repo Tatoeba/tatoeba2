@@ -60,7 +60,6 @@ $this->set('title_for_layout', $this->Pages->formatTitle($title));
         <md-list flex>
             <?php
             foreach($vocabulary as $item) {
-                $item = $item->vocabulary;
                 $divId = $item->id;
                 ?>
                 <md-list-item id="vocabulary_<?= $divId ?>">

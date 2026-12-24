@@ -46,7 +46,7 @@ class VocabularyTable extends Table
         $this->setTable('vocabulary');
         $this->setEntityClass('App\Model\Entity\Vocable');
 
-        $this->belongsTo('UsersVocabulary');
+        $this->hasMany('UsersVocabulary');
         $this->belongsTo('Sentences');
 
         $this->addBehavior('Timestamp');
@@ -198,6 +198,29 @@ class VocabularyTable extends Table
     }
 
     /**
+     * Finder to get paginated vocabulary for user.
+     *
+     * @param  int    $options['userId'] ID for user.
+     * @param  string $options['lang']   Language.
+     */
+    public function findPaginatedUser(SelectQuery $query, array $options)
+    {
+        $query
+            ->select(['id', 'lang', 'text', 'numSentences', 'numAdded'])
+            ->innerJoinWith(
+                'UsersVocabulary',
+                fn($q) => $q->where(['user_id' => $options['userId']])
+            );
+
+        $lang = $options['lang'];
+        if (!empty($lang)) {
+            $query->where(['lang' => $lang]);
+        }
+
+        return $query;
+    }
+
+    /**
      * Increment vocabulary numSentences value by one if sentence contains
      * vocabulary.
      *
@@ -239,9 +262,8 @@ class VocabularyTable extends Table
     public function findSyncNumSentences(SelectQuery $query): SelectQuery
     {
         return $query->formatResults(fn($results) => $results->map(function ($item) {
-            $vocabulary = $item->vocabulary;
-            $numSentences = $this->_updateNumSentences($vocabulary);
-            $item->vocabulary->numSentences = $numSentences;
+            $numSentences = $this->_updateNumSentences($item);
+            $item->numSentences = $numSentences;
             return $item;
         }));
     }

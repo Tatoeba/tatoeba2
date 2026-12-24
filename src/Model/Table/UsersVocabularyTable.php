@@ -52,30 +52,6 @@ class UsersVocabularyTable extends Table
     }
 
     /**
-     * Finder to get paginated vocabulary for user.
-     *
-     * @param  int    $options['userId'] ID for user.
-     * @param  string $options['lang']   Language.
-     */
-    public function findPaginated(SelectQuery $query, array $options)
-    {
-        $query
-            ->select(['created', 'user_id'])
-            ->where(['UsersVocabulary.user_id' => $options['userId']])
-            ->contain([
-                'Vocabulary' => [
-                    'fields' => ['id', 'lang', 'text', 'numSentences', 'numAdded']
-                ]
-            ]);
-        $lang = $options['lang'];
-        if (!empty($lang)) {
-            $query->where(['lang' => $lang]);
-        }
-
-        return $query;
-    }
-
-    /**
      * Find and return the first item with given vocabularyId and userId.
      *
      * @param  int $vocabularyId Vocabulary item id.

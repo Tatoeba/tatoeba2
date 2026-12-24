@@ -80,13 +80,13 @@ class VocabularyController extends AppController
                   'action' => 'all')
             );
         }
-        $query = $this->fetchTable('UsersVocabulary')
-            ->find('paginated', compact('userId', 'lang'));
-        $this->Vocabulary->find('all', $query)
+        $query = $this->Vocabulary
+            ->find('paginatedUser', compact('userId', 'lang'))
             ->find('withCanEditPermission')
             ->find('syncNumSentences');
         $settings = [
-            'order' => ['created' => 'DESC']
+            'sortableFields' => ['UsersVocabulary.created'],
+            'order' => ['UsersVocabulary.created' => 'DESC']
         ];
         $results = $this->paginate($query, $settings);
 
