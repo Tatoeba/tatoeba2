@@ -169,6 +169,17 @@ if (PHP_SAPI === 'cli') {
     if (Configure::check('Log.error')) {
         Configure::write('Log.error.file', 'cli-error');
     }
+
+    // Use 'en' locale for CLI so that we use the same locale
+    // as browsers without an Accept-Language HTTP header
+    // (otherwise it defaults to 'en_US')
+    Cake\I18n\I18n::setLocale('en');
+
+    // Disable caching to avoid permission errors produced by FileEngine
+    // when CLI tools are executed by unpriviledged users such as
+    // manticore
+    // See also src/Command/CacheClearCommand.php
+    Cache::disable();
 }
 
 /*
