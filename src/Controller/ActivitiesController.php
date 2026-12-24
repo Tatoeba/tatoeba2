@@ -109,16 +109,18 @@ class ActivitiesController extends AppController
         $langFrom = $this->request->getQuery('langFrom');
         if ($langFrom)
         {
-            $sort = $this->request->getQuery('sort', 'created');
+            $sort = $this->request->getQuery('sort', 'random');
             $langTo = $this->request->getQuery('langTo');
 
-            $this->setOneMonthCookie('not_translated_into_lang', $langTo);
+            if ($langTo) {
+                $this->setOneMonthCookie('not_translated_into_lang', $langTo);
+            }
 
             $searchParams = array(
                 'from' => $langFrom,
                 'sort' => $sort
             );
-            if ($this->request->getQuery('excludeLangTo') == 'yes') {
+            if ($langTo && $this->request->getQuery('excludeLangTo') == 'yes') {
                 $searchParams['trans_filter'] = 'exclude';
                 $searchParams['trans_to'] = $langTo;
             }
