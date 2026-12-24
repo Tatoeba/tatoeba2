@@ -75,7 +75,7 @@ $this->set('title_for_layout', $this->Pages->formatTitle(
                 </h2>
 
                 <?php if ($folder == 'Trash') {
-                    $url = $this->Url->build(['empty_folder', 'Trash']);
+                    $url = $this->Url->build(['action' => 'empty_folder', 'Trash']);
                     $msg = __('Are you sure?');
                     ?>
                     <md-button href="<?= $url ?>" onclick="return confirm('<?= $msg ?>')">
