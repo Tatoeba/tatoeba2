@@ -109,24 +109,24 @@ class ReviewsController extends AppController
 
         $userId = $this->fetchTable('Users')->getIdFromUsername($username);
 
-        if(empty($userId)) {
+        if (empty($userId)) {
             $this->set('userExists', false);
-            return;
+        } else {
+            $this->paginate = [
+                'limit' => 50,
+                'order' => ['modified' => 'DESC']
+            ];
+            $options = compact('userId', 'correctnessLabel', 'lang');
+            $query = $this->UsersSentences->find('paginated', $options);
+            $corpus = $this->paginate($query);
+
+            $this->set('corpus', $corpus);
+            $this->set('userExists', true);
+            $this->set('userIsReviewer', $userId == CurrentUser::get('id'));
         }
 
-        $this->paginate = [
-            'limit' => 50,
-            'order' => ['modified' => 'DESC']
-        ];
-        $options = compact('userId', 'correctnessLabel', 'lang');
-        $query = $this->UsersSentences->find('paginated', $options);
-        $corpus = $this->paginate($query);
-
         $this->set('username', $username);
-        $this->set('corpus', $corpus);
-        $this->set('userExists', true);
         $this->set('correctnessLabel', $correctnessLabel);
         $this->set('lang', $lang);
-        $this->set('userIsReviewer', $userId == CurrentUser::get('id'));
     }
 }
