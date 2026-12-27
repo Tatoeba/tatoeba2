@@ -705,6 +705,7 @@ class LanguagesLib
                 'ttq' => __d('languages', 'Tawallammat Tamajaq'),
                 'frs' => __d('languages', 'East Frisian Low Saxon'),
                 'thz' => __d('languages', 'Tayert Tamajaq'),
+                'yec' => __d('languages', 'Yenish'),
             );
         }
         return $languages;
