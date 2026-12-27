@@ -25,8 +25,6 @@
  * @link     https://tatoeba.org
  */
 
-$username = h($username);
-
 if ($userExists) {
     $numberOfSentences = $this->Paginator->param('count');
 
@@ -39,7 +37,7 @@ if ($userExists) {
     $title = format(__("There's no user called {username}"), array('username' => $username));
 }
 
-$this->set('title_for_layout', $this->Pages->formatTitle($title));
+$this->set('title_for_layout', h($this->Pages->formatTitle($title)));
 
 $this->Html->script('/js/favorites.add.js', ['block' => 'scriptBottom']);
 
@@ -64,7 +62,7 @@ if ($userExists) {
         ?>
         <md-toolbar class="md-hue-2">
             <div class="md-toolbar-tools">
-                <h2><?= $title ?></h2>
+                <h2><?= h($title) ?></h2>
             </div>
         </md-toolbar>
 
@@ -139,7 +137,7 @@ if ($userExists) {
             $this->Pagination->display();
 
             if ($numberOfSentences == 0) {
-                echo format(__('This user does not have any favorites matching “{filter}”.'), compact('filter'));
+                echo h(format(__('This user does not have any favorites matching “{filter}”.'), compact('filter')));
             }
             ?>
             </md-content>

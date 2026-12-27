@@ -33,13 +33,12 @@
  * @link     https://tatoeba.org
  */
 
-$username = h($username);
 if ($userExists) {
     $title = format(__("Latest contributions of {user}"), array('user' => $username));
 } else {
     $title = format(__("There's no user called {username}"), array('username' => $username));
 }
-$this->set('title_for_layout', $this->Pages->formatTitle($title));
+$this->set('title_for_layout', h($this->Pages->formatTitle($title)));
 ?>
 
 <?php if ($userExists): ?>
@@ -56,7 +55,7 @@ $this->set('title_for_layout', $this->Pages->formatTitle($title));
     } else { ?>
         <md-toolbar class="md-hue-2">
             <div class="md-toolbar-tools">
-                <h2><?= $title ?></h2>
+                <h2><?= h($title) ?></h2>
             </div>
         </md-toolbar>
 

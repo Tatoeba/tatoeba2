@@ -64,7 +64,7 @@ $this->set('title_for_layout', $this->Pages->formatTitle($title));
         <md-toolbar class="md-hue-2">
             <div class="md-toolbar-tools">
                 <h2 flex>
-                    <?= $this->safeForAngular($title) ?>
+                    <?= h($this->safeForAngular($title)) ?>
                 </h2>
 
                 <?php 

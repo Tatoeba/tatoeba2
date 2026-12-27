@@ -69,7 +69,7 @@ if ($userExists) {
     $title = format(__("There's no user called {username}"), array('username' => $username));
 }
 
-$this->set('title_for_layout', $this->Pages->formatTitle($title));
+$this->set('title_for_layout', h($this->Pages->formatTitle($title)));
 ?>
 
 <?php if ($userExists) : ?>

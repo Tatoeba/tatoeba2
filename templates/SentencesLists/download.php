@@ -54,7 +54,7 @@ $this->set('title_for_layout', $this->Pages->formatTitle(__('Download list: ') .
 
 <div id="main_content">
     <div class="section md-whiteframe-1dp">
-    <h2><?= $this->safeForAngular($listName) ?></h2>
+    <h2><?= h($this->safeForAngular($listName)) ?></h2>
 
     <?php /* @translators: subheader text in the download list page (noun) */ ?>
     <h3><?php echo __x('header', 'Download'); ?></h3>

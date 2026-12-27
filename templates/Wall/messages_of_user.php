@@ -24,13 +24,12 @@
  * @license  Affero General Public License
  * @link     https://tatoeba.org
  */
-$username = h($username);
 if ($userExists) {
     $title = format(__("{user}'s Wall messages"), array('user' => $username));
 } else {
     $title = format(__("There's no user called {username}"), array('username' => $username));
 }
-$this->set('title_for_layout', $this->Pages->formatTitle($title));
+$this->set('title_for_layout', h($this->Pages->formatTitle($title)));
 ?>
 
 <?php if ($userExists): ?>

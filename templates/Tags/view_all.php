@@ -83,7 +83,7 @@ $tagsIndexUrl = $this->Url->build([
 
         <md-toolbar class="md-hue-2">
             <div class="md-toolbar-tools">
-                <h2><?= $this->safeForAngular($title) ?></h2>
+                <h2><?= h($this->safeForAngular($title)) ?></h2>
                 
                 <?php 
                     $options = array(

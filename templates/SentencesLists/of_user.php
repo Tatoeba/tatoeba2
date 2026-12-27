@@ -47,7 +47,7 @@ if (!$userExists) {
     );
 }
 
-$this->set('title_for_layout', $this->Pages->formatTitle($title));
+$this->set('title_for_layout', h($this->Pages->formatTitle($title)));
 ?>
 
 <div id="annexe_content">
@@ -72,7 +72,7 @@ $this->set('title_for_layout', $this->Pages->formatTitle($title));
             <section class="md-whiteframe-1dp">
             <md-toolbar class="md-hue-2">
                 <div class="md-toolbar-tools">
-                    <h2><?= $this->safeForAngular($title) ?></h2>
+                    <h2><?= h($this->safeForAngular($title)) ?></h2>
 
                     <?php 
                         $options = array(

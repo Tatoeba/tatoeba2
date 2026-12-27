@@ -36,9 +36,9 @@ use App\Model\CurrentUser;
  * @link     https://tatoeba.org
  */
 
-$this->set('title_for_layout', $this->Pages->formatTitle(
+$this->set('title_for_layout', h($this->Pages->formatTitle(
     format(__("Comments on {user}'s sentences"), array('user' => $userName))
-));
+)));
 ?>
 
 <?php if ($userExists): ?>

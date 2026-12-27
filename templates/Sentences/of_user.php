@@ -24,8 +24,6 @@
  * @license  Affero General Public License
  * @link     https://tatoeba.org
  */
-$userName = h($userName);
-
 if ($userExists === true) {
     $numberOfSentences = $this->Paginator->param('count');
 
@@ -40,7 +38,7 @@ if ($userExists === true) {
     $title = format(__("There's no user called {username}"), array('username' => $userName));
 }
 
-$this->set('title_for_layout', $this->Pages->formatTitle($title));
+$this->set('title_for_layout', h($this->Pages->formatTitle($title)));
 ?>
 
 <?php if ($userExists): ?>

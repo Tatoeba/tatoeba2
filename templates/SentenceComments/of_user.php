@@ -35,10 +35,9 @@ use App\Model\CurrentUser;
  * @license  Affero General Public License
  * @link     https://tatoeba.org
  */
-$userName = h($userName);
-$this->set('title_for_layout', $this->Pages->formatTitle(
+$this->set('title_for_layout', h($this->Pages->formatTitle(
     format(__("{user}'s comments"), array('user' => $userName))
-));
+)));
 
 // create an helper a lot of the code is the same of "on_sentences_of_user"
 ?>
