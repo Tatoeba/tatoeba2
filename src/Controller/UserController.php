@@ -93,7 +93,7 @@ class UserController extends AppController
         if (!( $user = $this->Users->getInformationOfUser($userName) )) {
             $this->Flash->set(format(
                 __('No user with this username: {username}'),
-                array('username' => $userName)
+                array('username' => h($userName))
             ));
             return $this->redirect(
                 array('controller'=>'users',

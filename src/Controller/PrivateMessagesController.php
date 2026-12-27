@@ -164,7 +164,7 @@ class PrivateMessagesController extends AppController
             $this->Flash->set(
                 format(
                     __('Folder "{name}" emptied.'),
-                    array('name' => $folder)
+                    array('name' => h($folder))
                 )
             );
         }

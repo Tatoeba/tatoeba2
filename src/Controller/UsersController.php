@@ -376,7 +376,7 @@ class UsersController extends AppController
                 $this->flash(
                     __(
                         'There is no registered user with this email address: ', true
-                    ) . $sentEmail,
+                    ) . h($sentEmail),
                     '/users/new_password'
                 );
             }
@@ -399,7 +399,7 @@ class UsersController extends AppController
             $this->flash(
                 __(
                     'No user with this username: ', true
-                ).$username,
+                ).h($username),
                 '/users/all/'
             );
         }

@@ -74,7 +74,7 @@ class VocabularyController extends AppController
         if (!$userId) {
             $this->Flash->set(format(
                 __('No user with this username: {username}'),
-                array('username' => $username)
+                array('username' => h($username))
             ));
             return $this->redirect(
                 array('controller'=>'users',

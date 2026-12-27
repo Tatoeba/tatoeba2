@@ -149,7 +149,7 @@ class ActivitiesController extends AppController
         if (empty($userId)) {
             $flashMessage = format(
                 __("There's no user called {username}"),
-                array('username' => $username)
+                array('username' => h($username))
             );
             $this->Flash->set($flashMessage);
             return $this->redirect(
