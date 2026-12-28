@@ -654,7 +654,7 @@ msgstr "Changement de licence commencé le {date} à {time} UTC."
 msgid "Successfully changed the license of {n} sentence."
 msgid_plural "Successfully changed the license of {n} sentences."
 msgstr[0] "Le changement de licence de {n} phrase a réussi."
-msgstr[1] "Le changement de licence de {n} phrases a réussi."
+msgstr[1] "Le changement de licence de {n} de phrases a réussi."
 msgstr[2] "Le changement de licence de {n} phrases a réussi."
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/src/Queue/Task/SwitchSentencesLicenseTask.php#L121
@@ -690,7 +690,7 @@ msgid "Tatoeba will temporarily shut down for maintenance in {n} second."
 msgid_plural ""
 "Tatoeba will temporarily shut down for maintenance in {n} seconds."
 msgstr[0] "En raison d'une maintenance, Tatoeba sera temporairement mis hors service dans {n} seconde."
-msgstr[1] "En raison d'une maintenance, Tatoeba sera temporairement mis hors service dans {n} secondes."
+msgstr[1] "En raison d'une maintenance, Tatoeba sera temporairement mis hors service dans {n} de secondes."
 msgstr[2] "En raison d'une maintenance, Tatoeba sera temporairement mis hors service dans {n} secondes."
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/AnnouncementHelper.php#L66
@@ -698,7 +698,7 @@ msgid "Tatoeba will temporarily shut down for maintenance in {n} minute."
 msgid_plural ""
 "Tatoeba will temporarily shut down for maintenance in {n} minutes."
 msgstr[0] "En raison d'une maintenance, Tatoeba sera temporairement mis hors service dans {n} minute."
-msgstr[1] "En raison d'une maintenance, Tatoeba sera temporairement mis hors service dans {n} minutes."
+msgstr[1] "En raison d'une maintenance, Tatoeba sera temporairement mis hors service dans {n} de minutes."
 msgstr[2] "En raison d'une maintenance, Tatoeba sera temporairement mis hors service dans {n} minutes."
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/AnnouncementHelper.php#L75
@@ -709,7 +709,7 @@ msgid_plural ""
 "Tatoeba will temporarily shut down for maintenance at {time} UTC, which is "
 "in {n} hours."
 msgstr[0] "Tatoeba sera temporairement arrêté pour une maintenance à {time} UTC, c'est-à-dire dans {n} heure."
-msgstr[1] "Tatoeba sera temporairement arrêté pour une maintenance à {time} UTC, c'est-à-dire dans {n} heures."
+msgstr[1] "Tatoeba sera temporairement arrêté pour une maintenance à {time} UTC, c'est-à-dire dans {n} d'heures."
 msgstr[2] "Tatoeba sera temporairement arrêté pour une maintenance à {time} UTC, c'est-à-dire dans {n} heures."
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/AnnouncementHelper.php#L86
@@ -720,14 +720,14 @@ msgid_plural ""
 "Tatoeba will temporarily shut down for maintenance on {datetime} UTC, which "
 "is in {n} days."
 msgstr[0] "Tatoeba sera temporairement arrêté pour une maintenance le {datetime} UTC, c'est-à-dire dans {n} jour."
-msgstr[1] "Tatoeba sera temporairement arrêté pour une maintenance le {datetime} UTC, c'est-à-dire dans {n} jours."
+msgstr[1] "Tatoeba sera temporairement arrêté pour une maintenance le {datetime} UTC, c'est-à-dire dans {n} de jours."
 msgstr[2] "Tatoeba sera temporairement arrêté pour une maintenance le {datetime} UTC, c'est-à-dire dans {n} jours."
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/AnnouncementHelper.php#L102
 msgid "The maintenance is estimated to take no longer than {n} hour."
 msgid_plural "The maintenance is estimated to take no longer than {n} hours."
 msgstr[0] "La durée de la maintenance est estimée à {n} heure maximum."
-msgstr[1] "La durée de la maintenance est estimée à {n} heures maximum."
+msgstr[1] "La durée de la maintenance est estimée à {n} d'heures maximum."
 msgstr[2] "La durée de la maintenance est estimée à {n} heures maximum."
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/AnnouncementHelper.php#L111
@@ -735,7 +735,7 @@ msgid "The maintenance is estimated to take no longer than {n} minute."
 msgid_plural ""
 "The maintenance is estimated to take no longer than {n} minutes."
 msgstr[0] "La durée de la maintenance est estimée à {n} minute maximum."
-msgstr[1] "La durée de la maintenance est estimée à {n} minutes maximum."
+msgstr[1] "La durée de la maintenance est estimée à {n} de minutes maximum."
 msgstr[2] "La durée de la maintenance est estimée à {n} minutes maximum."
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/AudioHelper.php#L48
@@ -872,21 +872,21 @@ msgstr "le {date}"
 msgid "yesterday"
 msgid_plural "{n}&nbsp;days ago"
 msgstr[0] "hier"
-msgstr[1] "il y a {n}&nbsp;jours"
+msgstr[1] "il y a {n} de jours"
 msgstr[2] "il y a {n}&nbsp;jours"
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/DateHelper.php#L142
 msgid "an hour ago"
 msgid_plural "{n}&nbsp;hours ago"
 msgstr[0] "il y a une heure"
-msgstr[1] "il y a {n}&nbsp;heures"
+msgstr[1] "il y a {n} d'heures"
 msgstr[2] "il y a {n}&nbsp;heures"
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/DateHelper.php#L146
 msgid "a minute ago"
 msgid_plural "{n}&nbsp;minutes ago"
 msgstr[0] "il y a une minute"
-msgstr[1] "il y a {n}&nbsp;minutes"
+msgstr[1] "il y a {n} de minutes"
 msgstr[2] "il y a {n}&nbsp;minutes"
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/DateHelper.php#L155
@@ -1525,14 +1525,14 @@ msgstr "{title} ({results})"
 msgid "{n} result"
 msgid_plural "{n}&nbsp;results"
 msgstr[0] "{n} résultat"
-msgstr[1] "{n}&nbsp;résultats"
+msgstr[1] "{n} de résultats"
 msgstr[2] "{n}&nbsp;résultats"
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/PagesHelper.php#L60
 msgid "{thousand}&nbsp;results out of {n} occurrence"
 msgid_plural "{thousand}&nbsp;results out of {n}&nbsp;occurrences"
 msgstr[0] "{thousand}&nbsp;résultats parmi {n}&nbsp;occurrence"
-msgstr[1] "{thousand}&nbsp;résultats parmi {n}&nbsp;occurrences"
+msgstr[1] "{thousand}&nbsp;résultats parmi {n} d'occurrences"
 msgstr[2] "{thousand}&nbsp;résultats parmi {n}&nbsp;occurrences"
 
 #. You can translate the sharp in the link
@@ -1563,30 +1563,30 @@ msgid "Only the most recently added audio recording is displayed here."
 msgid_plural ""
 "Only the {n} most recently added audio recordings are displayed here."
 msgstr[0] "Seul le dernier enregistrement sonore est affiché ici."
-msgstr[1] "Seuls les {n} derniers enregistrements sonores sont affichés ici."
-msgstr[2] "Seuls les {n} de derniers enregistrements sonores sont affichés ici."
+msgstr[1] "Seuls les {n} de derniers enregistrements sonores sont affichés ici."
+msgstr[2] "Seuls les {n} derniers enregistrements sonores sont affichés ici."
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/PaginationHelper.php#L160
 msgid "Only the last contribution is displayed here."
 msgid_plural "Only the last {n} contributions are displayed here."
 msgstr[0] "Seule la dernière contribution est affichée ici."
-msgstr[1] "Seules les {n} dernières contributions sont affichées ici."
-msgstr[2] "Seules les {n} de dernières contributions sont affichées ici."
+msgstr[1] "Seules les {n} de dernières contributions sont affichées ici."
+msgstr[2] "Seules les {n} dernières contributions sont affichées ici."
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/PaginationHelper.php#L168
 msgid "Only the first sentence of the selected sort is displayed here."
 msgid_plural ""
 "Only the first {n} sentences of the selected sort are displayed here."
 msgstr[0] "Seule la première phrase du tri sélectionné est affichée ici."
-msgstr[1] "Seules les {n} premières phrases du tri sélectionné sont affichées ici."
-msgstr[2] "Seules les {n} de premières phrases du tri sélectionné sont affichées ici."
+msgstr[1] "Seules les {n} de premières phrases du tri sélectionné sont affichées ici."
+msgstr[2] "Seules les {n} premières phrases du tri sélectionné sont affichées ici."
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/PaginationHelper.php#L175
 msgid "Only the last sentence is displayed here."
 msgid_plural "Only the last {n} sentences are displayed here."
 msgstr[0] "Seule la dernière phrase est affichée ici."
-msgstr[1] "Seules les {n} dernières phrases sont affichées ici."
-msgstr[2] "Seules les {n} de dernières phrases sont affichées ici."
+msgstr[1] "Seules les {n} de dernières phrases sont affichées ici."
+msgstr[2] "Seules les {n} dernières phrases sont affichées ici."
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/PrivateMessagesHelper.php#L59
 msgid "{sender} wrote:"
@@ -1694,7 +1694,7 @@ msgstr "Votre phrase n'a pas été insérée car la suivante existe déjà."
 msgid "Show 1 more translation"
 msgid_plural "Show {number} more translations"
 msgstr[0] "Montrer 1 traduction supplémentaire"
-msgstr[1] "Montrer {number} traductions supplémentaires"
+msgstr[1] "Montrer {number} de traductions supplémentaires"
 msgstr[2] "Montrer {number} traductions supplémentaires"
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/SentencesHelper.php#L237
@@ -1776,7 +1776,7 @@ msgstr "NOTE : autant les traductions directes qu'indirectes seront montrées."
 msgid "{n}+ sentence"
 msgid_plural "{n}+ sentences"
 msgstr[0] "Plus de {n} phrase"
-msgstr[1] "Plus de {n} phrases"
+msgstr[1] "Plus de {n} de phrases"
 msgstr[2] "Plus de {n} phrases"
 
 #. header text on a sentence page in the sidebar (noun)
@@ -1851,7 +1851,7 @@ msgstr "Nombre de phrases inconnu"
 msgid "{number} sentence"
 msgid_plural "{number} sentences"
 msgstr[0] "{number} phrase"
-msgstr[1] "{number} phrases"
+msgstr[1] "{number} de phrases"
 msgstr[2] "{number} phrases"
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/src/View/Helper/WallHelper.php#L138
@@ -2271,14 +2271,14 @@ msgstr "Phrases supprimées"
 msgid "Daily Average: {n} sentence added"
 msgid_plural "Daily Average: {n} sentences added"
 msgstr[0] "Moyenne journalière : {n} phrase ajoutée"
-msgstr[1] "Moyenne journalière : {n} phrases ajoutées"
+msgstr[1] "Moyenne journalière : {n} de phrases ajoutées"
 msgstr[2] "Moyenne journalière : {n} phrases ajoutées"
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Contributions/activity_timeline.php#L140
 msgid ", {n} link added"
 msgid_plural ", {n} links added"
 msgstr[0] ", {n} lien ajouté"
-msgstr[1] ", {n} liens ajoutés"
+msgstr[1] ", {n} de liens ajoutés"
 msgstr[2] ", {n} liens ajoutés"
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Contributions/latest.php#L38
@@ -3261,7 +3261,7 @@ msgstr "Messages privés"
 msgid "{folderName} ({n}&nbsp;message)"
 msgid_plural "{folderName} ({n}&nbsp;messages)"
 msgstr[0] "{folderName} ({n}&nbsp;message)"
-msgstr[1] "{folderName} ({n}&nbsp;messages)"
+msgstr[1] "{folderName} ({n} de messages)"
 msgstr[2] "{folderName} ({n}&nbsp;messages)"
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/PrivateMessages/folder.php#L83
@@ -3298,7 +3298,7 @@ msgstr "Veuillez patienter jusqu'à ce que vous puissiez envoyer davantage de me
 msgid "You have sent one message today."
 msgid_plural "You have sent {n}&nbsp;messages today."
 msgstr[0] "Vous avez envoyé {n}&nbsp;message aujourd'hui."
-msgstr[1] "Vous avez envoyé {n}&nbsp;messages aujourd'hui."
+msgstr[1] "Vous avez envoyé {n} de messages aujourd'hui."
 msgstr[2] "Vous avez envoyé {n}&nbsp;messages aujourd'hui."
 
 #. submit button of content reporting form (verb)
@@ -3558,7 +3558,7 @@ msgstr "Répertoire des langues"
 msgid "There is {n} language on Tatoeba"
 msgid_plural "There are {n} languages on Tatoeba"
 msgstr[0] "Il y a {n} langue sur Tatoeba"
-msgstr[1] "Il y a {n} langues sur Tatoeba"
+msgstr[1] "Il y a {n} de langues sur Tatoeba"
 msgstr[2] "Il y a {n} langues sur Tatoeba"
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Sentences/index.php#L26
@@ -3933,7 +3933,7 @@ msgstr "À propos de cette liste"
 msgid "Contains {n}&nbsp;sentence"
 msgid_plural "Contains {n}&nbsp;sentences"
 msgstr[0] "Contient {n}&nbsp;phrase"
-msgstr[1] "Contient {n}&nbsp;phrases"
+msgstr[1] "Contient {n} de phrases"
 msgstr[2] "Contient {n}&nbsp;phrases"
 
 #. header text in the side bar of a list page (noun)
@@ -4049,7 +4049,7 @@ msgstr "Nombre de phrases par langue"
 msgid "One sentence"
 msgid_plural "{n}&nbsp;sentences"
 msgstr[0] "{n}&nbsp;phrase"
-msgstr[1] "{n}&nbsp;phrases"
+msgstr[1] "{n} de phrases"
 msgstr[2] "{n}&nbsp;phrases"
 
 #. menu item on the top (verb)
@@ -4072,7 +4072,7 @@ msgstr "Montrer toutes les étiquettes"
 msgid "{tagName} ({n} sentence)"
 msgid_plural "{tagName} ({n} sentences)"
 msgstr[0] "{tagName} ({n} phrase)"
-msgstr[1] "{tagName} ({n} phrases)"
+msgstr[1] "{tagName} ({n} de phrases)"
 msgstr[2] "{tagName} ({n} phrases)"
 
 #. sort option in a "Sentences with tag" page
@@ -4215,7 +4215,7 @@ msgstr "{username} ne possède aucune transcription."
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Transcriptions/view.php#L22
 msgid "Please fix the following error or press the Cancel button."
 msgid_plural "Please fix the following errors or press the Cancel button."
-msgstr[0] "Veuillez corriger les erreurs suivantes ou appuyer sur le bouton Annulation."
+msgstr[0] "Veuillez corriger l'erreur suivante ou appuyer sur le bouton Annuler."
 msgstr[1] "Veuillez corriger les erreurs suivantes ou appuyer sur le bouton Annuler."
 msgstr[2] "Veuillez corriger les erreurs suivantes ou appuyer sur le bouton Annuler."
 
@@ -4575,7 +4575,7 @@ msgstr "Retour aux statistiques globales"
 msgid "{lang} ({total} member)"
 msgid_plural "{lang} ({total} members)"
 msgstr[0] "{lang} ({total} membre)"
-msgstr[1] "{lang} ({total} membres)"
+msgstr[1] "{lang} ({total} de membres)"
 msgstr[2] "{lang} ({total} membres)"
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Users/for_language.php#L131
@@ -4792,7 +4792,7 @@ msgstr "Mur"
 msgid "Wall (one thread)"
 msgid_plural "Wall ({n}&nbsp;threads)"
 msgstr[0] "Mur ({n}&nbsp;sujet)"
-msgstr[1] "Mur ({n}&nbsp;sujets)"
+msgstr[1] "Mur ({n} de sujets)"
 msgstr[2] "Mur ({n}&nbsp;sujets)"
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/Wall/index.php#L61
@@ -5116,14 +5116,14 @@ msgstr "En cours de contribution"
 msgid "User who did the last contribution."
 msgid_plural "Users who participated in the last {n}&nbsp;contributions."
 msgstr[0] " Utilisateur ayant effectué la dernière contribution."
-msgstr[1] " Utilisateurs ayant participé aux {n}&nbsp;dernières contributions."
+msgstr[1] " Utilisateurs ayant participé aux {n} de dernières contributions."
 msgstr[2] " Utilisateurs ayant participé aux {n}&nbsp;dernières contributions."
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/currently_active_members.php#L60
 msgid "{n}&nbsp;sentence"
 msgid_plural "{n}&nbsp;sentences"
 msgstr[0] "{n}&nbsp;phrase"
-msgstr[1] "{n}&nbsp;phrases"
+msgstr[1] "{n} de phrases"
 msgstr[2] "{n}&nbsp;phrases"
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/custom_export.php#L18
@@ -5183,7 +5183,7 @@ msgstr "FAQ"
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L78
 msgid "Rules and Guidelines"
-msgstr ""
+msgstr "Règles et principes"
 
 #. section name in the footer
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/foot.php#L88
@@ -5429,7 +5429,7 @@ msgid "Audio"
 msgid_plural "Audio"
 msgstr[0] "Enregistrement sonore"
 msgstr[1] "Enregistrements sonores"
-msgstr[2] "Enregistrement sonore"
+msgstr[2] "Enregistrements sonores"
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/sentences/audio.php#L94
 msgid "by {username}"
@@ -5714,7 +5714,7 @@ msgstr "Mes dernières contributions"
 msgid "{number} supported language"
 msgid_plural "{number} supported languages"
 msgstr[0] "{number} langue supportée"
-msgstr[1] "{number} langues supportées"
+msgstr[1] "{number} de langues supportées"
 msgstr[2] "{number} langues supportées"
 
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/stats/homepage_stats.php#L34
@@ -5725,7 +5725,7 @@ msgstr "Statistiques par langue"
 msgid "{number} contribution today"
 msgid_plural "{number} contributions today"
 msgstr[0] "{number} contribution aujourd’hui"
-msgstr[1] "{number} contributions aujourd'hui"
+msgstr[1] "{number} de contributions aujourd'hui"
 msgstr[2] "{number} contributions aujourd'hui"
 
 #. menu on the top (verb)
@@ -5816,7 +5816,7 @@ msgstr "Placards"
 #. link to the list of audio on profile page sidebar
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/users_menu.php#L127
 msgid "Audio"
-msgstr "Enregistrement sonore"
+msgstr "Enregistrements sonores"
 
 #. link text on profile page sidebar
 #: github.com/Tatoeba/tatoeba2/tree/dev/templates/element/users_menu.php#L149
