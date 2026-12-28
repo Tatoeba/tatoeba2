@@ -70,10 +70,10 @@ trait SearchMockTrait
 
         $client->expects($this->any())
                ->method('Query')
-               ->will($this->returnValue($results));
+               ->willReturn($results);
         $client->expects($this->any())
                ->method('GetLastWarning')
-               ->will($this->returnValue($warningMessage));
+               ->willReturn($warningMessage);
         Configure::write('Sphinx.client', $client);
 
         Configure::write('Search.enabled', true);
