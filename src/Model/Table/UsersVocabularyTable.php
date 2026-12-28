@@ -19,7 +19,7 @@
 namespace App\Model\Table;
 
 use Cake\ORM\Table;
-use Cake\ORM\Query;
+use Cake\ORM\Query\SelectQuery;
 use Cake\Core\Configure;
 
 
@@ -49,30 +49,6 @@ class UsersVocabularyTable extends Table
         ]);
 
         return $this->save($data);
-    }
-
-    /**
-     * Finder to get paginated vocabulary for user.
-     *
-     * @param  int    $options['userId'] ID for user.
-     * @param  string $options['lang']   Language.
-     */
-    public function findPaginated(Query $query, array $options)
-    {
-        $query
-            ->select(['created', 'user_id'])
-            ->where(['UsersVocabulary.user_id' => $options['userId']])
-            ->contain([
-                'Vocabulary' => [
-                    'fields' => ['id', 'lang', 'text', 'numSentences', 'numAdded']
-                ]
-            ]);
-        $lang = $options['lang'];
-        if (!empty($lang)) {
-            $query->where(['lang' => $lang]);
-        }
-
-        return $query;
     }
 
     /**

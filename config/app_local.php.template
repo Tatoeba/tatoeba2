@@ -11,7 +11,7 @@ return [
     ],
 
 # You can disable debug to run like production runs
-#    'debug' => false,
+    'debug' => true,
 
     'Datasources' => [
         'default' => [
@@ -41,6 +41,10 @@ return [
 #            'log' => true, // log all SQL queries to logs/cli-queries.log during tests
         ],
 
+    ],
+
+    'Asset' => [
+       'timestamp' => 'force', // bust browser cache on deployments
     ],
 
     /**

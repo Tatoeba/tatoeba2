@@ -44,7 +44,7 @@ echo $this->Html->script('wall/wall.ctrl.js', ['block' => 'scriptBottom']);
 
 <h2>
 <?php
-$threadsCount = $this->Paginator->param('count');
+$threadsCount = $this->Paginator->param('totalCount');
 echo format(__n('Wall (one thread)', 'Wall ({n}&nbsp;threads)', $threadsCount),
             array('n' => $this->Number->format($threadsCount)));
 ?>

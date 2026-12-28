@@ -64,7 +64,7 @@ $this->set('title_for_layout', h($this->Pages->formatTitle($title)));
         if (isset($contributions)) {
             // We don't know the total without limit, so instead, assume that
             // if the number of results equals the limit, results are truncated
-            $this->Pagination->warnLimitedResults($totalLimit, $totalLimit <= $this->Paginator->param('count'));
+            $this->Pagination->warnLimitedResults($totalLimit, $totalLimit <= $this->Paginator->param('totalCount'));
 
             $this->Pagination->display(['last' => false]);
             ?>

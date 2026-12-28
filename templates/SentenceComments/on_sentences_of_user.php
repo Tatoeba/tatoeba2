@@ -51,10 +51,9 @@ $this->set('title_for_layout', h($this->Pages->formatTitle(
 
 <section class="md-whiteframe-1dp">
     <?php
-    $paging = $this->Paginator->params();
     if ($userExists === false) {
         $this->CommonModules->displayNoSuchUser($userName);
-    } elseif (!isset($paging['count'])) {
+    } elseif ($userComments->count() == 0) {
         echo '<h2>';
         echo format(
             __("{user} has no comment posted on his/her sentences"),
@@ -65,6 +64,7 @@ $this->set('title_for_layout', h($this->Pages->formatTitle(
         echo $this->Html->link(__('Go back to previous page'), 'javascript:history.back()');
 
     } else {
+        $paging = $this->Paginator->params();
         ?>
         
         <md-toolbar class="md-hue-2">
@@ -73,7 +73,7 @@ $this->set('title_for_layout', h($this->Pages->formatTitle(
                     <?php 
                     echo format(
                         __('Comments on {user}\'s sentences (total&nbsp;{n})'),
-                        array('user' => $userName, 'n' => $this->Number->format($paging['count']))
+                        array('user' => $userName, 'n' => $this->Number->format($paging['totalCount']))
                     ); 
                     ?>
                 </h2>

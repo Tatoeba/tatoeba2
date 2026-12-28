@@ -29,8 +29,6 @@ namespace App\Controller;
 use App\Controller\AppController;
 use App\Model\CurrentUser;
 use Cake\Event\Event;
-use Cake\Filesystem\Folder;
-use Cake\Filesystem\File;
 use Cake\I18n\I18n;
 use Cake\Core\Configure;
 use App\Lib\LanguagesLib;
@@ -54,7 +52,7 @@ class PagesController extends AppController
      * @var string
      * @access public
      */
-    public $name = 'Pages';
+    public string $name = 'Pages';
 
     public function initialize(): void
     {
@@ -62,7 +60,7 @@ class PagesController extends AppController
 
         $this->getEventManager()->on(
             'Controller.startup',
-            fn() => $this->_redirect_for_old_url()
+            function ($event) { $event->setResult($this->_redirect_for_old_url()); }
         );
     }
 
@@ -285,19 +283,25 @@ class PagesController extends AppController
         $loader = new \Cake\I18n\MessagesFileLoader('dummy', I18n::getLocale());
         $searchPaths = $loader->translationsFolders();
         foreach ($searchPaths as $dir) {
-            $file = new File($dir . 'terms-of-use.html');
-            if ($file->exists()) {
+            $path = $dir . 'terms-of-use.html';
+            $file = @fopen($path, 'r');
+            if ($file !== false) {
                 break;
             }
         }
 
-        $translated = $file->exists();
+        $translated = $file !== false;
         if (!$translated) {
             $localesPath = \Cake\Core\App::path('locales')[0];
-            $file = new File($localesPath . 'fr' . DS . 'terms-of-use.html');
+            $path = $localesPath . 'fr' . DS . 'terms-of-use.html';
+            $file = @fopen($path, 'r');
+            if ($file === false) {
+                throw new \RuntimeException(sprintf('Unable to open `%s`.', $path));
+            }
         }
 
-        $content = $file->read();
+        $content = fread($file, filesize($path));
+        fclose($file);
         
         $this->set('content', $content);
         $this->set('translated', $translated);

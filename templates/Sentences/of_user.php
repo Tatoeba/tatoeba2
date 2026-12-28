@@ -25,7 +25,7 @@
  * @link     https://tatoeba.org
  */
 if ($userExists === true) {
-    $numberOfSentences = $this->Paginator->param('count');
+    $numberOfSentences = $this->Paginator->param('totalCount');
 
     if (empty($lang)) {
         $title = format(__("{user}'s sentences"), array('user' => $userName));
