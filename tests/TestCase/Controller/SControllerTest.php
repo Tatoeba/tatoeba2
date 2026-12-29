@@ -31,6 +31,8 @@ class SControllerTest extends TestCase
             [ '/en/s/s/1', 'contributor', true ],
             [ '/en/s/s/99999999999999', null, 404 ],
             [ '/en/s/s/99999999999999', 'contributor', 404 ],
+            [ '/en/s/s/abcde', null, 404 ],
+            [ '/en/s/s/abcde', 'contributor', 404 ],
         ];
     }
 
