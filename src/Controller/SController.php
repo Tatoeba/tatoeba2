@@ -52,10 +52,11 @@ class SController extends AppController
      */
     public function s($id)
     {
-        $sentence = null;
-        if (is_numeric($id)) {
+        try {
             $sentence = $this->fetchTable('Sentences')
                 ->getSentenceWith($id, ['translations' => true]);
+        } catch (\InvalidArgumentException $e) {
+            $sentence = null;
         }
 
         if (!$sentence) {
