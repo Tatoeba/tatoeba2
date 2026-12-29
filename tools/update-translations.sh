@@ -49,6 +49,10 @@ remove_cakephp_cached_translation() {
   find ./tmp/cache/persistent/ -type f \! -name empty \! -name 'myapp_cake_core_translations.cake.*' -exec rm -f {} \;
 }
 
+update_plural_forms() {
+  ./bin/cake bake plural_forms
+}
+
 pull_all=0
 if [ "$1" = "-a" ]; then
   pull_all=1
@@ -61,5 +65,6 @@ fi
 check_prerequisites
 pull_translations $pull_all
 remove_cakephp_cached_translation
+update_plural_forms
 
 exit 0
