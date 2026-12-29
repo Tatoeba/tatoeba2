@@ -135,10 +135,12 @@ class UserController extends AppController
         }
 
         // We first check if a file has been correctly uploaded
-        $tmpName = $image->getStream()->getMetadata('uri');
-        $redirect = (empty($data) || empty($image)) ||
-                    ($image->getError() != UPLOAD_ERR_OK) ||
-                    !is_uploaded_file($tmpName);
+        $redirect = empty($data) || empty($image) ||
+                    ($image->getError() != UPLOAD_ERR_OK);
+        if (!$redirect) { // getStream() throws if no file was uploaded
+            $tmpName = $image->getStream()->getMetadata('uri');
+            $redirect = !is_uploaded_file($tmpName);
+        }
         if ($redirect) {
             $this->Flash->set(
                 __('Failed to upload image')

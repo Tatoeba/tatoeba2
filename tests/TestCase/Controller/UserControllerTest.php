@@ -315,6 +315,19 @@ class UserControllerTest extends TestCase
         $this->assertProfilePictureUploaded($username);
     }
 
+    public function testSaveImageWithNoFile() {
+        $username = 'contributor';
+        $this->logInAs($username);
+        $image = new \Laminas\Diactoros\UploadedFile('', 0, \UPLOAD_ERR_NO_FILE);
+        $files = compact('image');
+        $this->configRequest(compact('files'));
+
+        $this->post('/en/user/save_image', $files);
+
+        $this->assertFlashMessage('Failed to upload image');
+        $this->assertRedirect("/en/user/profile/$username");
+    }
+
     public function testRemoveImage() {
         $users = $this->fetchTable('Users');
         $contributor = $users->get(4);
