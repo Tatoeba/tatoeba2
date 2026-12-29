@@ -52,8 +52,11 @@ class SController extends AppController
      */
     public function s($id)
     {
-        $sentence = $this->fetchTable('Sentences')
-            ->getSentenceWith($id, ['translations' => true]);
+        $sentence = null;
+        if (is_numeric($id)) {
+            $sentence = $this->fetchTable('Sentences')
+                ->getSentenceWith($id, ['translations' => true]);
+        }
 
         if (!$sentence) {
             throw new \Cake\Http\Exception\NotFoundException(format(
